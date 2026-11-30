@@ -21,7 +21,7 @@ O cadastro da impressora no ERP se chama **ponto de impressão**. O que define c
 | --- | --- | --- | --- |
 | No cabo de rede, com IP próprio | O IP fixo da impressora | `192.168.15.200` | Este manual |
 | Na USB do computador | O caminho do compartilhamento do Windows | `\\127.0.0.1\caixa` | [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) |
-| Na rede, mas instalada com driver no Windows | O caminho do compartilhamento do Windows | `\\127.0.0.1\cozinha` | [Impressora de rede com spooler no ERP 2.0](impressora-spooler-erp2.md) |
+| Na rede, mas instalada com driver no Windows | O caminho do compartilhamento do Windows | `\\127.0.0.1\cozinha` | [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) |
 
 Nos três casos, o **Tipo de comunicação** é **Acesso direto**. A tela também tem as opções **DLL**, **Serial**, **Spooler** e **USB**; para elas, fale com o suporte.
 
@@ -101,6 +101,6 @@ Clique em **Salvar**, no canto de baixo, à direita. Enquanto não salvar, o rod
 ??? question "A porta aparece como 9.100 e o servidor como 8.081. Está certo?"
     Sim. A tela mostra os números com ponto. Deixe como vieram.
 
-**Relacionados:** [Impressora de rede (Ethernet) no ERP Legado](impressora-rede-erp1.md) · [Impressora de rede com spooler no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Configuração de IP fixo no Windows](../infraestrutura/ip-fixo-no-windows.md)
+**Relacionados:** [Impressora de rede (Ethernet) no ERP Legado](impressora-rede-erp1.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Configuração de IP fixo no Windows](../infraestrutura/ip-fixo-no-windows.md)
 
 <span class="palavras-chave">impressora de rede ethernet cabo de rede ip fixo erp 2 periféricos novo periférico novo ponto de impressão 9100 8081 127.0.0.1 acesso direto sem driver cozinha bar epson tmt20 tm-t20 bematech elgin daruma</span>

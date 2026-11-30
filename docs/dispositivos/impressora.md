@@ -64,7 +64,7 @@ Os campos de conexão mudam conforme a impressora está ligada. Preencha seguind
 | --- | --- |
 | Na USB do computador | [Impressora USB no ERP 2.0](../suporte/perifericos/impressora-usb-erp2.md) |
 | No cabo de rede, com IP próprio | [Como cadastrar uma impressora de rede direta no ERP 2.0](../suporte/perifericos/impressora-rede-erp2.md) |
-| Na rede, instalada com driver no Windows | [Impressora de rede com spooler/driver do Windows no ERP 2.0](../suporte/perifericos/impressora-spooler-erp2.md) |
+| Na rede, instalada com driver no Windows | [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](../suporte/perifericos/impressora-spooler-erp2.md) |
 
 ![Janela Novo periférico com o tipo Impressora e o botão Avançar destacados](../imagens/08.01/02-tipo-impressora.png){ loading=lazy }
 
