@@ -68,6 +68,6 @@ Se continuar sem responder, nesta ordem:
 !!! warning "Defeito de hardware"
     Se o **FEED** não avança o papel, ou se a página de teste continua falhando mesmo trocando cabos e computador, é defeito físico. Oriente o cliente a acionar a garantia ou levar a uma assistência técnica.
 
-**Relacionados:** [Impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora USB no ERP Legado](impressora-usb-erp1.md)
+**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora USB no ERP Legado](impressora-usb-erp1.md)
 
 <span class="palavras-chave">impressora não imprime página de teste térmica usb porta com usb001 regedit comdb com name arbiter gerenciador de dispositivos driver bobina feed</span>

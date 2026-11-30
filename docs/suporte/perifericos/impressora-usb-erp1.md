@@ -49,6 +49,6 @@ atualizado: 2026-11-12
 
 - O CPrint faz a ponte entre o ERP e a fila do Windows. Ao enviar uma venda ou pedido, a impressão térmica sai na hora pelo caminho configurado.
 
-**Relacionados:** [Impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora de rede no ERP Legado](impressora-rede-erp1.md)
+**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora de rede no ERP Legado](impressora-rede-erp1.md)
 
 <span class="palavras-chave">impressora usb erp 1 legado cprint servidor cprint ponto de impressão compartilhamento 127.0.0.1 9100 8081 acesso direto erp legado</span>

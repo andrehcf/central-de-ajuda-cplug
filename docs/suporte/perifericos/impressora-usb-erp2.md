@@ -1,53 +1,109 @@
 ---
-title: Impressora USB no ERP 2.0
-description: Cadastrar impressora térmica USB em Periféricos no ERP 2.0, pelo compartilhamento do Windows e servidor de impressão.
+title: Como cadastrar uma impressora USB no ERP 2.0
+description: Compartilhe no Windows a impressora térmica ligada na USB e cadastre no ERP 2.0 o caminho do compartilhamento, como ponto de impressão.
 codigo: "PER-005"
 modulo: Suporte técnico
 tela: /dashboard/app/peripherals
-atualizado: 2026-11-12
+atualizado: 2026-11-17
 ---
 
-# Impressora USB no ERP 2.0
+# Como cadastrar uma impressora USB no ERP 2.0
 
-<div class="cplug-meta" markdown>:material-cog-outline: Configuração · :material-tag-outline: ERP 2.0 · Periféricos · Impressão · :material-calendar-check: Atualizado em 12/11/2026</div>
+<div class="cplug-meta" markdown>:material-clock-outline: 5 minutos · :material-format-list-numbered: 5 passos · :material-tag-outline: ERP 2.0 · :material-calendar-check: Atualizado em 17/11/2026</div>
 
-**Objetivo:** configurar uma impressora térmica USB no ERP 2.0, mapeando pelo compartilhamento do Windows e direcionando os dados ao servidor de impressão.
+A impressora do caixa costuma ficar ligada no cabo USB do próprio computador. Nesse caso, a impressão chega até ela pelo **compartilhamento do Windows**: você dá um nome de compartilhamento para a impressora e cadastra esse caminho no ERP. Exemplo: a impressora **Caixa**, uma Epson TMT20 (TM-T20) ligada na USB, compartilhada no Windows com o nome `caixa`.
+
+## Entenda o conceito
+
+O cadastro da impressora no ERP se chama **ponto de impressão**. Para a impressora USB, o campo **Porta ou IP do periférico** recebe o caminho do compartilhamento, no formato `\\127.0.0.1\nome_do_compartilhamento`:
+
+- `127.0.0.1` é o endereço do próprio computador. Se você encontrar um cadastro com `\\localhost\...`, é a mesma coisa: `localhost` também é o próprio computador.
+- O **nome de compartilhamento** é o nome que o Windows dá à impressora compartilhada. Exemplo: `caixa`, que forma o caminho `\\127.0.0.1\caixa`.
+
+Com o caminho do compartilhamento, o **Tipo de comunicação** é **Acesso direto**. A lista também tem **DLL**, **Serial**, **Spooler** e **USB**; para elas, fale com o suporte.
+
+Outros campos da tela:
+
+- **Porta do periférico na rede:** já vem com `9.100`. Deixe como veio, mesmo sendo impressora USB.
+- **Informações do Servidor:** o computador que envia a impressão. Já vem com **IP** `127.0.0.1` (o próprio computador) e **Porta** `8.081`. Deixe como veio.
+
+**Quando não usar este manual:** se a impressora está ligada no cabo de rede, com IP próprio (veja [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md)), ou se é de rede e foi instalada com driver no Windows (veja [Impressora de rede com spooler/driver do Windows no ERP 2.0](impressora-spooler-erp2.md)).
 
 !!! info "Antes de começar"
-    A página de teste do Windows precisa sair normalmente. Veja [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+    - A impressora está instalada no Windows do computador do caixa, e a página de teste do Windows sai normalmente. Se não sair, veja [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+    - Se o Windows pedir permissão para compartilhar a impressora, use um usuário de administrador ou peça a quem cuida do computador.
 
-## Parte 1: nome de compartilhamento no Windows
+Nos prints, o **quadrado vermelho** mostra onde você deve clicar ou digitar.
+
+<div class="passos" markdown>
+
+## Compartilhe a impressora no Windows
+
+No computador onde a impressora está ligada:
 
 1. Pressione **Windows + R**, digite `control printers` e pressione **Enter**.
-2. Clique com o botão direito na impressora térmica e selecione **Propriedades da Impressora**.
-3. Abra a aba **Compartilhamento**.
-4. Deixe marcada a caixa **Compartilhar esta impressora**.
-5. Copie exatamente o **Nome de compartilhamento** (ex.: `caixa`).
+2. Clique com o botão direito na impressora térmica e em **Propriedades da impressora**. Se abrir a tela **Impressoras e scanners**, clique na impressora e depois em **Propriedades da impressora**.
+3. Na aba **Compartilhamento**, marque **Compartilhar esta impressora**.
+4. No campo do nome de compartilhamento, use um nome curto, sem espaços nem acentos. Exemplo: `caixa`. Anote o nome exatamente como ficou: ele vai no cadastro do ERP, e uma letra diferente faz a impressão não sair.
+5. Clique em **OK**.
 
-## Parte 2: cadastro do periférico no ERP 2.0
+## Abra os periféricos no ERP
 
-1. No menu lateral, acesse **Configurações > Periféricos** e clique em **Novo periférico**.
-2. Escolha o tipo **Impressora** e clique em **Avançar**. Abre a tela **Novo ponto de impressão**.
-3. Preencha:
-    - **Nome:** conforme o uso (ex.: Bar, Cozinha, Caixa, Parcial).
-    - **Descrição:** obrigatória (ex.: "Impressora USB do caixa").
-    - **Fabricante** e **Modelo:** os do equipamento.
-    - **Tipo de comunicação:** **Acesso direto**.
-4. No campo do endereço do periférico, monte o caminho com o IP local e o nome de compartilhamento: `\\127.0.0.1\<nome_do_compartilhamento>` (ex.: `\\127.0.0.1\caixa`).
-5. Em **Porta do periférico na rede**, confira `9100` (já vem preenchido).
-6. Em **Informações do Servidor**, defina o **IP** conforme o cenário:
-    - **Cenário A (impressão em um único PDV):** a impressora só imprime no computador onde está ligada. Use `127.0.0.1` (já vem preenchido).
-    - **Cenário B (atendimento de mesas ou outro computador):** a impressora recebe do aplicativo de mesas ou de outro caixa. Use o IP de rede da máquina onde ela está ligada via USB (ex.: `192.168.18.200`).
-7. Em **Porta** (do servidor), confira `8081` (já vem preenchido).
-8. Salve, no rodapé da página.
+No ERP, no menu do lado esquerdo, clique em **Configurações** e depois em **Periféricos**. Clique em **Novo periférico**, no canto de cima, à direita.
 
-!!! note "Tipo de comunicação"
-    O campo tem as opções **Acesso direto**, **DLL**, **Serial**, **Spooler** e **USB**. Para o caminho de compartilhamento `\\127.0.0.1\...`, use **Acesso direto**.
+![Menu Configurações com Periféricos e o botão Novo periférico destacados](../../imagens/PER-007/01-perifericos.png){ loading=lazy }
 
-## Resultado esperado
+## Escolha o tipo Impressora
 
-- O ERP 2.0 envia as impressões ao serviço local na porta 8081, que faz a ponte com a fila do Windows pelo caminho `\\127.0.0.1\<nome_do_compartilhamento>`, e a impressão térmica sai na hora.
+Abre a janela **Novo periférico**, com os tipos **Impressora**, **SAT**, **Etiquetadora** e **Balança**. Clique em **Impressora** e depois em **Avançar**.
 
-**Relacionados:** [Impressora USB no ERP Legado](impressora-usb-erp1.md) · [Impressora não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
+![Janela Novo periférico com o tipo Impressora e o botão Avançar destacados](../../imagens/PER-005/01-tipo-impressora.png){ loading=lazy }
 
-<span class="palavras-chave">impressora usb erp 2 periféricos novo periférico novo ponto de impressão compartilhamento 127.0.0.1 9100 8081 acesso direto informações do servidor</span>
+## Preencha os dados da impressora
+
+Abre a tela **Novo ponto de impressão**. Em **Informações gerais**:
+
+- **Nome:** como a equipe chama a impressora, com até 60 caracteres. Exemplo: **Caixa**.
+- **Descrição:** obrigatória, com até 100 caracteres. Exemplo: "Impressora USB do caixa".
+- **Fabricante** e **Modelo:** os da impressora. O **Modelo** só fica disponível depois de escolher o fabricante. Exemplo: **Epson** e **TMT20**.
+- **Tipo de comunicação:** **Acesso direto**.
+- **Porta ou IP do periférico:** o caminho do compartilhamento. Exemplo: `\\127.0.0.1\caixa`.
+- **Porta do periférico na rede:** deixe `9.100`, como veio.
+
+![Nome, Descrição, Fabricante, Modelo, Tipo de comunicação Acesso direto e Porta ou IP do periférico com o caminho do compartilhamento destacados](../../imagens/PER-005/02-dados-da-impressora.png){ loading=lazy }
+
+## Confira o servidor e salve
+
+Em **Informações do Servidor**, deixe **IP** `127.0.0.1` e **Porta** `8.081`, como vieram. Clique em **Salvar**, no canto de baixo, à direita. Enquanto não salvar, o rodapé avisa **Você tem alterações não salvas**; **Descartar alterações** desfaz o que foi preenchido.
+
+![Informações do Servidor com IP 127.0.0.1 e Porta 8.081, e o botão Salvar destacado](../../imagens/PER-005/03-servidor-e-salvar.png){ loading=lazy }
+
+</div>
+
+!!! warning "Não troque o 127.0.0.1 sem falar com o suporte"
+    Se a impressão precisar sair também pelo aplicativo de mesas ou por outro caixa, o IP do servidor pode mudar. Nesses casos, fale com o suporte antes de alterar.
+
+!!! note "No ERP Legado"
+    O cadastro fica em outra tela. Veja [Impressora USB no ERP Legado](impressora-usb-erp1.md).
+
+!!! tip "Boas práticas"
+    - **Dê nome pelo lugar**, não pela marca: "Caixa", "Caixa 2". Fica fácil para a equipe saber qual impressora é qual.
+    - **Use o mesmo nome no compartilhamento e no cadastro** quando der (ex.: `caixa` e **Caixa**): ajuda a conferir o caminho depois.
+
+## Deu algum problema?
+
+??? question "Salvei, mas a impressão não sai"
+    Confira se a impressora está ligada, com papel e com o cabo USB conectado, e se a página de teste do Windows sai. Confira também se o caminho em **Porta ou IP do periférico** tem o nome de compartilhamento exatamente como está no Windows. Se tudo estiver certo e mesmo assim não sair, fale com o suporte para conferir a comunicação entre o ERP e este computador.
+
+??? question "Não aparece a aba Compartilhamento"
+    Confira se abriu **Propriedades da impressora** (e não **Preferências de impressão**). Se o Windows pedir permissão, use um usuário de administrador ou peça a quem cuida do computador. Se continuar, fale com o suporte.
+
+??? question "O campo Modelo está bloqueado"
+    Escolha primeiro o **Fabricante**. A lista de modelos depende dele.
+
+??? question "A porta aparece como 9.100 e o servidor como 8.081. Está certo?"
+    Sim. A tela mostra os números com ponto. Deixe como vieram.
+
+**Relacionados:** [Impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Impressora de rede com spooler/driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Impressora não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
+
+<span class="palavras-chave">impressora usb cabo usb impressora do caixa impressora térmica impressora não imprime cupom não sai erp 2 periféricos novo periférico novo ponto de impressão compartilhamento compartilhar impressora compartilhar esta impressora nome de compartilhamento control printers 127.0.0.1 localhost 9100 8081 acesso direto informações do servidor epson tmt20 tm-t20</span>

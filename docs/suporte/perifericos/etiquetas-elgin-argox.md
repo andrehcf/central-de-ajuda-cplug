@@ -129,6 +129,6 @@ Se tudo estiver certo e a falha continuar, o problema está no ribbon ou na impr
 
 Não alteramos firmware nem configurações internas da impressora. Oriente o cliente a falar com o fabricante.
 
-**Relacionados:** [Impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como cadastrar um produto com variações](../../produtos/cadastrar-produto-com-variacoes.md)
+**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como cadastrar um produto com variações](../../produtos/cadastrar-produto-com-variacoes.md)
 
 <span class="palavras-chave">etiqueta etiquetas etiquetadora modelo de etiqueta elgin l42 dt l42 pro full bplb argox os214 plus ppla ribbon papel térmico calibração calibrar sensor gap pulando etiqueta pula etiqueta colunas largura da folha código de barras ean13 ean8 c128 c39 qr-code imprimir etiquetas barra grossa barra fina firmware</span>
