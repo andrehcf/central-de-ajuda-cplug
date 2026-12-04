@@ -37,7 +37,7 @@ Outros termos da tela:
 !!! info "Antes de começar"
     - A impressora está ligada pelo cabo de rede no **mesmo roteador** (ou switch, o aparelho que distribui os cabos de rede) do computador do caixa.
     - Você sabe o **IP fixo da impressora**, na **mesma faixa** do computador. O IP da impressora é fixado na própria impressora ou no roteador. Se não souber fazer, fale com o suporte ou com quem cuida da rede da loja.
-    - Para fixar o IP do computador, veja [Configuração de IP fixo no Windows](../infraestrutura/ip-fixo-no-windows.md).
+    - Para fixar o IP do computador, veja [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md).
 
 Nos prints, o **quadrado vermelho** mostra onde você deve clicar ou digitar.
 
@@ -101,6 +101,6 @@ Clique em **Salvar**, no canto de baixo, à direita. Enquanto não salvar, o rod
 ??? question "A porta aparece como 9.100 e o servidor como 8.081. Está certo?"
     Sim. A tela mostra os números com ponto. Deixe como vieram.
 
-**Relacionados:** [Impressora de rede (Ethernet) no ERP Legado](impressora-rede-erp1.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Configuração de IP fixo no Windows](../infraestrutura/ip-fixo-no-windows.md)
+**Relacionados:** [Impressora de rede (Ethernet) no ERP Legado](impressora-rede-erp1.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md)
 
 <span class="palavras-chave">impressora de rede ethernet cabo de rede ip fixo erp 2 periféricos novo periférico novo ponto de impressão 9100 8081 127.0.0.1 acesso direto sem driver cozinha bar epson tmt20 tm-t20 bematech elgin daruma</span>

@@ -78,6 +78,6 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 
 <div class="cplug-lista" markdown>
 [<span class="cplug-codigo">INFRA-001</span> Como ligar os PDVs ao servidor pela rede local](infraestrutura/pdv-offline-rede-local.md)
-[<span class="cplug-codigo">INFRA-002</span> Configuração de IP fixo no Windows (servidor e PDVs)](infraestrutura/ip-fixo-no-windows.md)
+[<span class="cplug-codigo">INFRA-002</span> Como fixar o IP do computador no Windows](infraestrutura/ip-fixo-no-windows.md)
 [<span class="cplug-codigo">INFRA-003</span> Desativação do firewall do Windows (servidor e PDVs)](infraestrutura/desativar-firewall.md)
 </div>
