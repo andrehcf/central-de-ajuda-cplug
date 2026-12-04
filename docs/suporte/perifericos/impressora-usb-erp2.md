@@ -30,7 +30,7 @@ Outros campos da tela:
 **Quando não usar este manual:** se a impressora está ligada no cabo de rede, com IP próprio (veja [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md)), ou se é de rede e foi instalada com driver no Windows (veja [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md)).
 
 !!! info "Antes de começar"
-    - A impressora está instalada no Windows do computador do caixa, e a página de teste do Windows sai normalmente. Se não sair, veja [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+    - A impressora está instalada no Windows do computador do caixa, e a página de teste do Windows sai normalmente. Se não sair, veja [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
     - Se o Windows pedir permissão para compartilhar a impressora, use um usuário de administrador ou peça a quem cuida do computador.
 
 Nos prints, o **quadrado vermelho** mostra onde você deve clicar ou digitar.
@@ -104,6 +104,6 @@ Em **Informações do Servidor**, deixe **IP** `127.0.0.1` e **Porta** `8.081`, 
 ??? question "A porta aparece como 9.100 e o servidor como 8.081. Está certo?"
     Sim. A tela mostra os números com ponto. Deixe como vieram.
 
-**Relacionados:** [Impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Impressora não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
+**Relacionados:** [Impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Impressora não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
 
 <span class="palavras-chave">impressora usb cabo usb impressora do caixa impressora térmica impressora não imprime cupom não sai erp 2 periféricos novo periférico novo ponto de impressão compartilhamento compartilhar impressora compartilhar esta impressora nome de compartilhamento control printers 127.0.0.1 localhost 9100 8081 acesso direto informações do servidor epson tmt20 tm-t20</span>

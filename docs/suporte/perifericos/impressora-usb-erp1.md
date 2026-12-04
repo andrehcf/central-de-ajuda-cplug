@@ -13,7 +13,7 @@ atualizado: 2026-11-12
 **Objetivo:** criar o Servidor CPrint e configurar o ponto de impressão no ERP Legado, mapeando a impressora USB pelo compartilhamento do Windows.
 
 !!! info "Antes de começar"
-    A página de teste do Windows precisa sair normalmente. Veja [Impressora não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+    A página de teste do Windows precisa sair normalmente. Veja [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
 
 ## Parte 1: nome de compartilhamento no Windows
 

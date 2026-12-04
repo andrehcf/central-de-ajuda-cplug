@@ -124,13 +124,13 @@ No exemplo, o produto aparece como **Batata Frita (Padrão: Cozinha)**, e o resu
     1. A impressora está ligada, com papel e conectada.
     2. O produto está vinculado a ela (passo 4) e o simulador mostra a impressora certa (passo 5).
     3. Nenhum desvio manda o pedido para outra impressora: a **rota de impressão** do setor das mesas (veja [Como cadastrar mesas e setores](mesas.md)) ou o desvio do PDV Desktop (veja [Como cadastrar um terminal ou dispositivo](cadastrar-terminal.md)).
-    4. O cadastro da impressora, pelo manual do seu tipo de conexão (passo 2). Se a impressora não imprime nem a página de teste do Windows, veja [Impressora não imprime a página de teste do Windows](../suporte/perifericos/impressora-sem-pagina-de-teste.md).
+    4. O cadastro da impressora, pelo manual do seu tipo de conexão (passo 2). Se a impressora não imprime nem a página de teste do Windows, veja [Como resolver a impressora que não imprime a página de teste do Windows](../suporte/perifericos/impressora-sem-pagina-de-teste.md).
 
     Se continuar, fale com o suporte.
 
 ??? question "Posso excluir uma impressora?"
     Nos **três pontinhos** (⋮) há a opção **Excluir**. Antes de excluir uma impressora que a loja usa, fale com o suporte: ela pode estar vinculada a produtos, setores de mesas e caixas.
 
-**Relacionados:** [Como cadastrar mesas e setores](mesas.md) · [Como cadastrar um terminal ou dispositivo](cadastrar-terminal.md) · [Como cadastrar um ponto de venda](../ponto-de-venda/cadastrar-ponto-de-venda.md) · [Impressora não imprime a página de teste do Windows](../suporte/perifericos/impressora-sem-pagina-de-teste.md)
+**Relacionados:** [Como cadastrar mesas e setores](mesas.md) · [Como cadastrar um terminal ou dispositivo](cadastrar-terminal.md) · [Como cadastrar um ponto de venda](../ponto-de-venda/cadastrar-ponto-de-venda.md) · [Como resolver a impressora que não imprime a página de teste do Windows](../suporte/perifericos/impressora-sem-pagina-de-teste.md)
 
 <span class="palavras-chave">impressora configurar impressora cadastrar impressora periféricos novo periférico ponto de impressão impressora térmica impressora da cozinha impressora do bar vincular produtos adicionar produtos produto associado remover produto impressora padrão do produto pedido não sai na cozinha simulador de impressão lançar pedido usb rede ip spooler driver vincular produtos em lote</span>
