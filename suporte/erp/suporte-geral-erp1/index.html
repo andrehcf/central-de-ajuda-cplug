@@ -3580,6 +3580,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#forcar-fechamento-de-caixa-pelo-erp-gerencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forçar fechamento de caixa pelo ERP (Gerência)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#exportar-logs-no-mongodb" class="md-nav__link">
     <span class="md-ellipsis">
       Exportar Logs no MongoDB
@@ -4204,6 +4213,15 @@
   <a href="#erro-sem-comunicacao-com-o-sitef" class="md-nav__link">
     <span class="md-ellipsis">
       Erro sem comunicação com o Sitef
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#atualizacao-cnpjidsitef-tef" class="md-nav__link">
+    <span class="md-ellipsis">
+      Atualização CNPJ/IDSitef - TEF
     </span>
   </a>
   
@@ -5316,6 +5334,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#forcar-fechamento-de-caixa-pelo-erp-gerencia" class="md-nav__link">
+    <span class="md-ellipsis">
+      Forçar fechamento de caixa pelo ERP (Gerência)
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#exportar-logs-no-mongodb" class="md-nav__link">
     <span class="md-ellipsis">
       Exportar Logs no MongoDB
@@ -5946,6 +5973,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#atualizacao-cnpjidsitef-tef" class="md-nav__link">
+    <span class="md-ellipsis">
+      Atualização CNPJ/IDSitef - TEF
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#textos-prontos-por-modulo" class="md-nav__link">
     <span class="md-ellipsis">
       Textos prontos por módulo
@@ -6443,6 +6479,17 @@ atualizado: 2026-12-04</p>
 <li>Para que o sistema aceite essa atualização via inventário, o produto precisa estar com “Controle de Estoque: SIM” marcado no cadastro:</li>
 </ul>
 <p>Estoque &gt; Produtos &gt; Cadastro do produto</p>
+<h2 id="forcar-fechamento-de-caixa-pelo-erp-gerencia">Forçar fechamento de caixa pelo ERP (Gerência)</h2>
+<p>Procedimento abaixo indicado apenas em caso de troca de servidor/formatação de computador onde não foi possível fechar o caixa antes do processo</p>
+<p><strong>Ir em ponto de Venda &gt; Gerência</strong></p>
+<p><img alt="" src="../../../imagens/ERP-012/img-001.png" /></p>
+<p>Excluir o período de início no campo de busca e clicar em filtrar:</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-002.jpg" /></p>
+<p>Após a pesquisa, serão mostrados todos as aberturas e fechamentos de caixa, pressionando a tecla CTRL + F, abrirá o campo para a pesquisa de texto na página, basta pesquisar por aberto e no caixa localizado como aberto, basta clicar nele</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-003.jpg" /></p>
+<p>Após clicar sobre o caixa em aberto, precisa pressionar a tecla F12, abrirá uma nova tela. Precisa ir na aba “console” nesta tela e digitar o comando <strong>showBtnPosForceClosure()</strong> e apertar enter, apos realizado, será mostrado o botão para forçar o fechamento de caixa</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-004.jpg" /></p>
+<p><strong>O processo precisa ser repetido enquanto houver caixa aberto.</strong></p>
 <h2 id="exportar-logs-no-mongodb">Exportar Logs no MongoDB</h2>
 <ul>
 <li>Abrir o cmd como administrador.</li>
@@ -7530,6 +7577,19 @@ Validar sobre a necessidade do indicativo de presença do consumidor</p>
 <li>Último recurso → desinstalar TEF, cancelar OTP do terminal, reinstalar e revisar dados (CNPJ, IDSITEF etc).</li>
 <li>Sempre encerrar CPServer e Java antes de novo teste.</li>
 </ul>
+<h2 id="atualizacao-cnpjidsitef-tef">Atualização CNPJ/IDSitef - TEF</h2>
+<p>Acesse <strong>ponto de venda &gt; aplicativos</strong>, abra o <strong>cadastro do terminal</strong> e clique em <strong>Configurações Sitef</strong>. Clique com o botão direito nos campos <strong>ID</strong> e <strong>CNPJ do Cliente</strong>, selecione <strong>Inspecionar</strong>, localize as tags:</p>
+<ul>
+<li><code>&lt;label for="setting[sitef][id]"&gt;ID&lt;/label&gt;</code></li>
+<li><code>&lt;label for="setting[sitef][cnpj_client]"&gt;CNPJ do cliente&lt;/label&gt;</code></li>
+<li>Em cada uma, remova o atributo <strong>readonly</strong> do <code>&lt;input&gt;</code> abaixo e preencha com os novos dados nos campos que ficarão editáveis.</li>
+</ul>
+<p>Após isso, para exibir o botão <strong>cadastrar Terminal</strong>, clique com o botão direito sobre o campo de terminal, vá em <strong>Inspecionar</strong>, localize o elemento <code>&lt;div class="btn-group top-25" role="group"&gt;</code> e, no primeiro <code>&lt;a&gt;</code> dentro dela, remova a classe <strong>hide-me</strong>. O botão ficará visível. Finalize clicando em <strong>Salvar</strong> no fim da tela, sincroniza o pdv e faz a instalação do sitef.</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-089.png" /></p>
+<p>cnpj:</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-090.png" /></p>
+<p>habilitar botão de cadastrar terminal:</p>
+<p><img alt="" src="../../../imagens/ERP-012/img-091.png" /></p>
 <h2 id="textos-prontos-por-modulo">Textos prontos por módulo</h2>
 <hr />
 <p>VENDAS:</p>
@@ -8043,10 +8103,10 @@ renomear a pasta data no disco local c  </p>
 <li>Desinstalar MongoDB.</li>
 <li>Renomear pasta data para data.old.</li>
 <li>Fechar mesas/comandas e caixa antes.<ul>
-<li>Se não conseguir, forçar o fechamento do caixa pelo PDV (veja "Forçar fechamento de caixa pelo PDV").</li>
+<li>Se não conseguir, usar o console (F12) com a função showBtnPosForceClosure() para forçar o fechamento (veja "Forçar fechamento de caixa pelo ERP (Gerência)"), ou forçar pelo PDV (veja "Forçar fechamento de caixa pelo PDV").</li>
 </ul>
 </li>
-<li>Desvincular o servidor offline dos PDVs em Ponto de Venda &gt; Cadastro.</li>
+<li>Desvincular o servidor offline dos PDVs em Ponto de Venda &gt; Cadastro (console → editServerPos()).</li>
 <li>Criar novo servidor no Ponto de Venda &gt; Aplicativos.</li>
 <li>Vincular novo servidor aos PDVs.</li>
 <li><strong>IMPORTANTE: Lembrando de antes sempre verificar o fechamento de mesas e comandas antes da troca.</strong></li>
