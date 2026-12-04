@@ -29,6 +29,6 @@ atualizado: 2026-11-12
 - Os PDVs secundários conectam ao IP do servidor sem erro de conexão recusada ou timeout.
 - O Windows pode mostrar um aviso de firewall desativado na área de notificação. É normal.
 
-**Relacionados:** [PDV offline em rede local](pdv-offline-rede-local.md) · [Configuração de IP fixo no Windows](ip-fixo-no-windows.md)
+**Relacionados:** [Como ligar os PDVs ao servidor pela rede local](pdv-offline-rede-local.md) · [Configuração de IP fixo no Windows](ip-fixo-no-windows.md)
 
 <span class="palavras-chave">firewall windows defender desativar firewall.cpl porta 12000 bloqueio conexão recusada timeout pdv secundário servidor rede local</span>

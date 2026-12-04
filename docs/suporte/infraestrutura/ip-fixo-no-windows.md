@@ -45,6 +45,6 @@ atualizado: 2026-11-12
 - Os PDVs secundários apontam sempre para o IP fixo do servidor, sem perder a conexão.
 - A internet continua funcionando se gateway e DNS estiverem corretos.
 
-**Relacionados:** [PDV offline em rede local](pdv-offline-rede-local.md) · [Desativação do firewall do Windows](desativar-firewall.md)
+**Relacionados:** [Como ligar os PDVs ao servidor pela rede local](pdv-offline-rede-local.md) · [Desativação do firewall do Windows](desativar-firewall.md)
 
 <span class="palavras-chave">ip fixo ip estático windows ipconfig ncpa.cpl tcp/ipv4 gateway máscara dns 8.8.8.8 dhcp servidor pdv rede local</span>

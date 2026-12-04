@@ -26,6 +26,6 @@ O sistema não tem uma configuração para juntar dois caixas automaticamente: c
 - Se o PDV 1 receber e encerrar essas mesas e entregas, o valor entra só no relatório do PDV 1, e o fechamento fica centralizado.
 - O relatório mostra separadas as vendas de Balcão de cada terminal, se houver.
 
-**Relacionados:** [Correção de lançamento incorreto em saldo de cliente](corrigir-saldo-de-cliente.md) · [PDV offline em rede local](../infraestrutura/pdv-offline-rede-local.md)
+**Relacionados:** [Correção de lançamento incorreto em saldo de cliente](corrigir-saldo-de-cliente.md) · [Como ligar os PDVs ao servidor pela rede local](../infraestrutura/pdv-offline-rede-local.md)
 
 <span class="palavras-chave">dois caixas vários pdvs fechamento de caixa unificar centralizar mesas comandas delivery balcão pdv principal</span>
