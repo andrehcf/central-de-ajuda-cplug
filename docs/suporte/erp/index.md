@@ -13,7 +13,7 @@ Retaguarda: servidor local, contratos de cartão, impressão, chopp e TEF.
 [<span class="cplug-codigo">ERP-002</span> Como trocar o computador servidor da loja no ERP 2.0](trocar-servidor-erp2.md)
 [<span class="cplug-codigo">ERP-003</span> Como trocar o computador servidor da loja no ERP Legado](trocar-servidor-erp1.md)
 [<span class="cplug-codigo">ERP-004</span> Como cadastrar o contrato de cartões no ERP Legado](contrato-de-cartoes-legado.md)
-[<span class="cplug-codigo">ERP-005</span> Saldo de abertura do PDV (ERP Legado)](saldo-de-abertura-erp1.md)
+[<span class="cplug-codigo">ERP-005</span> Como definir o saldo de abertura do caixa no ERP Legado](saldo-de-abertura-erp1.md)
 [<span class="cplug-codigo">ERP-006</span> Como escolher a impressão fracionada ou agrupada dos atributos](impressao-de-atributos.md)
 [<span class="cplug-codigo">ERP-007</span> Como escolher o que o PDV imprime automaticamente](restringir-impressoes.md)
 [<span class="cplug-codigo">ERP-008</span> Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md)
