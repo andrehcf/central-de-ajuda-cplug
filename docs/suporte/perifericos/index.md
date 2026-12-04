@@ -16,5 +16,5 @@ Impressoras USB, de rede e com spooler, no ERP Legado e no ERP 2.0, e etiquetado
 [<span class="cplug-codigo">PER-005</span> Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md)
 [<span class="cplug-codigo">PER-006</span> Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md)
 [<span class="cplug-codigo">PER-007</span> Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md)
-[<span class="cplug-codigo">PER-008</span> Configuração e problemas de etiquetas (Elgin e Argox)](etiquetas-elgin-argox.md)
+[<span class="cplug-codigo">PER-008</span> Como configurar etiquetas nas etiquetadoras Elgin e Argox](etiquetas-elgin-argox.md)
 </div>

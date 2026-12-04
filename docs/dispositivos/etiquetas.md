@@ -22,7 +22,7 @@ Há três tipos de modelo, um para cada botão da tela:
 | Tipo | Para quê | Onde ver |
 | --- | --- | --- |
 | **PDF** (**Novo Modelo PDF**) | Folhas de etiquetas, como as Pimaco, numa impressora comum. | Este manual. |
-| **ArgoX** (**Novo Modelo ArgoX**) | Etiquetadora térmica Argox. | [Configuração e problemas de etiquetas (Elgin e Argox)](../suporte/perifericos/etiquetas-elgin-argox.md) |
+| **ArgoX** (**Novo Modelo ArgoX**) | Etiquetadora térmica Argox. | [Como configurar etiquetas nas etiquetadoras Elgin e Argox](../suporte/perifericos/etiquetas-elgin-argox.md) |
 | **Elgin** (**Novo Modelo Elgin**) | Etiquetadora térmica Elgin. | O mesmo manual acima. |
 
 **O que sai na etiqueta.** Cada modelo define, em **Exibir na Etiqueta**, uma lista de linhas, e cada linha mostra um **Campo**: **Nome da Empresa**, **Código do Produto**, **Nome do Produto**, **Código + Nome do Produto**, **Categoria do Produto**, **Valor do Produto**, **Validade do Produto**, **Texto personalizado** ou **Logo da Empresa**. No exemplo, o modelo **Pimaco 6080/6180/6280/62580** mostra **Nome da Empresa**, **Código do Produto**, **Nome do Produto** e **Valor do Produto**. O modelo também define a **Fonte** e a **Imagem de Leitura** (**Nenhuma**, **Código de Barras** ou **QrCode**; no exemplo, **Nenhuma**).
@@ -98,8 +98,8 @@ Com um modelo **PDF** escolhido, aparece o botão **Download do PDF**. Clique ne
     Abra o modelo em **Editar** e veja a **Imagem de Leitura**: ela precisa estar em **Código de Barras**. Confira também se o produto tem código de barras no cadastro. Lembre que a mudança vale para todas as impressões com esse modelo.
 
 ??? question "Meu modelo não aparece na lista Modelo, ou não aparece o botão Download do PDF"
-    O botão **Download do PDF** aparece com modelos do tipo **PDF**. Se você usa etiquetadora térmica (Elgin ou Argox), veja [Configuração e problemas de etiquetas (Elgin e Argox)](../suporte/perifericos/etiquetas-elgin-argox.md); se o modelo dela não aparecer na lista **Modelo**, fale com o suporte.
+    O botão **Download do PDF** aparece com modelos do tipo **PDF**. Se você usa etiquetadora térmica (Elgin ou Argox), veja [Como configurar etiquetas nas etiquetadoras Elgin e Argox](../suporte/perifericos/etiquetas-elgin-argox.md); se o modelo dela não aparecer na lista **Modelo**, fale com o suporte.
 
-**Relacionados:** [Configuração e problemas de etiquetas (Elgin e Argox)](../suporte/perifericos/etiquetas-elgin-argox.md) · [Como criar uma lista de preços](../produtos/lista-de-precos.md) · [Como configurar uma impressora](impressora.md)
+**Relacionados:** [Como configurar etiquetas nas etiquetadoras Elgin e Argox](../suporte/perifericos/etiquetas-elgin-argox.md) · [Como criar uma lista de preços](../produtos/lista-de-precos.md) · [Como configurar uma impressora](impressora.md)
 
 <span class="palavras-chave">etiqueta etiquetas imprimir etiquetas etiqueta de produto etiqueta de preço etiqueta de gôndola modelos de etiqueta pimaco 6180 6080 folha de etiquetas download do pdf pdf começar na posição da etiqueta borda lista de preços quantidade de etiquetas código de barras qrcode exibir na etiqueta imagem de leitura fonte argox elgin etiquetadora</span>
