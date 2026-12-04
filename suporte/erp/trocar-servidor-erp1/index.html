@@ -6,7 +6,7 @@
       <meta charset="utf-8">
       <meta name="viewport" content="width=device-width,initial-scale=1">
       
-        <meta name="description" content="Trocar o servidor local no ERP Legado, com fechamento forçado do caixa pelo Console e nova implantação.">
+        <meta name="description" content="Troque o computador servidor da loja (CPServer e MongoDB) no ERP Legado, fechando os caixas, limpando a máquina antiga, cadastrando o novo servidor e ligando os PDVs a ele, com o suporte acompanhando.">
       
       
       
@@ -24,7 +24,7 @@
     
     
       
-        <title>Migração e troca de servidor local (ERP Legado / CPlug Server) - Central de Ajuda CPlug</title>
+        <title>Como trocar o computador servidor da loja no ERP Legado - Central de Ajuda CPlug</title>
       
     
     
@@ -72,7 +72,7 @@
     <div data-md-component="skip">
       
         
-        <a href="#migracao-e-troca-de-servidor-local-erp-legado-cplug-server" class="md-skip">
+        <a href="#como-trocar-o-computador-servidor-da-loja-no-erp-legado" class="md-skip">
           Pular para conteúdo
         </a>
       
@@ -107,7 +107,7 @@
         <div class="md-header__topic" data-md-component="header-topic">
           <span class="md-ellipsis">
             
-              Migração e troca de servidor local (ERP Legado / CPlug Server)
+              Como trocar o computador servidor da loja no ERP Legado
             
           </span>
         </div>
@@ -3014,7 +3014,7 @@
         
   
   <span class="md-ellipsis">
-    Correção de lançamento incorreto em saldo de cliente
+    Como corrigir um crédito de cliente pago em dinheiro e lançado em outra forma de pagamento
   </span>
   
 
@@ -3056,7 +3056,7 @@
         
   
   <span class="md-ellipsis">
-    Fechamento de caixa com vários PDVs (mesas, comandas e delivery)
+    Como centralizar o fechamento de caixa com vários PDVs
   </span>
   
 
@@ -3164,7 +3164,7 @@
         
   
   <span class="md-ellipsis">
-    Impressora não aparece na impressão parcial de mesas
+    Como resolver a impressora que não aparece na impressão parcial de mesas
   </span>
   
 
@@ -3215,7 +3215,7 @@
           
   
   <span class="md-ellipsis">
-    Migração e troca de servidor local (ERP Legado / CPlug Server)
+    Como trocar o computador servidor da loja no ERP Legado
   </span>
   
 
@@ -3226,7 +3226,7 @@
         
   
   <span class="md-ellipsis">
-    Migração e troca de servidor local (ERP Legado / CPlug Server)
+    Como trocar o computador servidor da loja no ERP Legado
   </span>
   
 
@@ -3250,54 +3250,126 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#parte-1-processos-obrigatorios-no-erp-nuvem" class="md-nav__link">
+  <a href="#entenda-o-conceito" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 1: processos obrigatórios no ERP (nuvem)
+      Entenda o conceito
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-2-desinstalacao-na-maquina-antiga" class="md-nav__link">
+  <a href="#procure-caixas-abertos-no-erp" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 2: desinstalação na máquina antiga
+      Procure caixas abertos no ERP
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-3-novo-ambiente-no-erp" class="md-nav__link">
+  <a href="#force-o-fechamento-do-caixa-que-ficou-aberto" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 3: novo ambiente no ERP
+      Force o fechamento do caixa que ficou aberto
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-4-instalacao-e-vinculacao-na-maquina-nova" class="md-nav__link">
+  <a href="#tire-o-servidor-antigo-de-cada-pdv" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 4: instalação e vinculação na máquina nova
+      Tire o servidor antigo de cada PDV
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#resultado-esperado" class="md-nav__link">
+  <a href="#pare-o-servidor-e-o-banco-na-maquina-antiga" class="md-nav__link">
     <span class="md-ellipsis">
-      Resultado esperado
+      Pare o servidor e o banco na máquina antiga
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#cenarios-especiais" class="md-nav__link">
+  <a href="#desinstale-o-mongodb-da-maquina-antiga" class="md-nav__link">
     <span class="md-ellipsis">
-      Cenários especiais
+      Desinstale o MongoDB da máquina antiga
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#renomeie-as-pastas-antigas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Renomeie as pastas antigas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troque-o-servidor-no-erp" class="md-nav__link">
+    <span class="md-ellipsis">
+      Troque o servidor no ERP
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cadastre-o-terminal-do-caixa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cadastre o terminal do caixa
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instale-os-aplicativos-na-maquina-nova" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instale os aplicativos na máquina nova
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vincule-o-servidor-e-o-caixa-com-o-pin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vincule o servidor e o caixa com o PIN
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ligue-o-novo-servidor-a-cada-pdv" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ligue o novo servidor a cada PDV
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ligue-os-caixas-sincronize-e-confira" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ligue os caixas, sincronize e confira
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deu-algum-problema" class="md-nav__link">
+    <span class="md-ellipsis">
+      Deu algum problema?
     </span>
   </a>
   
@@ -3323,7 +3395,7 @@
         
   
   <span class="md-ellipsis">
-    Configuração de contrato de cartões (ERP Legado)
+    Como cadastrar o contrato de cartões no ERP Legado
   </span>
   
 
@@ -3344,7 +3416,7 @@
         
   
   <span class="md-ellipsis">
-    Saldo de abertura do PDV (ERP Legado)
+    Como definir o saldo de abertura do caixa no ERP Legado
   </span>
   
 
@@ -3449,7 +3521,7 @@
         
   
   <span class="md-ellipsis">
-    Configuração e instalação da integração TEF (ERP Legado)
+    Como configurar o TEF e instalar no PDV no ERP Legado
   </span>
   
 
@@ -3872,7 +3944,7 @@
         
   
   <span class="md-ellipsis">
-    Impressora não imprime a página de teste do Windows
+    Como resolver a impressora que não imprime a página de teste do Windows
   </span>
   
 
@@ -3893,7 +3965,7 @@
         
   
   <span class="md-ellipsis">
-    Impressora USB no ERP Legado
+    Como cadastrar uma impressora USB no ERP Legado
   </span>
   
 
@@ -3914,7 +3986,7 @@
         
   
   <span class="md-ellipsis">
-    Impressora de rede (Ethernet) no ERP Legado
+    Como cadastrar uma impressora de rede direta no ERP Legado
   </span>
   
 
@@ -3935,7 +4007,7 @@
         
   
   <span class="md-ellipsis">
-    Impressora de rede com spooler/driver do Windows no ERP Legado
+    Como cadastrar uma impressora de rede com driver do Windows no ERP Legado
   </span>
   
 
@@ -4019,7 +4091,7 @@
         
   
   <span class="md-ellipsis">
-    Configuração e problemas de etiquetas (Elgin e Argox)
+    Como configurar etiquetas nas etiquetadoras Elgin e Argox
   </span>
   
 
@@ -4103,7 +4175,7 @@
         
   
   <span class="md-ellipsis">
-    Importação de planilha de contas a pagar e a receber
+    Como importar uma planilha de contas a pagar e a receber
   </span>
   
 
@@ -4191,7 +4263,7 @@
         
   
   <span class="md-ellipsis">
-    PDV offline em rede local (IP fixo)
+    Como ligar os PDVs ao servidor pela rede local
   </span>
   
 
@@ -4212,7 +4284,7 @@
         
   
   <span class="md-ellipsis">
-    Configuração de IP fixo no Windows (servidor e PDVs)
+    Como fixar o IP do computador no Windows
   </span>
   
 
@@ -4233,7 +4305,7 @@
         
   
   <span class="md-ellipsis">
-    Desativação do firewall do Windows (servidor e PDVs)
+    Como desativar o firewall do Windows no servidor e nos caixas
   </span>
   
 
@@ -4287,54 +4359,126 @@
     <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
       
         <li class="md-nav__item">
-  <a href="#parte-1-processos-obrigatorios-no-erp-nuvem" class="md-nav__link">
+  <a href="#entenda-o-conceito" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 1: processos obrigatórios no ERP (nuvem)
+      Entenda o conceito
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-2-desinstalacao-na-maquina-antiga" class="md-nav__link">
+  <a href="#procure-caixas-abertos-no-erp" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 2: desinstalação na máquina antiga
+      Procure caixas abertos no ERP
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-3-novo-ambiente-no-erp" class="md-nav__link">
+  <a href="#force-o-fechamento-do-caixa-que-ficou-aberto" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 3: novo ambiente no ERP
+      Force o fechamento do caixa que ficou aberto
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#parte-4-instalacao-e-vinculacao-na-maquina-nova" class="md-nav__link">
+  <a href="#tire-o-servidor-antigo-de-cada-pdv" class="md-nav__link">
     <span class="md-ellipsis">
-      Parte 4: instalação e vinculação na máquina nova
+      Tire o servidor antigo de cada PDV
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#resultado-esperado" class="md-nav__link">
+  <a href="#pare-o-servidor-e-o-banco-na-maquina-antiga" class="md-nav__link">
     <span class="md-ellipsis">
-      Resultado esperado
+      Pare o servidor e o banco na máquina antiga
     </span>
   </a>
   
 </li>
       
         <li class="md-nav__item">
-  <a href="#cenarios-especiais" class="md-nav__link">
+  <a href="#desinstale-o-mongodb-da-maquina-antiga" class="md-nav__link">
     <span class="md-ellipsis">
-      Cenários especiais
+      Desinstale o MongoDB da máquina antiga
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#renomeie-as-pastas-antigas" class="md-nav__link">
+    <span class="md-ellipsis">
+      Renomeie as pastas antigas
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#troque-o-servidor-no-erp" class="md-nav__link">
+    <span class="md-ellipsis">
+      Troque o servidor no ERP
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#cadastre-o-terminal-do-caixa" class="md-nav__link">
+    <span class="md-ellipsis">
+      Cadastre o terminal do caixa
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#instale-os-aplicativos-na-maquina-nova" class="md-nav__link">
+    <span class="md-ellipsis">
+      Instale os aplicativos na máquina nova
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#vincule-o-servidor-e-o-caixa-com-o-pin" class="md-nav__link">
+    <span class="md-ellipsis">
+      Vincule o servidor e o caixa com o PIN
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ligue-o-novo-servidor-a-cada-pdv" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ligue o novo servidor a cada PDV
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#ligue-os-caixas-sincronize-e-confira" class="md-nav__link">
+    <span class="md-ellipsis">
+      Ligue os caixas, sincronize e confira
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#deu-algum-problema" class="md-nav__link">
+    <span class="md-ellipsis">
+      Deu algum problema?
     </span>
   </a>
   
@@ -4367,59 +4511,205 @@
   
 
 
-<h1 id="migracao-e-troca-de-servidor-local-erp-legado-cplug-server">Migração e troca de servidor local (ERP Legado / CPlug Server)</h1>
+<h1 id="como-trocar-o-computador-servidor-da-loja-no-erp-legado">Como trocar o computador servidor da loja no ERP Legado</h1>
 <div class="cplug-meta">
-<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M11 15h2v2h-2zm0-8h2v6h-2zm1-5C6.47 2 2 6.5 2 12a10 10 0 0 0 10 10 10 10 0 0 0 10-10A10 10 0 0 0 12 2m0 18a8 8 0 0 1-8-8 8 8 0 0 1 8-8 8 8 0 0 1 8 8 8 8 0 0 1-8 8"/></svg></span> Erro · Infraestrutura · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> ERP Legado · Banco de dados · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m0-5h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-2.47 8.06L15.47 10l-4.88 4.88-2.12-2.12-1.06 1.06L10.59 17z"/></svg></span> Atualizado em 12/11/2026</p>
+<p><span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg></span> 60 minutos · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7 13v-2h14v2zm0 6v-2h14v2zM7 7V5h14v2zM3 8V5H2V4h2v4zm-1 9v-1h3v4H2v-1h2v-.5H3v-1h1V17zm2.25-7a.75.75 0 0 1 .75.75c0 .2-.08.39-.21.52L3.12 13H5v1H2v-.92L4 11H2v-1z"/></svg></span> 12 passos · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="m21.41 11.58-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 .59 1.42l9 9A2 2 0 0 0 13 22a2 2 0 0 0 1.41-.59l7-7A2 2 0 0 0 22 13a2 2 0 0 0-.59-1.42M13 20l-9-9V4h7l9 9M6.5 5A1.5 1.5 0 1 1 5 6.5 1.5 1.5 0 0 1 6.5 5"/></svg></span> ERP Legado · Infraestrutura · Banco de dados · <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m0-5h-1V1h-2v2H8V1H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2m-2.47 8.06L15.47 10l-4.88 4.88-2.12-2.12-1.06 1.06L10.59 17z"/></svg></span> Atualizado em 04/12/2026</p>
 </div>
-<p><strong>Quando usar:</strong> falha no servidor local do ERP Legado, troca de máquina ou banco MongoDB corrompido, exigindo encerramento forçado pelo Console e nova implantação.</p>
+<p>Quando o computador servidor da loja precisa ser trocado, o servidor novo começa do zero: os caixas são fechados, a máquina antiga é limpa, e um novo servidor é cadastrado no ERP e instalado na máquina nova. Exemplo: o servidor da loja queimou a placa ou ficou lento demais, e um computador novo vai assumir o lugar dele.</p>
+<h2 id="entenda-o-conceito">Entenda o conceito</h2>
+<p>O <strong>computador servidor</strong> é o computador da loja que guarda os dados locais e conversa com os caixas. Estas são as peças da troca:</p>
+<table>
+<thead>
+<tr>
+<th>Peça</th>
+<th>O que é</th>
+<th>Onde fica</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CPServer</strong></td>
+<td>O aplicativo <strong>Servidor</strong> da CPlug.</td>
+<td>No computador servidor, roda como o serviço do Windows <strong>CPServerService</strong>.</td>
+</tr>
+<tr>
+<td><strong>MongoDB</strong></td>
+<td>O banco de dados local do servidor.</td>
+<td>No computador servidor, roda como o serviço <strong>MongoDB</strong>, com os dados na pasta <code>C:\data</code>.</td>
+</tr>
+<tr>
+<td><strong>PDV Desktop</strong></td>
+<td>O aplicativo do caixa.</td>
+<td>No computador do caixa, guarda os dados na pasta <code>ConnectPlug PDV</code>, dentro de <code>%appdata%</code>.</td>
+</tr>
+<tr>
+<td><strong>Aplicativos</strong></td>
+<td>Os cadastros do servidor e dos terminais (os computadores com o PDV).</td>
+<td>No ERP Legado, em <strong>Ponto de Venda &gt; Aplicativos</strong>.</td>
+</tr>
+<tr>
+<td><strong>Cadastro</strong></td>
+<td>Os PDVs da loja e o servidor que cada um usa.</td>
+<td>No ERP Legado, em <strong>Ponto de Venda &gt; Cadastro</strong>.</td>
+</tr>
+<tr>
+<td><strong>PIN</strong></td>
+<td>O código que liga o aplicativo instalado no computador ao cadastro dele.</td>
+<td>Gerado em <strong>Ponto de Venda &gt; Aplicativos</strong>.</td>
+</tr>
+</tbody>
+</table>
+<p>Dois pedaços da troca ficam escondidos no ERP Legado: o botão de forçar o fechamento do caixa e o campo do servidor de cada PDV. O suporte mostra os dois pelo <strong>console</strong>, uma janela técnica do navegador que executa comandos na página.</p>
+<p><strong>Quando usar:</strong> quando o servidor vai ser trocado por outro computador (defeito ou lentidão extrema), ou quando o banco local corrompeu e o suporte pediu para refazer o servidor. <strong>Quando não usar:</strong> se o problema é só um caixa travado, fale com o suporte antes: esta troca refaz o servidor da loja inteira.</p>
 <div class="admonition danger">
-<p class="admonition-title">Alerta crítico</p>
-<p>O cliente <strong>não pode</strong> ter mesas, comandas ou entregas abertas, e todos os caixas devem estar fechados. Se o PDV local estiver parado por falha física, force o fechamento pela nuvem nos passos abaixo.</p>
-</div>
-<h2 id="parte-1-processos-obrigatorios-no-erp-nuvem">Parte 1: processos obrigatórios no ERP (nuvem)</h2>
-<ol>
-<li>No ERP, vá em <strong>Ponto de Venda &gt; Gerência</strong> e expanda a linha do caixa <strong>Aberto</strong>.</li>
-<li>Pressione <strong>F12</strong>, abra a aba <strong>Console</strong>, digite <code>showBtnPosForceClosure();</code> e pressione <strong>Enter</strong>. Feche o F12 e clique no botão <strong>Forçar Fechamento do Caixa</strong> que apareceu na página.</li>
-<li>Vá em <strong>Ponto de Venda &gt; Cadastro</strong> e abra o primeiro PDV.</li>
-<li>Pressione <strong>F12</strong>, abra o <strong>Console</strong>, digite <code>editServerPos();</code> e pressione <strong>Enter</strong>. Feche o F12, limpe o campo <strong>Applicativo Offline</strong>, que aparece no formulário (removendo o servidor offline), e clique em <strong>Salvar</strong>. Repita em todos os PDVs.</li>
-</ol>
-<h2 id="parte-2-desinstalacao-na-maquina-antiga">Parte 2: desinstalação na máquina antiga</h2>
-<ol>
-<li>No Gerenciador de Tarefas (<strong>Ctrl + Shift + Esc</strong>) &gt; aba <strong>Detalhes</strong>, finalize a árvore de processos do <code>CPServer.exe</code>.</li>
-<li>No Painel de Controle, desinstale o <strong>MongoDB</strong>.</li>
-<li>Em <code>C:\</code>, renomeie a pasta <code>data</code> para <code>data.old</code>.</li>
-<li>Pressione <strong>Windows + R</strong>, digite <code>%appdata%</code> e renomeie a pasta do PDV adicionando <code>.old</code> ao final.</li>
-</ol>
-<h2 id="parte-3-novo-ambiente-no-erp">Parte 3: novo ambiente no ERP</h2>
-<ol>
-<li>Vá em <strong>Ponto de Venda &gt; Aplicativos</strong>. Exclua o servidor antigo e clique em <strong>Cadastrar novo aplicativo &gt; Novo Servidor</strong>.</li>
-<li>Na linha do novo servidor, clique no ícone verde de seta (<strong>Gerar Pin para acessar o aplicativo</strong>). Crie também o novo terminal em <strong>Cadastrar novo aplicativo &gt; Novo Terminal</strong> e gere o PIN dele do mesmo jeito.</li>
-</ol>
-<h2 id="parte-4-instalacao-e-vinculacao-na-maquina-nova">Parte 4: instalação e vinculação na máquina nova</h2>
-<ol>
-<li>Baixe e instale os pacotes do ERP Legado:<ul>
-<li>CPlug Server (no servidor): <a href="https://cdn.connectplug.com.br/cplugserver/CPServerInstall-2.12.8.exe">CPServerInstall-2.12.8</a></li>
-<li>CPlug PDV (nos terminais): <a href="https://cdn.connectplug.com.br/pos2/CPlugPdv2Install-2.12.8.exe">CPlugPdv2Install-2.12.8</a></li>
-</ul>
-</li>
-<li>Abra o CPServer na máquina servidora e informe o PIN do servidor. Abra o PDV Desktop e informe o PIN do terminal.</li>
-<li>No ERP, vá em <strong>Ponto de Venda &gt; Cadastro</strong> e edite cada PDV. O campo <strong>Applicativo Offline</strong> fica escondido: abra o <strong>Console</strong> (F12), digite <code>editServerPos();</code> e pressione <strong>Enter</strong>, como na Parte 1. Selecione o novo servidor e salve.</li>
-</ol>
-<h2 id="resultado-esperado">Resultado esperado</h2>
+<p class="admonition-title">Antes de começar</p>
 <ul>
-<li>O MongoDB local é recriado do zero. Ao abrir o PDV, o sistema baixa uma sincronização completa da nuvem e mostra os caixas prontos para novas aberturas.</li>
+<li>Confirme com a loja se há <strong>mesas, comandas ou entregas (delivery) abertas</strong>. Esses dados ficam no servidor local e <strong>se perdem</strong> na troca. Só comece depois de fechar todas as movimentações.</li>
+<li>Feche todos os caixas pelo PDV, do jeito normal, enquanto o servidor antigo ainda funciona.</li>
+<li>Confira com o suporte se as vendas do dia já aparecem no ERP, antes de mexer na máquina antiga.</li>
+<li><strong>Deixe a máquina nova pronta antes de começar:</strong> ligada, na rede da loja, com internet e com os instaladores que o suporte passar (passo 9). Do passo 3 até o fim do passo 12, <strong>a loja não deve vender nos caixas</strong>.</li>
+<li>Faça a troca com o suporte acompanhando do começo ao fim.</li>
+<li><strong>Use o console só com o suporte na linha.</strong> Um comando errado pode mudar dados da loja. Digite só os comandos desta página, na tela indicada. Nunca cole ali um comando recebido de outra pessoa.</li>
+<li>Tenha um usuário de administrador no Windows dos dois computadores.</li>
+<li>Se algum caixa usa TEF (o cartão integrado ao PDV), avise o suporte antes de criar um terminal novo: o TEF é configurado em cada terminal.</li>
+<li>Se a máquina antiga também é um caixa e vai continuar sendo, veja antes <strong>Quero continuar usando a máquina antiga como caixa</strong>, em <strong>Deu algum problema?</strong>.</li>
+<li>Se a máquina antiga queimou ou não liga, não comece pelo passo 1: veja antes <strong>A máquina antiga queimou ou não liga</strong>, em <strong>Deu algum problema?</strong>.</li>
 </ul>
-<h2 id="cenarios-especiais">Cenários especiais</h2>
+</div>
+<p>Nos prints, o <strong>quadrado vermelho</strong> mostra onde você deve clicar ou digitar.</p>
+<div class="passos">
+<h2 id="procure-caixas-abertos-no-erp">Procure caixas abertos no ERP</h2>
+<p>No ERP Legado, no menu de cima, clique em <strong>Ponto de Venda</strong> e depois em <strong>Gerência</strong>. Em <strong>Período</strong>, apague a data de início, para a busca pegar também os caixas antigos, e clique em <strong>Filtrar</strong>.</p>
+<p><img alt="Primeira data do Período vazia e botão Filtrar apontado na tela Gerência" loading="lazy" src="../../../imagens/ERP-012/img-002.jpg" /></p>
+<p>Na lista <strong>PDV - Aberturas e Fechamentos</strong>, procure as linhas com a etiqueta <strong>Aberto</strong>. Para achar mais rápido, pressione <strong>Ctrl + F</strong> e digite <code>aberto</code>.</p>
+<p><img alt="Linha de um caixa com a etiqueta Aberto destacada na lista de aberturas e fechamentos" loading="lazy" src="../../../imagens/ERP-012/img-003.jpg" /></p>
+<p>Se não houver nenhum caixa aberto, vá para o passo 3. Se houver e o PDV ainda funcionar, feche o caixa pelo PDV e confira a lista de novo.</p>
+<h2 id="force-o-fechamento-do-caixa-que-ficou-aberto">Force o fechamento do caixa que ficou aberto</h2>
+<p>Faça este passo <strong>só com o suporte acompanhando</strong>, e só se não der para fechar o caixa pelo PDV (por exemplo, porque o servidor queimou). Se o PDV ainda abre, pergunte ao suporte se dá para forçar o fechamento por ele, sem usar o console. Antes, conte o dinheiro da gaveta e anote o valor. Trate o fechamento forçado como uma ação sem volta.</p>
+<ol>
+<li>Na tela <strong>Gerência</strong>, clique na linha do caixa <strong>Aberto</strong>, para ela abrir.</li>
+<li>Pressione <strong>F12</strong>. Abre a janela técnica do navegador. Clique na aba <strong>Console</strong>. Se ela não aparecer, clique nas duas setas (<strong>&gt;&gt;</strong>) ao lado das abas.</li>
+<li>Digite <code>showBtnPosForceClosure();</code> e pressione <strong>Enter</strong>. Se aparecer <code>undefined</code> embaixo, é normal.</li>
+<li>Pressione <strong>F12</strong> de novo, para fechar a janela técnica.</li>
+<li>Na página, abaixo da linha do caixa, clique em <strong>Forçar Fechamento do Caixa</strong> (no quadrado azul do print). Se aparecer uma mensagem de confirmação, confira com o suporte se é o caixa certo antes de confirmar.</li>
+</ol>
+<p><img alt="Aba Console e comando destacados em vermelho, e o botão Forçar Fechamento do Caixa em azul" loading="lazy" src="../../../imagens/ERP-012/img-004.jpg" /></p>
+<p>Repita enquanto houver caixa com a etiqueta <strong>Aberto</strong>.</p>
+<h2 id="tire-o-servidor-antigo-de-cada-pdv">Tire o servidor antigo de cada PDV</h2>
+<p>Este passo também usa o console: faça <strong>só com o suporte acompanhando</strong>. Antes, confira de novo se não há mesa, comanda ou entrega aberta e se a máquina nova está pronta. A partir daqui, a loja não deve vender nos caixas até o fim da troca.</p>
+<ol>
+<li>No menu de cima, clique em <strong>Ponto de Venda</strong> e depois em <strong>Cadastro</strong>.</li>
+<li>Abra o primeiro PDV da lista.</li>
+<li>Pressione <strong>F12</strong> e clique na aba <strong>Console</strong>.</li>
+<li>Digite <code>editServerPos();</code> e pressione <strong>Enter</strong>. O comando serve para mostrar o campo <strong>Applicativo Offline</strong> (escrito assim mesmo na tela), que fica escondido.</li>
+<li>Pressione <strong>F12</strong> de novo, para fechar a janela técnica.</li>
+<li>Anote o servidor que está em <strong>Applicativo Offline</strong> e deixe o campo vazio.</li>
+<li>Clique em <strong>Salvar</strong>.</li>
+</ol>
+<p>Repita em <strong>todos os PDVs</strong> que usam o servidor antigo. Anote o nome de cada um: você vai voltar neles no passo 11. Se algum PDV mostra outro servidor, que não vai ser trocado, não mexa nele antes de perguntar ao suporte.</p>
+<h2 id="pare-o-servidor-e-o-banco-na-maquina-antiga">Pare o servidor e o banco na máquina antiga</h2>
+<p>Feche o PDV em todos os caixas. Depois, na máquina servidora antiga, pressione <strong>Windows + R</strong>, digite <code>services.msc</code> e pressione <strong>Enter</strong>. Na lista de serviços, clique com o botão direito em <strong>CPServerService</strong> e em <strong>Parar</strong>. Faça o mesmo no serviço <strong>MongoDB</strong>.</p>
+<p>Os dois serviços abrem junto com o Windows. Se o computador reiniciar antes do fim do passo 6, pare de novo os que estiverem em execução.</p>
+<p>Se o <strong>CPServerService</strong> não estiver na lista, use o Gerenciador de Tarefas, com o suporte: pressione <strong>Ctrl + Shift + Esc</strong>, abra a aba <strong>Detalhes</strong>, clique com o botão direito em <code>CPServer.exe</code> e em <strong>Finalizar árvore de processos</strong>.</p>
+<h2 id="desinstale-o-mongodb-da-maquina-antiga">Desinstale o MongoDB da máquina antiga</h2>
+<p>Abra o <strong>Painel de Controle</strong> &gt; <strong>Programas</strong> &gt; <strong>Desinstalar um programa</strong>. Encontre o <strong>MongoDB</strong> na lista (o nome tem a versão, como <strong>MongoDB 3.2.22</strong>) e desinstale.</p>
+<p>Na mesma lista fica o <strong>CPServer</strong>. Pergunte ao suporte se ele também deve ser desinstalado: enquanto está instalado, o serviço dele volta a abrir junto com o Windows.</p>
+<h2 id="renomeie-as-pastas-antigas">Renomeie as pastas antigas</h2>
+<p>No Explorador de Arquivos, abra o disco <code>C:</code> e renomeie a pasta <code>data</code> para <code>data.old</code>.</p>
+<p><img alt="Pasta data destacada no disco C do Windows" loading="lazy" src="../../../imagens/ERP-012/img-099.png" /></p>
+<p>Depois, entre no Windows com o mesmo usuário que usa o caixa, pressione <strong>Windows + R</strong>, digite <code>%appdata%</code> e pressione <strong>Enter</strong>. Renomeie a pasta <code>ConnectPlug PDV</code> para <code>ConnectPlug PDV.old</code>. Não faça isso se a máquina vai continuar como caixa, a não ser que o suporte peça. Se essa pasta não existir, o caixa não é usado nesse computador com esse usuário: siga em frente.</p>
+<p><strong>Não apague as pastas.</strong> Com o nome trocado, elas ficam guardadas, caso o suporte precise delas. Se já existir uma pasta com o mesmo nome e <code>.old</code>, não apague: use outro nome, como <code>data.old2</code>.</p>
+<h2 id="troque-o-servidor-no-erp">Troque o servidor no ERP</h2>
+<p>No ERP Legado, clique em <strong>Ponto de Venda</strong> e depois em <strong>Aplicativos</strong>. Encontre o servidor antigo, anote o nome dele e confirme com o suporte se é o certo. Cuidado para não excluir um terminal ou o servidor de outra loja. Só então exclua: trate a exclusão como uma ação sem volta.</p>
+<p>Depois, clique em <strong>Cadastrar novo aplicativo</strong> e em <strong>Novo Servidor</strong>. Preencha com o suporte, use um nome fácil de reconhecer, como "Servidor da loja", e salve. Se a tela não deixar cadastrar, anote a mensagem e fale com o suporte.</p>
+<h2 id="cadastre-o-terminal-do-caixa">Cadastre o terminal do caixa</h2>
+<p>O terminal é o cadastro do computador que tem o PDV. Os outros caixas da loja, que continuam nos mesmos computadores, podem não precisar de um terminal novo. Pergunte ao suporte antes de criar ou excluir o terminal deles.</p>
+<p>Se a máquina nova <strong>não</strong> vai ser um caixa, vá para o passo 9.</p>
+<p>Se ela vai ser um caixa no lugar da máquina antiga, pergunte ao suporte se a loja tem licença para mais um terminal e o que fazer com o terminal antigo. Não exclua nada por conta própria. Abra o terminal antigo e, sem salvar nada, anote como ele está configurado, para repetir no novo.</p>
+<p>Depois, ainda em <strong>Aplicativos</strong>, clique em <strong>Cadastrar novo aplicativo</strong> e em <strong>Novo Terminal</strong>, preencha com o suporte e salve. Se o caixa usa TEF, ele é configurado no novo terminal depois do passo 12, com o suporte: veja <a href="../tef-erp1/">Como configurar o TEF e instalar no PDV no ERP Legado</a>.</p>
+<h2 id="instale-os-aplicativos-na-maquina-nova">Instale os aplicativos na máquina nova</h2>
+<p>Use os instaladores do <strong>CPServer</strong> (o servidor) e do <strong>PDV Desktop</strong> (o caixa) que o suporte passou, na <strong>versão atual</strong>. Não use um instalador antigo, guardado no computador ou num pen drive.</p>
+<p>Na máquina nova, instale o CPServer. Se ela também vai ser um caixa, instale o PDV Desktop. Se tiver dúvida em alguma tela do instalador, ou se o <strong>MongoDB</strong> não aparecer depois na lista de programas do Painel de Controle, fale com o suporte.</p>
+<h2 id="vincule-o-servidor-e-o-caixa-com-o-pin">Vincule o servidor e o caixa com o PIN</h2>
+<ol>
+<li>No ERP, em <strong>Ponto de Venda &gt; Aplicativos</strong>, encontre a linha do novo servidor e clique no ícone verde de seta (<strong>Gerar Pin para acessar o aplicativo</strong>).</li>
+<li>Na máquina nova, abra o <strong>CPServer</strong> e informe o PIN do servidor. O ícone dele é azul e fica perto do relógio do Windows.</li>
+<li>Se não cadastrou um terminal no passo 8, pare aqui e vá para o passo 11. Se cadastrou, gere do mesmo jeito o PIN dele.</li>
+<li>Na máquina nova, abra o <strong>PDV Desktop</strong> e informe o PIN do terminal.</li>
+</ol>
+<p>Cada PIN vale para o seu aplicativo: não troque um pelo outro. Não mande o PIN para ninguém de fora da loja ou do suporte.</p>
+<h2 id="ligue-o-novo-servidor-a-cada-pdv">Ligue o novo servidor a cada PDV</h2>
+<p>Este passo usa o console de novo: faça <strong>só com o suporte acompanhando</strong>. Em <strong>Ponto de Venda &gt; Cadastro</strong>, abra o primeiro PDV, pressione <strong>F12</strong>, digite <code>editServerPos();</code> na aba <strong>Console</strong> e pressione <strong>Enter</strong>, como no passo 3. Feche a janela técnica com <strong>F12</strong>.</p>
+<p>Em <strong>Applicativo Offline</strong>, escolha o <strong>novo servidor</strong> e clique em <strong>Salvar</strong>. Repita em todos os PDVs que você anotou no passo 3. Não deixe nenhum deles com o campo vazio.</p>
+<h2 id="ligue-os-caixas-sincronize-e-confira">Ligue os caixas, sincronize e confira</h2>
+<ol>
+<li>Deixe um IP fixo na máquina nova, como em <a href="../../infraestrutura/ip-fixo-no-windows/">Como fixar o IP do computador no Windows</a>, e anote o número.</li>
+<li>Em cada um dos outros caixas, informe o IP do servidor novo, como em <a href="../../infraestrutura/pdv-offline-rede-local/">Como ligar os PDVs ao servidor pela rede local</a>. No PDV instalado no próprio servidor, o endereço é <code>localhost</code>, que quer dizer "este computador".</li>
+<li>Com o suporte, sincronize primeiro o <strong>CPServer</strong>. Sincronizar é trazer do ERP os produtos e as configurações. Como o banco é novo, pode demorar: não desligue o computador.</li>
+<li>Em cada caixa, abra o PDV, clique no menu de três barras, no canto de cima, à esquerda, e em <strong>Sincronizar</strong> (atalho <strong>Ctrl + S</strong>). Espere terminar.</li>
+</ol>
+<p>Antes de voltar a vender, confira com o suporte:</p>
+<ul>
+<li>se os PDVs aparecem para abrir o caixa;</li>
+<li>se os produtos e os preços estão certos;</li>
+<li>se as impressoras e os outros aparelhos que estavam ligados na máquina antiga, como a balança e o Pinpad, funcionam na nova;</li>
+<li>se a emissão de NFC-e está certa, também sem internet, se a loja usa a contingência.</li>
+</ul>
+</div>
+<div class="admonition note">
+<p class="admonition-title">No ERP 2.0</p>
+<p>Os menus são outros, e a troca não usa o console. Veja <a href="../trocar-servidor-erp2/">Como trocar o computador servidor da loja no ERP 2.0</a>.</p>
+</div>
+<div class="admonition tip">
+<p class="admonition-title">Boas práticas</p>
+<ul>
+<li><strong>Combine a troca para um horário sem movimento</strong>, com todas as mesas, comandas e entregas fechadas.</li>
+<li><strong>Anote o IP do servidor novo</strong> e deixe perto dos caixas.</li>
+<li><strong>Guarde as pastas <code>.old</code></strong> por alguns dias, até confirmar que está tudo certo.</li>
+<li><strong>Anote os nomes</strong> do servidor, dos terminais e dos PDVs antes de excluir ou mudar qualquer coisa.</li>
+</ul>
+</div>
+<h2 id="deu-algum-problema">Deu algum problema?</h2>
 <details class="question">
-<summary>A máquina antiga queimou ou está inacessível</summary>
-<p>Pule a Parte 2. Faça a Parte 1 (fechamento forçado e limpeza do servidor em cada PDV), depois a Parte 3 e a Parte 4 na máquina nova.</p>
+<summary>A máquina antiga queimou ou não liga</summary>
+<p>Antes de tudo, pergunte ao suporte se dá para recuperar algo do disco da máquina antiga, e guarde esse disco. As mesas, comandas e entregas abertas ficam só nela, e pode haver vendas que ainda não foram para o ERP. Separe os cupons e as anotações do dia para conferir.</p>
+<p>Depois, com o suporte, force o fechamento dos caixas que ficaram abertos (passos 1 e 2) e tire o servidor antigo de cada PDV (passo 3). Pule os passos 4 a 6 e siga do passo 7 em diante, com a máquina nova.</p>
 </details>
 <details class="question">
-<summary>A máquina veio de outra loja (outra conta no mesmo hardware)</summary>
-<p>Veja o mesmo cenário em <a href="../trocar-servidor-erp2/">Como trocar o computador servidor da loja no ERP 2.0</a>: a limpeza local (servidor, pasta <code>data</code> e pasta do PDV em <code>%appdata%</code>) é parecida nas duas versões.</p>
+<summary>O computador é o mesmo: o banco corrompeu ou ele vai ser formatado</summary>
+<p>Faça com o suporte todos os passos, usando o mesmo computador como máquina antiga e nova. No passo 5, pergunte se o CPServer também deve ser desinstalado, antes de instalar de novo no passo 9. Se vai formatar, faça isso só depois do passo 6. Antes de formatar, copie a pasta <code>data.old</code> e a pasta do PDV para um pen drive ou HD externo: a formatação apaga o que está no disco.</p>
 </details>
-<p><strong>Relacionados:</strong> <a href="../trocar-servidor-erp2/">Como trocar o computador servidor da loja no ERP 2.0</a></p>
-<p><span class="palavras-chave">trocar servidor erp 1 legado migração cpserver mongodb forçar fechamento do caixa console f12 showbtnposforceclosure editserverpos pin aplicativos erp legado</span></p>
+<details class="question">
+<summary>A máquina nova veio de outra loja (outra conta no mesmo computador)</summary>
+<p>Confirme antes que a loja antiga <strong>não usa mais esse computador</strong>: a limpeza tira dele o servidor e o caixa dela, com as mesas, comandas e entregas abertas.</p>
+<p>O computador tem arquivos da conta anterior. Com o suporte acompanhando, faça nele os passos 4 a 6, usando nas pastas o nome da loja antiga (ex.: <code>data.loja_antiga.old</code> e <code>ConnectPlug PDV.loja_antiga.old</code>). Depois, entre no ERP da <strong>nova conta</strong> e siga do passo 7 em diante. Se a nova conta já tinha um servidor em uso, faça antes os passos 1 a 6 nela, com o servidor que vai sair.</p>
+</details>
+<details class="question">
+<summary>Quero continuar usando a máquina antiga como caixa</summary>
+<p>Avise o suporte antes de começar. Nesse caso, o PDV não precisa ser desinstalado: faça os passos 4 a 6, mas <strong>não renomeie a pasta <code>ConnectPlug PDV</code></strong>, e não exclua o terminal desse caixa. No passo 12, troque o endereço do servidor nele, de <code>localhost</code> para o IP do servidor novo. Pergunte ao suporte se é preciso instalar o CPServer de novo nessa máquina.</p>
+</details>
+<details class="question">
+<summary>A tecla F12 não abre a janela técnica</summary>
+<p>Em alguns notebooks é preciso segurar a tecla <strong>Fn</strong> junto com <strong>F12</strong>. No Chrome e no Edge, <strong>Ctrl + Shift + J</strong> também abre o console.</p>
+</details>
+<details class="question">
+<summary>Digitei o comando e o botão ou o campo não apareceu</summary>
+<p>Confira se você está na tela certa (<strong>Gerência</strong>, com a linha do caixa aberta, para o fechamento; o cadastro de um PDV, para o servidor) e se o comando está igual ao da página, com as letras maiúsculas e minúsculas. Se continuar, pare e fale com o suporte. Não tente outros comandos.</p>
+</details>
+<details class="question">
+<summary>Não consigo renomear uma pasta</summary>
+<p>A pasta está em uso. Para a pasta <code>data</code>, confira se os serviços <strong>CPServerService</strong> e <strong>MongoDB</strong> foram parados (passo 4). Para a pasta <code>ConnectPlug PDV</code>, feche o PDV. Se continuar, fale com o suporte.</p>
+</details>
+<details class="question">
+<summary>O caixa não conecta no servidor novo</summary>
+<p>Confira se o servidor recebeu o PIN dele (passo 10), se o PDV está com o novo servidor em <strong>Applicativo Offline</strong> (passo 11) e se o caixa usa o IP do servidor novo (passo 12). Veja também se os dois computadores estão na mesma rede. O firewall do Windows na máquina nova também pode bloquear a conexão: não mude nada nele sem o suporte. Se continuar, fale com o suporte e informe o nome do servidor e do caixa.</p>
+</details>
+<details class="question">
+<summary>A loja emite NFC-e sem internet (contingência)</summary>
+<p>A série de notas da NFC-e também pode estar ligada ao servidor antigo. Antes de voltar a vender, peça ao suporte para conferir, na série da NFC-e, nas configurações fiscais, se o servidor novo está escolhido no campo do aplicativo. Não mude o número nem a série da nota.</p>
+</details>
+<p><strong>Relacionados:</strong> <a href="../trocar-servidor-erp2/">Como trocar o computador servidor da loja no ERP 2.0</a> · <a href="../../infraestrutura/pdv-offline-rede-local/">Como ligar os PDVs ao servidor pela rede local</a> · <a href="../../infraestrutura/ip-fixo-no-windows/">Como fixar o IP do computador no Windows</a> · <a href="../tef-erp1/">Como configurar o TEF e instalar no PDV no ERP Legado</a> · <a href="../suporte-geral-erp1/">Guia geral de suporte do ERP Legado</a></p>
+<p><span class="palavras-chave">trocar servidor migração computador servidor computador novo formatar erp legado erp 1 versão anterior cplug server cpserver cpserverservice services.msc parar serviço mongodb banco corrompido pasta data appdata connectplug pdv forçar fechamento do caixa caixa aberto gerência console f12 showbtnposforceclosure editserverpos applicativo offline aplicativo offline novo servidor novo terminal gerar pin vincular instalador mesas comandas delivery perdidos</span></p>
 
 
 
@@ -4476,13 +4766,13 @@
         
         
           
-          <a href="../contrato-de-cartoes-legado/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Configuração de contrato de cartões (ERP Legado)">
+          <a href="../contrato-de-cartoes-legado/" class="md-footer__link md-footer__link--next" aria-label="Próximo: Como cadastrar o contrato de cartões no ERP Legado">
             <div class="md-footer__title">
               <span class="md-footer__direction">
                 Próximo
               </span>
               <div class="md-ellipsis">
-                Configuração de contrato de cartões (ERP Legado)
+                Como cadastrar o contrato de cartões no ERP Legado
               </div>
             </div>
             <div class="md-footer__button md-icon">
