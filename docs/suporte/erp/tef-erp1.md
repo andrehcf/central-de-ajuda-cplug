@@ -17,7 +17,7 @@ atualizado: 2026-11-12
 !!! info "Antes de começar"
     - Módulo de TEF contratado e ativo no plano (uma licença para cada terminal TEF físico).
     - Pinpad ligado via USB, com os drivers do fabricante instalados e funcionando no Windows.
-    - Contrato de cartões criado: veja [Configuração de contrato de cartões (ERP Legado)](contrato-de-cartoes-legado.md).
+    - Contrato de cartões criado: veja [Como cadastrar o contrato de cartões no ERP Legado](contrato-de-cartoes-legado.md).
 
 ## Parte 1: VPN e ID SiTef no ERP Legado
 
@@ -32,7 +32,7 @@ atualizado: 2026-11-12
 
 ## Parte 2: contrato de cartão
 
-Crie ou altere o contrato de cartões com o provedor TEF correspondente, como em [ERP-004](contrato-de-cartoes-legado.md).
+Crie ou altere o contrato de cartões com o provedor TEF correspondente, como em [Como cadastrar o contrato de cartões no ERP Legado](contrato-de-cartoes-legado.md).
 
 ## Parte 3: instalação no PDV (frente de caixa)
 

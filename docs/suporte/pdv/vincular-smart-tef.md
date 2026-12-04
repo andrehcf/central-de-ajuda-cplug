@@ -67,7 +67,7 @@ Por fim, sincronize o PDV: volte à tela inicial, clique no menu de três barras
 </div>
 
 !!! note "No ERP Legado"
-    O que muda é o cadastro do contrato de cartões. Veja [Configuração de contrato de cartões (ERP Legado)](../erp/contrato-de-cartoes-legado.md).
+    O que muda é o cadastro do contrato de cartões. Veja [Como cadastrar o contrato de cartões no ERP Legado](../erp/contrato-de-cartoes-legado.md).
 
 !!! tip "Boas práticas"
     - **Identifique cada maquininha** com o nome do caixa (ex.: uma etiqueta "Caixa 1"), para não trocar os aparelhos.
