@@ -97,6 +97,6 @@ Clique na **seta** (**›**) no fim da linha do caixa. A seta vira **∨** e abr
 ??? question "A diferença está grande e não sei o motivo"
     Abra o detalhe por forma de pagamento para ver onde está a diferença. Se o valor informado estiver zerado, confira com o operador o que foi informado no fechamento. Se continuar a dúvida, fale com o suporte.
 
-**Relacionados:** [Como configurar o terminal de vendas](../ponto-de-venda/configurar-terminal.md) · [Fechamento de caixa com vários PDVs](../suporte/pdv/fechamento-com-varios-pdvs.md) · [Como ver o relatório de vendas](vendas.md) · [Como usar o painel Visão geral](visao-geral.md)
+**Relacionados:** [Como configurar o terminal de vendas](../ponto-de-venda/configurar-terminal.md) · [Como centralizar o fechamento de caixa com vários PDVs](../suporte/pdv/fechamento-com-varios-pdvs.md) · [Como ver o relatório de vendas](vendas.md) · [Como usar o painel Visão geral](visao-geral.md)
 
 <span class="palavras-chave">fechamento de caixa fechar caixa abrir caixa relatório de fechamento de pdv caixa aberto caixa em aberto diferença de caixa falta sobra quebra de caixa valor registrado valor informado conferência de caixa operador pdv dinheiro cartão voucher cancelados</span>
