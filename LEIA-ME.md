@@ -10,6 +10,7 @@ Site de manuais para os clientes da CPlug. Cada manual é um arquivo de texto (M
 | `docs/imagens/<código>/` | Os prints de cada manual, já com as marcações vermelhas. Ex.: `docs/imagens/03.04/` |
 | `docs/stylesheets/cplug.css` | Cores, fonte e componentes do manual de identidade |
 | `overrides/` | Página inicial (`home.html`) e o selo com o código do manual (`main.html`) |
+| `referencias/` | Material de consulta que não vai para o site. Ex.: `referencias/erp1/suporte-geral.md`, o guia do suporte sobre o ERP 1 (sistema antigo) |
 | `mkdocs.yml` | Configuração e o menu lateral (`nav`) |
 | `.github/workflows/publicar.yml` | Publica o site sozinho a cada envio para a branch `main` |
 
