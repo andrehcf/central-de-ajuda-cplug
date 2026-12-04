@@ -11,7 +11,7 @@ Retaguarda: servidor local, contratos de cartão, impressão, chopp e TEF.
 <div class="cplug-lista" markdown>
 [<span class="cplug-codigo">ERP-001</span> Como resolver a impressora que não aparece na impressão parcial de mesas](impressora-impressao-parcial.md)
 [<span class="cplug-codigo">ERP-002</span> Como trocar o computador servidor da loja no ERP 2.0](trocar-servidor-erp2.md)
-[<span class="cplug-codigo">ERP-003</span> Migração e troca de servidor local (ERP Legado / CPlug Server)](trocar-servidor-erp1.md)
+[<span class="cplug-codigo">ERP-003</span> Como trocar o computador servidor da loja no ERP Legado](trocar-servidor-erp1.md)
 [<span class="cplug-codigo">ERP-004</span> Como cadastrar o contrato de cartões no ERP Legado](contrato-de-cartoes-legado.md)
 [<span class="cplug-codigo">ERP-005</span> Saldo de abertura do PDV (ERP Legado)](saldo-de-abertura-erp1.md)
 [<span class="cplug-codigo">ERP-006</span> Como escolher a impressão fracionada ou agrupada dos atributos](impressao-de-atributos.md)

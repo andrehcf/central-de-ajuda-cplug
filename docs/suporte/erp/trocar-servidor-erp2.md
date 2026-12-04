@@ -106,7 +106,7 @@ Em **Terminais & Dispositivos**, clique nos **três pontos** do servidor e em **
 </div>
 
 !!! note "No ERP Legado"
-    Os cadastros do servidor e do caixa ficam em **Ponto de Venda > Aplicativos**. Veja [Migração e troca de servidor local (ERP Legado / CPlug Server)](trocar-servidor-erp1.md).
+    Os cadastros do servidor e do caixa ficam em **Ponto de Venda > Aplicativos**. Veja [Como trocar o computador servidor da loja no ERP Legado](trocar-servidor-erp1.md).
 
 !!! tip "Boas práticas"
     - **Combine a troca para um horário sem movimento**, com todas as mesas, comandas e entregas fechadas.
@@ -127,6 +127,6 @@ Em **Terminais & Dispositivos**, clique nos **três pontos** do servidor e em **
 ??? question "O caixa não conecta no servidor novo"
     Confira se os dois aplicativos foram vinculados (passo 9) e se o servidor tem IP fixo. Se continuar, fale com o suporte e informe o nome do servidor e do caixa.
 
-**Relacionados:** [Migração e troca de servidor local (ERP Legado / CPlug Server)](trocar-servidor-erp1.md) · [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md) · [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md)
+**Relacionados:** [Como trocar o computador servidor da loja no ERP Legado](trocar-servidor-erp1.md) · [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md) · [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md)
 
 <span class="palavras-chave">trocar servidor migração computador servidor computador novo formatar cplug server cpserver cpserverservice services.msc parar serviço mongodb banco corrompido pasta data appdata connectplug pdv revogar licença excluir pdv desktop novo dispositivo novo pdv desktop módulos habilitados caixa servidor baixar aplicativos instalador vincular aplicativo endereço ip mesas comandas delivery perdidos</span>
