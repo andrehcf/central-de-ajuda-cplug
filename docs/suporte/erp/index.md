@@ -20,4 +20,5 @@ Retaguarda: servidor local, contratos de cartão, impressão, chopp e TEF.
 [<span class="cplug-codigo">ERP-009</span> Como cadastrar o chopp com baixa em litros do barril](cadastro-de-chopp.md)
 [<span class="cplug-codigo">ERP-010</span> Configuração e instalação da integração TEF (ERP Legado)](tef-erp1.md)
 [<span class="cplug-codigo">ERP-011</span> Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md)
+[<span class="cplug-codigo">ERP-012</span> Guia geral de suporte do ERP Legado](suporte-geral-erp1.md)
 </div>

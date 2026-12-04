@@ -6,7 +6,7 @@ hide:
 
 # Suporte técnico
 
-Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 35 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
+Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 36 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
 
 !!! info "Para quem é esta seção"
     Estes procedimentos são técnicos e mexem em pastas, processos e configurações do Windows e do servidor local. Se você é cliente e não tem certeza do que fazer, fale com o suporte antes.
@@ -35,6 +35,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 [<span class="cplug-codigo">ERP-009</span> Como cadastrar o chopp com baixa em litros do barril](erp/cadastro-de-chopp.md)
 [<span class="cplug-codigo">ERP-010</span> Configuração e instalação da integração TEF (ERP Legado)](erp/tef-erp1.md)
 [<span class="cplug-codigo">ERP-011</span> Como configurar o TEF no ERP 2.0 e instalar no PDV](erp/tef-erp2.md)
+[<span class="cplug-codigo">ERP-012</span> Guia geral de suporte do ERP Legado](erp/suporte-geral-erp1.md)
 </div>
 
 ## [Fiscal](fiscal/index.md)

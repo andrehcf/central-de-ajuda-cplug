@@ -1,6 +1,19 @@
-# Suporte geral – ERP 1 (sistema antigo)
+---
+title: Guia geral de suporte do ERP Legado
+description: Coletânea de procedimentos do suporte no ERP Legado (ERP 1): produção, estoque, impressão, balança, integrações (Bling, iFood, Delivery VIP), fiscal, TEF, servidor local e PDV.
+codigo: "ERP-012"
+modulo: Suporte técnico
+atualizado: 2026-12-04
+---
 
-> Material de referência do suporte sobre o **ERP 1** (o sistema antigo da CPlug), convertido do documento "Gemini - Suporte Geral". Não faz parte do site da Central de Ajuda. Dados de clientes e de colegas foram cobertos com tarja nas imagens, e os procedimentos de uso exclusivo do suporte foram retirados.
+# Guia geral de suporte do ERP Legado
+
+<div class="cplug-meta" markdown>:material-book-open-variant: Guia · Consulta · :material-tag-outline: ERP Legado · :material-calendar-check: Atualizado em 04/12/2026</div>
+
+**Quando usar:** para consultar rapidamente como resolver os casos mais comuns de atendimento no **ERP Legado** (ERP 1). Cada assunto tem o seu título: use o índice ao lado ou a busca do navegador (**Ctrl + F**).
+
+!!! info "Sobre este guia"
+    Material de consulta do suporte, reunido a partir do documento "Suporte Geral". Os caminhos de menu são os do ERP Legado. Nas imagens, os dados de clientes e de pessoas foram cobertos com tarja cinza.
 
 ## Produção/Processo Produtivo e Produção Automática. (resumo)
 
@@ -352,7 +365,7 @@ Para realizar a criação de um ponto de impressão novo pelo ERP, caso o client
 
 **obs: no servidor cprint, não é necessariamente com o ip do computador servidor/principal do cliente, o cprint seria o que faz a comunicação da impressora com o sistema.**
 
-![](imagens/img-005.png)
+![](../../imagens/ERP-012/img-005.png)
 
 **1- Cprint**
 
@@ -360,15 +373,15 @@ Para realizar a criação de um ponto de impressão novo pelo ERP, caso o client
 
 **● impressora de rede, tambem precisa ser com um servidor cprint local, mesmo que ela seja usada por outros dispositivos**
 
-![](imagens/img-006.png)
+![](../../imagens/ERP-012/img-006.png)
 
-![](imagens/img-007.png)
+![](../../imagens/ERP-012/img-007.png)
 
 ● caso a impressora via USB seja utilizada por outros dispositivos, no ip do servidor Cprint, precisa ser informado o **IP do computador que possui a impressora conectada**
 
-![](imagens/img-008.png)
+![](../../imagens/ERP-012/img-008.png)
 
-![](imagens/img-009.png)
+![](../../imagens/ERP-012/img-009.png)
 
 **2- Ponto de impressão**
 
@@ -376,43 +389,43 @@ Para realizar a criação de um ponto de impressão novo pelo ERP, caso o client
 
 ● no tipo de porta ou IP, é preciso indicar as informações para a conexão com a impressora, caso seja **impressora via USB**, é preciso indicar o \\127.0.0\ ou \\localhost\ + o nome do compartilhamento da impressora, que por padrão, deixamos como “localhost”
 
-![](imagens/img-010.png)
+![](../../imagens/ERP-012/img-010.png)
 
-![](imagens/img-011.png)
+![](../../imagens/ERP-012/img-011.png)
 
 ● para impressora via **rede**, é preciso informar somente o ip da impressora
 
-![](imagens/img-012.png)
+![](../../imagens/ERP-012/img-012.png)
 
-![](imagens/img-013.png)
+![](../../imagens/ERP-012/img-013.png)
 
 ● para impressora de rede conectada ao **totem (mini cpu)** é preciso informar na porta/ip, somente a descrição **USB**, para impressora de rede, seguir orientação acima
 
-![](imagens/img-014.png)
+![](../../imagens/ERP-012/img-014.png)
 
 ● para etiquetadora, na porta/ip, é preciso colocar 127.0.0.1, sendo possível até o momento somente a utilização de etiquetadora via USB
 
 ● em Nome/Descrição e Impressora, é preciso informar o mesmo nome do dispositivo configurado no windows OBS: o nome de compartilhamento no windows precisa ser o mesmo
 
-![](imagens/img-015.png)
+![](../../imagens/ERP-012/img-015.png)
 
-![](imagens/img-016.png)
+![](../../imagens/ERP-012/img-016.png)
 
 ● para balança, é preciso informar a porta COM em que a balança está conectada
 
-![](imagens/img-017.png)
+![](../../imagens/ERP-012/img-017.png)
 
 **3- definindo ponto de impressão**
 
 ● para o ponto de impressão de parcial da mesa/comanda, é preciso definir o ponto de impressão de atendimento, dentro das configurações do PDV, no ERP, este ponto será o mesmo para toda a conta
 
-![](imagens/img-018.png)
+![](../../imagens/ERP-012/img-018.png)
 
 ● para definir onde será impresso as notas, relatório gerencial, cupom de troca, sangrias/reforços, fichas de consumos, é preciso indicar dentro do ponto de venda, indo em
 
 “ponto de venda > cadastro”, ou pelo PDV vindulando a impressora ao PDV (impressora vinculada, indicada pela faixa cinza)
 
-![](imagens/img-019.png)
+![](../../imagens/ERP-012/img-019.png)
 
 ● para a impressão de pedidos/comandas de produção, é preciso definir o ponto de impressão dentro dos produtos **obs: esta configuração só se aplicará a pedidos realizados apos a configuração e sincronização do PDV**
 
@@ -482,7 +495,7 @@ reg add HKLM\SYSTEM\CurrentControlSet\Control\Print /v DnsOnWire /t REG_DWORD /d
 
 3 - reinicie o serviço de spooler de impressão (net stop spooler e net start spooler)
 
-![](imagens/img-021.png)
+![](../../imagens/ERP-012/img-021.png)
 
 gpedit.msc - habilita a config marcada.
 
@@ -538,7 +551,7 @@ Uma vez que o arquivo seja importado com sucesso, uma mensagem de confirmação 
 
 ## Integracao PDV + AppPontePDV
 
-![](imagens/img-022.png)
+![](../../imagens/ERP-012/img-022.png)
 
 No disco local C:\ no servidor, temos que criar a pasta chamada:  
 catracaAppPonte.
@@ -584,7 +597,7 @@ TEF. O caminho é ERP > Financeiro > Contratos de Cartões > Nova Configuração
 
 Passo 1: No seu ERP, vá até Ponto de Venda > Aplicativos
 
-![](imagens/img-023.png)
+![](../../imagens/ERP-012/img-023.png)
 
 Passo 2: Identifique o aplicativo PDV Android que irá utilizar e clique no ícone indicado para
 
@@ -596,7 +609,7 @@ Importante: Caso o seu aplicativo PDV Android não esteja listado entre os seus 
 
 clique em + Cadastrar novo aplicativo > Novo PDV Android, preencha com o NOME e salve.
 
-![](imagens/img-024.png)
+![](../../imagens/ERP-012/img-024.png)
 
 Passo 3: Abra o aplicativo Tray PDV e preencha com o código de login e PIN.
 
@@ -681,7 +694,7 @@ Se o pedido não estiver indo para o entregador, revise o método de pagamento u
 
 ### Integração sem autenticação
 
-![](imagens/img-025.png)
+![](../../imagens/ERP-012/img-025.png)
 
 excluir integração e ativar novamente
 
@@ -693,53 +706,53 @@ alterar qualquer coisa no nome dele na bling e sincronizar novamente
 
 validar se o cód de barras na bling está no campo SKU e opção abaixo está marcada
 
-![](imagens/img-026.png)
+![](../../imagens/ERP-012/img-026.png)
 
 ### Erro de pedido de venda nos logs
 
-![](imagens/img-027.png)
+![](../../imagens/ERP-012/img-027.png)
 
   
 
-![](imagens/img-028.png)
+![](../../imagens/ERP-012/img-028.png)
 
-![](imagens/img-029.png)
+![](../../imagens/ERP-012/img-029.png)
 
-![](imagens/img-030.png)
+![](../../imagens/ERP-012/img-030.png)
 
 ### Produto não encontrado, id inválido
 
-![](imagens/img-031.png)
+![](../../imagens/ERP-012/img-031.png)
 
 produto criado na cplug, não possui na bling
 
 ### A data para a geração das parcelas é inválida (DataSaida)
 
-![](imagens/img-032.png)
+![](../../imagens/ERP-012/img-032.png)
 
 configurar na bling em engrenagem > todas as configurações > vendas >vendas
 
 a data para geração da parcela da venda precisa ficar na data da venda
 
-![](imagens/img-033.png)
+![](../../imagens/ERP-012/img-033.png)
 
 ### Não foi encontrado o contato com o id informado
 
-![](imagens/img-034.png)
+![](../../imagens/ERP-012/img-034.png)
 
-![](imagens/img-035.png)
+![](../../imagens/ERP-012/img-035.png)
 
 vinculando a outro cliente, ou consumidor final a venda subiu, porem não entendi o motivo do erro
 
 ### Contato da venda é obrigatório
 
-![](imagens/img-036.png)
+![](../../imagens/ERP-012/img-036.png)
 
 verificar se os vendedores que possui na cplug são os mesmos da Bling (incluir * nos vendedores da bling e sincronizar)  
   
 vendedores que não mostrar com *, não possui na bling, se utilizados para a venda, dará erro para subir a venda para a bling.
 
-![](imagens/img-037.png)
+![](../../imagens/ERP-012/img-037.png)
 
 ### Fluxos resolutivos - Bling
 
@@ -771,17 +784,17 @@ As vendas feitas na Cplug fizeram integração na Bling porem não foi descontad
 Solução:  
 Dentro do site administrativo da Bling, você irá no icone de “engrenagem” e procurar por “Gerenciador de transições”  
 
-![](imagens/img-038.png)
+![](../../imagens/ERP-012/img-038.png)
 
 Dentro do “Gerenciador de transições” você irá selecionar o Estado de origem: Em aberto e marcar na situação “Atendido” Lançar estoque e lançar Contas para contabilizar o estoque corretamente  
 
-![](imagens/img-039.png)
+![](../../imagens/ERP-012/img-039.png)
 
-![](imagens/img-040.png)
+![](../../imagens/ERP-012/img-040.png)
 
 Agora, para retornar o estoque quando a venda for cancelada, ainda na mesma pagina de Estado de origem você irá em “Cancelado” e “Estornar Estoque” e “Estornar contas”
 
-![](imagens/img-041.png)
+![](../../imagens/ERP-012/img-041.png)
 
 **Qual o principal benefício da integração Bling + Cplug?**  
 O principal benefício é centralizar a gestão do negócio. A Bling atua como um hub para marketplaces e as vendas da loja física (PDV Cplug) são enviadas para a Bling. Isso permite unificar a gestão de estoque, financeiro e vendas em uma única plataforma.  
@@ -838,17 +851,17 @@ O PDV (ou totem de autoatendimento) envia o pedido para o ERP e o ERP envia pedi
 
 MENU -> DeliveryStore
 
-![](imagens/img-042.png)
+![](../../imagens/ERP-012/img-042.png)
 
 No canto superior direito, no botão azul “Autorizar Aplicativo:
 
-![](imagens/img-043.png)
+![](../../imagens/ERP-012/img-043.png)
 
 Informe o token da CPlug (o suporte fornece o token).
 
 Feito isso, será criado o APP CPlug, conforme imagem acima. Cliente nele:
 
-![](imagens/img-044.png)
+![](../../imagens/ERP-012/img-044.png)
 
 Esse token gerado é informado na integração no CPlug (ENGRENAGEM -> Integrações -> Delivery VIP)
 
@@ -1050,15 +1063,15 @@ lembrando que o cliente deve ter o FACILITA NFe em seu plano.
 
 Ir em Financeiro > Facilita NFe
 
-![](imagens/img-045.png)
+![](../../imagens/ERP-012/img-045.png)
 
 na tela do Facilita, ir em “emitidos”
 
-![](imagens/img-046.png)
+![](../../imagens/ERP-012/img-046.png)
 
 Ir em “Envios Automáticos” e cadastrar um novo email com o dia em que será feito o envio de forma automatica das XMLs emitidas no periodo.
 
-![](imagens/img-047.png)
+![](../../imagens/ERP-012/img-047.png)
 
 ## 🔄 Devolução
 
@@ -1163,23 +1176,23 @@ indo na engrenagem > dados da empresa
 
 1- É preciso que a conta possua CNPJ e nome fantasia preenchido (estes dados sairão nas impressões de notas, relatório gerenciais, etc)
 
-![](imagens/img-048.png)
+![](../../imagens/ERP-012/img-048.png)
 
 2- Precisa estar em ambiente de produção *com exceção do Mato Grosso do Sul,precisará realizar a emissão em homologação primeiramente*
 
-![](imagens/img-049.png)
+![](../../imagens/ERP-012/img-049.png)
 
 3- Selecionar o regime tributário (Código de Regime Tributário - CRT) e a inscrição estadual
 
 * caso a empresa seja isenta de ICMS, marcar a caixinha de isenção, se marcar sem ser isento, dará erro *
 
-![](imagens/img-050.png)
+![](../../imagens/ERP-012/img-050.png)
 
 4- É preciso que tenha os grupos/situações de ICMS e PIS/COFINS (informações obrigatórias) Grupos de IPI dependerá do produto  
   
 indo na engrenagem > configurações fiscais
 
-![](imagens/img-051.png)
+![](../../imagens/ERP-012/img-051.png)
 
 #### Geral por produtos
 
@@ -1194,7 +1207,7 @@ CEST (Código Especificador da Substituição Tributária) = identifica os produ
 
 dados em vermelho, são obrigatórios para a emissão da nota
 
-![](imagens/img-052.png)
+![](../../imagens/ERP-012/img-052.png)
 
 ICMS (Imposto sobre Circulação de Mercadorias e Serviços) = Imposto não-cumulativo que incide sobre as operações relativas à circulação de mercadorias e prestações de serviços
 
@@ -1206,7 +1219,7 @@ PIS/COFINS (Programa de Integração Social/Contribuição para Financiamento da
 
 **Caso o cliente tenha muiti-empresas, validar se as informações serão para todas as lojas, pois deixando a opção marcada em “sim” ficará o mesmo dados para todas**
 
-![](imagens/img-053.png)
+![](../../imagens/ERP-012/img-053.png)
 
 #### Quando NFC-e/NF-e
 
@@ -1217,7 +1230,7 @@ Criar série de nota fiscal para NFCe, se atentando a numeração preenchida no 
 se o cliente nunca emitiu, preencher numero 0, pois a proxima nota, será a numero 1.  
 se o cliente já emitiu notas, preencher o numero em que ele parou. Se a ultima emitida, mesmo que em outro sistema seja a 200, preencher 200, para que na Cplug, emita a 201. sempre preencher o numero da ultima nota já emitida pelo CNPJ.
 
-![](imagens/img-054.png)
+![](../../imagens/ERP-012/img-054.png)
 
 Realizar o preenchimento do CSC Token e ID token
 
@@ -1227,7 +1240,7 @@ caso cliente não possua CSC token, no link abaixo consta manual para gerar.
 
 [Como realizar credenciamento NFCe/CSC](https://docs.google.com/document/d/e/2PACX-1vTKnHjWXseiP4pnmwNX675fBu7i0j9bH1Kgtj9_MmR1KMT8XhxEPKFJDLVkDI-_-qLheitotGHe3hbT/pub)
 
-![](imagens/img-055.png)
+![](../../imagens/ERP-012/img-055.png)
 
 #### Quando NFC-e em contingência
 
@@ -1235,15 +1248,15 @@ Configurar na engrenagem > configurações fiscais > série de notas fiscais
 
 Na série de notas de **NFC-e**, é preciso selecionar o Servidor no campo aplicativo (identificado no proximo passo)
 
-![](imagens/img-056.png)
+![](../../imagens/ERP-012/img-056.png)
 
 Identificar aplicativo tipo Servidor em ponto de venda > aplicativos
 
-![](imagens/img-057.png)
+![](../../imagens/ERP-012/img-057.png)
 
 **Marcar para gerar nota fiscal em contingência**
 
-![](imagens/img-058.png)
+![](../../imagens/ERP-012/img-058.png)
 
 #### Quando SAT/MFE
 
@@ -1260,15 +1273,15 @@ Identificar aplicativo tipo Servidor em ponto de venda > aplicativos
 
 7- informar o código HASH (assinatura digital), que o suporte gera
 
-![](imagens/img-059.png)
+![](../../imagens/ERP-012/img-059.png)
 
 Apos configuração no ERP, realizar a seleção do SAT em “ponto de venda > cadastro”
 
-![](imagens/img-060.png)
+![](../../imagens/ERP-012/img-060.png)
 
 Selecionar o SAT em “ponto de venda > aplicativos” na aplicação tipo “terminal”
 
-![](imagens/img-061.png)
+![](../../imagens/ERP-012/img-061.png)
 
   
   
@@ -1291,12 +1304,12 @@ se o cliente NUNCA emitiu nota pelo CNPJ (validar junto com o cliente) alem do r
 
 Ao informar um endereço de Santa Catarina, será aberto modal para seleção para ser fiscal ou não, apos escolhido, não será possível a alteração, sendo preciso a troca de conta para optar por outra opção.
 
-![](imagens/img-062.png)
+![](../../imagens/ERP-012/img-062.png)
 
   
   
 
-![](imagens/img-063.png)
+![](../../imagens/ERP-012/img-063.png)
 
   
   
@@ -1305,7 +1318,7 @@ Ao informar um endereço de Santa Catarina, será aberto modal para seleção pa
 Necessário possuir seguintes séries de notas:  
   
 
-![](imagens/img-064.png)
+![](../../imagens/ERP-012/img-064.png)
 
 - 1 série de DAV - Santa Catarina  
  - 2 séries de NFC-e, uma na série 001 e outra na série 002, uma com o aplicativo offline e outra sem, validar se o mesmo já emitiu notas em algum momento, se emitiu, corrigir a numeração para a ultima emitida.  
@@ -1320,26 +1333,26 @@ Caso não possua, criar numero de série e nota de acordo com numeração valida
 se o cliente nunca emitiu, preencher numero 0, pois a proxima nota, será a numero 1.  
 se o cliente já emitiu notas, preencher o numero em que ele parou. Se a ultima emitida, mesmo que em outro sistema seja a 200, preencher 200, para que na Cplug, emita a 201. sempre preencher o numero da ultima nota já emitida pelo CNPJ.
 
-![](imagens/img-065.png)
+![](../../imagens/ERP-012/img-065.png)
 
 é possivel realizar a emissão de uma NF manual, sendo necessário realizar desta forma para as notas de ajuste, complementar, devolução, ou até uma normal.
 
 *Emitindo a NF manualmente, ela não será atrelada a uma venda/contas a receber/contas a pagar/movimentação de estoque*
 
-![](imagens/img-066.png)
+![](../../imagens/ERP-012/img-066.png)
 
 Para notas de devolução, complementar ou de ajuste, é preciso utilizar a chave de acesso da nota a ser referenciada.
 
 Em caso de nota de devolução, utilizar a chave de acesso da nota de compra do produto a ser devolvido, é possivel indicar a chave de mais de uma nota de compra, caso seja do mesmo fornecedor, para a devolução de vários itens de várias notas, em uma única emissão.
 
-![](imagens/img-067.png)
+![](../../imagens/ERP-012/img-067.png)
 
 Os dados do cliente, serão os dados do destinatário da nota, em caso de nota de devolução, o destinatário/cliente, será o fornecedor/a pessoa ou empresa quem o produto a ser devolvido foi comprado
 
 é possivel informar um cliente já cadastrado, ou informar os dados do mesmo manualmente, sendo preciso todos os dados marcados em vermelho.  
   
 
-![](imagens/img-068.png)
+![](../../imagens/ERP-012/img-068.png)
 
 1- No campo de natureza da operação deve se informar (digitar manualmente) a finalidade da nota (VENDA, DEVOLUÇÃO, AJUSTE, ETC)
 
@@ -1379,27 +1392,27 @@ Os dados do cliente, serão os dados do destinatário da nota, em caso de nota d
 
 19- se informado valores de despesas, se valor somará a BC do ICMS/ BC do ICMS ST/BC do IPI
 
-![](imagens/img-069.png)
+![](../../imagens/ERP-012/img-069.png)
 
 Em casos de frete informado, cliente pode optar por selecionar a transportadora, selecionando a mesma, previamente criada em “estoque > transportadoras”
 
-![](imagens/img-070.png)
+![](../../imagens/ERP-012/img-070.png)
 
 Produto da nota por ser selecionado entre os produtos que possuem já criados no campo “Produto” ou pode ser informado manualmente, informando todos os campos em vermelho.  
   
 ***Campo descrição = nome/título do produto***
 
-![](imagens/img-071.png)
+![](../../imagens/ERP-012/img-071.png)
 
-![](imagens/img-072.png)
+![](../../imagens/ERP-012/img-072.png)
 
 Este seria o “espelho da nota” onde será possivel visualizar a prévia dos impostos presentes na nota fiscal
 
-![](imagens/img-073.png)
+![](../../imagens/ERP-012/img-073.png)
 
 dados de integração de pagamento, serão puxados de forma automática quando a nota é emitida a partir de venda, caso cliente precise informar, precisará realizar o preenchimento dos dados da autorização do pagamento, conforme mostrado na maquininha de cartão/comprovante do pagamento impresso apos passar o cartão.
 
-![](imagens/img-074.png)
+![](../../imagens/ERP-012/img-074.png)
 
 Os dados da fatura será o valor total da nota, sendo preciso informar o valor original, desconto caso haja, e o valor liquido (valor original menos o desconto)  
 Se não houver descontos, deixar o campo em branco/zerado  
@@ -1408,7 +1421,7 @@ O valor líquido precisa ser o mesmo do valor total da nota.
 os dados da duplicata, no campo do numero precisam ser informados 3 digitos 00X / 0XX / XXX, precisar possuir data de vencimento e valor  
 O valor das duplicatas se somados, precisam totalizar o valor liquido, informado nos dados da fatura (informações acima da duplicata), o valor das parcelas não precisam ser os mesmos, o importante é somente a somatória delas, totalizar no valor liquido da fatura.
 
-![](imagens/img-075.png)
+![](../../imagens/ERP-012/img-075.png)
 
 Apos o preenchimento dos dados, necessário a sincronização do PDV
 
@@ -1450,26 +1463,26 @@ Apos o preenchimento dos dados, necessário a sincronização do PDV
 
 No cadastro do cliente, precisa estar como 9 na indicação de IE, com a IE preenchida (caso haja) e marcado como isento de ICMS  
 
-![](imagens/img-076.png)
+![](../../imagens/ERP-012/img-076.png)
 
 Apos clicar em gerar nota/refazer a nota, é preciso desmarcar a flag de consumidor de ICMS e habilitar a de consumidor final.  
 Validar sobre a necessidade do indicativo de presença do consumidor
 
-![](imagens/img-077.png)
+![](../../imagens/ERP-012/img-077.png)
 
 Mudar o destino da operação para operação interna   
 
-![](imagens/img-078.png)
+![](../../imagens/ERP-012/img-078.png)
 
 ### Para a emissão manual
 
 Realizar o preenchimento dos dados do cliente, lembrando de colocar a indicação da IE como 9 e preencher a IE (caso haja)  
 
-![](imagens/img-079.png)
+![](../../imagens/ERP-012/img-079.png)
 
 Deixar a operação como interna, selecionar o indicartivo de presença do consumidor e marcar a flag de que o cliente é consumidor final.  
 
-![](imagens/img-080.png)
+![](../../imagens/ERP-012/img-080.png)
 
   
   
@@ -1500,37 +1513,37 @@ Módulo Pago: Precisa ser contratado junto ao seu plano
 
 Passo 1: No ERP, clique em Financeiro > Contrato de Cartões.
 
-![](imagens/img-081.png)
+![](../../imagens/ERP-012/img-081.png)
 
 Passo 2: Clique em + Nova Configuração.
 
-![](imagens/img-082.png)
+![](../../imagens/ERP-012/img-082.png)
 
 Passo 3: Selecione o Provedor Vindi e os métodos de pagamento que vai utilizar. Por fim, clique em Salvar. Exemplo: PIX, cartão de débito e cartão de crédito.
 
-![](imagens/img-083.png)
+![](../../imagens/ERP-012/img-083.png)
 
 Passo 4: Abra o PDV desktop e clique no ícone de três traços no canto superior esquerdo e em seguida em Área Administrativa. Importante: Para acessar a área administrativa, você precisa ter um usuário e senha de administrador.
 
-![](imagens/img-084.png)
+![](../../imagens/ERP-012/img-084.png)
 
 TEF
 
 Passo 5: Clique em Operações TEF > Smart TEF (Cplug Pay). Na tela aparecerá um QRCode. Importante: O campo “Cplug Pay” será renomeado para Smart TEF a partir do dia 20 de outubro de 2025.
 
-![](imagens/img-085.png)
+![](../../imagens/ERP-012/img-085.png)
 
 Passo 6: Na sua máquina Vindi, abra o APP Tray POS. Passo 7: Na tela inicial do aplicativo, você verá um botão com a palavra “Vincular”. Clique no botão Vincular e aponte a câmera da máquina para o QRCode do PDV (passo 5). O aplicativo será redirecionado para a tela de Smart TEF.
 
-![](imagens/img-086.png)
+![](../../imagens/ERP-012/img-086.png)
 
 Passo 8: Em Operações TEF novamente, clique em Habilitar/Desabilitar e selecione Smart TEF (Cplug Pay). Importante: O campo “Cplug Pay” será renomeado para Smart TEF a partir do dia 20 de outubro de 2025.
 
-![](imagens/img-087.png)
+![](../../imagens/ERP-012/img-087.png)
 
 Passo 9: Sincronize o PDV, apertando as teclas Ctrl + S, ou clicando nos três riscos do canto superior esquerdo da tela inicial do PDV e em seguida clicando em Sincronizar.
 
-![](imagens/img-088.png)
+![](../../imagens/ERP-012/img-088.png)
 
 Passo 10: Por fim, realize uma venda teste.
 
@@ -1992,29 +2005,29 @@ no ERP (site da cplug) vai em configurações > dados da empresa
 
 Para clientes que já encerraram a implementação, para a realização de treinamentos, é preciso que o mesmo adquira os pacotes de agendamentos
 
-![](imagens/img-092.png)
+![](../../imagens/ERP-012/img-092.png)
 
-![](imagens/img-093.png)
+![](../../imagens/ERP-012/img-093.png)
 
-![](imagens/img-094.png)
+![](../../imagens/ERP-012/img-094.png)
 
-![](imagens/img-095.png)
+![](../../imagens/ERP-012/img-095.png)
 
 ## Ativação BI (Business Intelligence)
 
 para primeiro acesso, é preciso que seja criado o usuário pelo ERP, indo na engrenagem > integrações > Business intelligence
 
-![](imagens/img-096.jpg)
+![](../../imagens/ERP-012/img-096.jpg)
 
 Ao editar a integração, irá solicitar os dados para a criação do usuário, com estas credenciais que irá acessar o módulo.
 
 *infos marcadas em vermelho são obrigatórias*
 
-![](imagens/img-097.png)
+![](../../imagens/ERP-012/img-097.png)
 
 para os demais usuarios. necessário envio de convite pelo BI
 
-![](imagens/img-098.jpg)
+![](../../imagens/ERP-012/img-098.jpg)
 
 ## 📤 Exportando dados do sistema
 
@@ -2177,7 +2190,7 @@ desistalar mongo db e cpserver
 renomear a pasta data no disco local c  
   
 
-![](imagens/img-099.png)
+![](../../imagens/ERP-012/img-099.png)
 
 -**caso precise ainda utilizar o sistema, reinstalar o cpserver** [**https://cplug.com.br/cps**](https://cplug.com.br/cps)  
 **-apontar no terminal, o ip do novo servidor**
@@ -2412,15 +2425,15 @@ ERP > Engrenagem > Configurações do PDV > Configurações do PDV (novamente)
 
 No computador servidor, clicar no ícone do cadeado no PDV.
 
-![](imagens/img-100.png)
+![](../../imagens/ERP-012/img-100.png)
 
 digitar as credenciais de acesso
 
-![](imagens/img-101.png)
+![](../../imagens/ERP-012/img-101.png)
 
 ir em caixas e clicar para forçar o fechamento
 
-![](imagens/img-102.png)
+![](../../imagens/ERP-012/img-102.png)
 
 Ponto importante: para forçar o fechamento do caixa pelo PDV, entre sempre com o acesso administrativo do próprio cliente.
 
@@ -2490,7 +2503,7 @@ Você tem duas opções:
 
 **1 -** Primeiro passo, é necessário habilitar a opção de Devolução/ Troca no ERP, na Engrenagem¹ > Configurações do PDV² > Configurações do PDV³
 
-![](imagens/img-103.png)
+![](../../imagens/ERP-012/img-103.png)
 
 Após habilitar a troca, é necessário sincronizar o PDV
 
