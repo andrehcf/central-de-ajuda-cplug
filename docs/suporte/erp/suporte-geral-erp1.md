@@ -269,6 +269,28 @@ Para que o sistema aceite o novo custo, é necessário alterar a quantidade de e
 
 Estoque > Produtos > Cadastro do produto
 
+## Forçar fechamento de caixa pelo ERP (Gerência)
+
+Procedimento abaixo indicado apenas em caso de troca de servidor/formatação de computador onde não foi possível fechar o caixa antes do processo
+
+**Ir em ponto de Venda > Gerência**
+
+![](../../imagens/ERP-012/img-001.png)
+
+Excluir o período de início no campo de busca e clicar em filtrar:
+
+![](../../imagens/ERP-012/img-002.jpg)
+
+Após a pesquisa, serão mostrados todos as aberturas e fechamentos de caixa, pressionando a tecla CTRL + F, abrirá o campo para a pesquisa de texto na página, basta pesquisar por aberto e no caixa localizado como aberto, basta clicar nele
+
+![](../../imagens/ERP-012/img-003.jpg)
+
+Após clicar sobre o caixa em aberto, precisa pressionar a tecla F12, abrirá uma nova tela. Precisa ir na aba “console” nesta tela e digitar o comando **showBtnPosForceClosure()** e apertar enter, apos realizado, será mostrado o botão para forçar o fechamento de caixa
+
+![](../../imagens/ERP-012/img-004.jpg)
+
+**O processo precisa ser repetido enquanto houver caixa aberto.**
+
 ## Exportar Logs no MongoDB
 
 - Abrir o cmd como administrador.
@@ -1710,6 +1732,26 @@ Quando o cliente solicita a TEF para a adquirente, a adquirente manda uma docume
 - Último recurso → desinstalar TEF, cancelar OTP do terminal, reinstalar e revisar dados (CNPJ, IDSITEF etc).
 - Sempre encerrar CPServer e Java antes de novo teste.
 
+## Atualização CNPJ/IDSitef - TEF
+
+Acesse **ponto de venda > aplicativos**, abra o **cadastro do terminal** e clique em **Configurações Sitef**. Clique com o botão direito nos campos **ID** e **CNPJ do Cliente**, selecione **Inspecionar**, localize as tags:
+
+- `<label for="setting[sitef][id]">ID</label>`
+- `<label for="setting[sitef][cnpj_client]">CNPJ do cliente</label>`
+- Em cada uma, remova o atributo **readonly** do `<input>` abaixo e preencha com os novos dados nos campos que ficarão editáveis.
+
+Após isso, para exibir o botão **cadastrar Terminal**, clique com o botão direito sobre o campo de terminal, vá em **Inspecionar**, localize o elemento `<div class="btn-group top-25" role="group">` e, no primeiro `<a>` dentro dela, remova a classe **hide-me**. O botão ficará visível. Finalize clicando em **Salvar** no fim da tela, sincroniza o pdv e faz a instalação do sitef.
+
+![](../../imagens/ERP-012/img-089.png)
+
+cnpj:
+
+![](../../imagens/ERP-012/img-090.png)
+
+habilitar botão de cadastrar terminal:
+
+![](../../imagens/ERP-012/img-091.png)
+
 ## Textos prontos por módulo
 
 ----
@@ -2415,8 +2457,8 @@ ERP > Engrenagem > Configurações do PDV > Configurações do PDV (novamente)
 - Desinstalar MongoDB.
 - Renomear pasta data para data.old.
 - Fechar mesas/comandas e caixa antes.
-    - Se não conseguir, forçar o fechamento do caixa pelo PDV (veja "Forçar fechamento de caixa pelo PDV").
-- Desvincular o servidor offline dos PDVs em Ponto de Venda > Cadastro.
+    - Se não conseguir, usar o console (F12) com a função showBtnPosForceClosure() para forçar o fechamento (veja "Forçar fechamento de caixa pelo ERP (Gerência)"), ou forçar pelo PDV (veja "Forçar fechamento de caixa pelo PDV").
+- Desvincular o servidor offline dos PDVs em Ponto de Venda > Cadastro (console → editServerPos()).
 - Criar novo servidor no Ponto de Venda > Aplicativos.
 - Vincular novo servidor aos PDVs.
 - **IMPORTANTE: Lembrando de antes sempre verificar o fechamento de mesas e comandas antes da troca.**
