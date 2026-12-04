@@ -45,6 +45,6 @@ atualizado: 2026-11-12
 
 - Ao imprimir (pelo PDV ou pelo aplicativo de mesas), o ERP Legado aciona o CPrint pelo IP configurado. O CPrint joga o documento na fila do Windows, e o Windows envia pela rede para a impressora.
 
-**Relacionados:** [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Impressora de rede (Ethernet) no ERP Legado](impressora-rede-erp1.md)
+**Relacionados:** [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora de rede direta no ERP Legado](impressora-rede-erp1.md)
 
 <span class="palavras-chave">impressora de rede driver spooler windows erp 1 legado compartilhamento cprint aplicativo de mesas comandas 127.0.0.1 9100 8081 erp legado</span>

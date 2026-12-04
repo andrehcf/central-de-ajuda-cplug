@@ -60,7 +60,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 <div class="cplug-lista" markdown>
 [<span class="cplug-codigo">PER-001</span> Como resolver a impressora que não imprime a página de teste do Windows](perifericos/impressora-sem-pagina-de-teste.md)
 [<span class="cplug-codigo">PER-002</span> Como cadastrar uma impressora USB no ERP Legado](perifericos/impressora-usb-erp1.md)
-[<span class="cplug-codigo">PER-003</span> Impressora de rede (Ethernet) no ERP Legado](perifericos/impressora-rede-erp1.md)
+[<span class="cplug-codigo">PER-003</span> Como cadastrar uma impressora de rede direta no ERP Legado](perifericos/impressora-rede-erp1.md)
 [<span class="cplug-codigo">PER-004</span> Impressora de rede com spooler/driver do Windows no ERP Legado](perifericos/impressora-spooler-erp1.md)
 [<span class="cplug-codigo">PER-005</span> Como cadastrar uma impressora USB no ERP 2.0](perifericos/impressora-usb-erp2.md)
 [<span class="cplug-codigo">PER-006</span> Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](perifericos/impressora-spooler-erp2.md)
