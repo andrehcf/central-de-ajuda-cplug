@@ -71,7 +71,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 ## [Financeiro](financeiro/index.md)
 
 <div class="cplug-lista" markdown>
-[<span class="cplug-codigo">FINAN-001</span> Importação de planilha de contas a pagar e a receber](financeiro/importar-planilha-de-lancamentos.md)
+[<span class="cplug-codigo">FINAN-001</span> Como importar uma planilha de contas a pagar e a receber](financeiro/importar-planilha-de-lancamentos.md)
 </div>
 
 ## [Infraestrutura](infraestrutura/index.md)
