@@ -84,7 +84,7 @@ Em **Informações do Servidor**, deixe **IP** `127.0.0.1` e **Porta** `8.081`, 
     Se a impressão precisar sair também pelo aplicativo de mesas ou por outro caixa, o IP do servidor pode mudar. Nesses casos, fale com o suporte antes de alterar.
 
 !!! note "No ERP Legado"
-    O cadastro fica em outra tela. Veja [Impressora USB no ERP Legado](impressora-usb-erp1.md).
+    O cadastro fica em outra tela. Veja [Como cadastrar uma impressora USB no ERP Legado](impressora-usb-erp1.md).
 
 !!! tip "Boas práticas"
     - **Dê nome pelo lugar**, não pela marca: "Caixa", "Caixa 2". Fica fácil para a equipe saber qual impressora é qual.
@@ -104,6 +104,6 @@ Em **Informações do Servidor**, deixe **IP** `127.0.0.1` e **Porta** `8.081`, 
 ??? question "A porta aparece como 9.100 e o servidor como 8.081. Está certo?"
     Sim. A tela mostra os números com ponto. Deixe como vieram.
 
-**Relacionados:** [Impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como resolver a impressora que não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
+**Relacionados:** [Como cadastrar uma impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como resolver a impressora que não aparece na impressão parcial de mesas](../erp/impressora-impressao-parcial.md)
 
 <span class="palavras-chave">impressora usb cabo usb impressora do caixa impressora térmica impressora não imprime cupom não sai erp 2 periféricos novo periférico novo ponto de impressão compartilhamento compartilhar impressora compartilhar esta impressora nome de compartilhamento control printers 127.0.0.1 localhost 9100 8081 acesso direto informações do servidor epson tmt20 tm-t20</span>

@@ -150,7 +150,7 @@ Se a página não sair e você fez o passo 6, repita o passo 4 (desligar a impre
     Confira se ela está ligada e com o cabo USB firme, e teste outra entrada do computador. Se continuar sem aparecer, o driver pode não estar instalado: fale com o suporte.
 
 ??? question "A página de teste sai, mas o cupom não"
-    O problema está no cadastro da impressora ou no PDV. Veja [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) ou, no ERP Legado, [Impressora USB no ERP Legado](impressora-usb-erp1.md). Se reinstalou o driver, confira primeiro o nome de compartilhamento (passo 5).
+    O problema está no cadastro da impressora ou no PDV. Veja [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) ou, no ERP Legado, [Como cadastrar uma impressora USB no ERP Legado](impressora-usb-erp1.md). Se reinstalou o driver, confira primeiro o nome de compartilhamento (passo 5).
 
 ??? question "Minha impressora é de rede, e não USB"
     Os passos 1 e 2 também valem. No lugar do cabo USB, confira o cabo de rede e se a impressora está ligada no mesmo roteador do computador. O IP dela também pode ter mudado. Veja [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md). Não faça o passo 6: fale com o suporte.
@@ -158,6 +158,6 @@ Se a página não sair e você fez o passo 6, repita o passo 4 (desligar a impre
 ??? question "Depois do passo 6, a balança ou o pinpad parou"
     O número da porta COM do equipamento pode ter mudado. Fale com o suporte, informe a porta que você anotou antes e diga que guardou a cópia `portas-com-antes`. Não abra esse arquivo sem o suporte pedir.
 
-**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Impressora USB no ERP Legado](impressora-usb-erp1.md)
+**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md) · [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md) · [Como cadastrar uma impressora USB no ERP Legado](impressora-usb-erp1.md)
 
 <span class="palavras-chave">impressora não imprime impressora parou impressora travada cupom não sai página de teste do windows impressora térmica usb cabo usb entrada usb trocar entrada usb impressora duplicada bobina papel ao contrário sai em branco feed avanço control printers dispositivos e impressoras impressoras e scanners propriedades da impressora fila de impressão offline pausada porta com porta usb usb001 com3 usb serial port gerenciador de dispositivos devmgmt.msc triângulo amarelo driver reinstalar driver appwiz.cpl regedit editor do registro comdb com name arbiter portas com presas assistência técnica garantia</span>
