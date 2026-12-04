@@ -15,7 +15,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 
 <div class="cplug-lista" markdown>
 [<span class="cplug-codigo">PDV-001</span> Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](pdv/falha-aproximacao-pinpad.md)
-[<span class="cplug-codigo">PDV-002</span> Vinculação do Smart TEF ao PDV](pdv/vincular-smart-tef.md)
+[<span class="cplug-codigo">PDV-002</span> Como vincular a maquininha Smart TEF ao PDV](pdv/vincular-smart-tef.md)
 [<span class="cplug-codigo">PDV-003</span> Correção de lançamento incorreto em saldo de cliente](pdv/corrigir-saldo-de-cliente.md)
 [<span class="cplug-codigo">PDV-004</span> Atalhos numéricos na tela de pagamento do PDV](pdv/atalhos-numericos-pagamento.md)
 [<span class="cplug-codigo">PDV-005</span> Fechamento de caixa com vários PDVs (mesas, comandas e delivery)](pdv/fechamento-com-varios-pdvs.md)
