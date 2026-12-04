@@ -125,6 +125,6 @@ Na aba **Ordenação** ("Organizar exibição no terminal"), como diz a tela: "P
 ??? question "Posso emitir nota fiscal no totem?"
     A opção **Gerar Nota Fiscal no Totem** fica na aba **Gerais**. Antes de ligar, confira com o seu contador e fale com o suporte para alinhar a configuração fiscal.
 
-**Relacionados:** [Como cadastrar um terminal ou dispositivo](cadastrar-terminal.md) · [Como configurar uma impressora](impressora.md) · [Como baixar os aplicativos da CPlug](baixar-aplicativos.md) · [Como configurar a tela da cozinha (KDS)](kds.md) · [Reset e reconfiguração do aplicativo do totem](../suporte/totem/resetar-totem.md)
+**Relacionados:** [Como cadastrar um terminal ou dispositivo](cadastrar-terminal.md) · [Como configurar uma impressora](impressora.md) · [Como baixar os aplicativos da CPlug](baixar-aplicativos.md) · [Como configurar a tela da cozinha (KDS)](kds.md) · [Como resetar o aplicativo do totem](../suporte/totem/resetar-totem.md)
 
 <span class="palavras-chave">totem autoatendimento auto atendimento novo totem totem padrão selfcheckout self checkout self order tapp chope chopp catálogo cardápio do totem disponibilidade e ordenação adicionar produto ao terminal remover deste terminal marcar como indisponível ordenação pedir nome do cliente cupom de desconto número da mesa idiomas mensagem de boas-vindas cores do totem ponto de impressão do totem expedição sincronizar aplicativo métodos de pagamento do totem nota fiscal no totem</span>

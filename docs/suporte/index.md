@@ -52,7 +52,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 ## [Totem](totem/index.md)
 
 <div class="cplug-lista" markdown>
-[<span class="cplug-codigo">TOTEM-001</span> Reset e reconfiguração do aplicativo do totem](totem/resetar-totem.md)
+[<span class="cplug-codigo">TOTEM-001</span> Como resetar o aplicativo do totem](totem/resetar-totem.md)
 </div>
 
 ## [Periféricos](perifericos/index.md)
