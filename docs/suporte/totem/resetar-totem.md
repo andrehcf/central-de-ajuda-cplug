@@ -108,6 +108,6 @@ No totem, abra o aplicativo e, com o suporte acompanhando, informe os dados que 
 ??? question "O totem não aceita os dados para entrar de novo"
     Confira o código da empresa em **Dados do negócio**, aba **Cadastro**, e se a licença foi revogada (passo 5). Se continuar, fale com o suporte e informe o nome do totem.
 
-**Relacionados:** [Como configurar o totem de autoatendimento](../../dispositivos/totem.md) · [Como cadastrar um terminal ou dispositivo](../../dispositivos/cadastrar-terminal.md) · [Como configurar os dados do negócio](../../configuracoes/dados-do-negocio.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md) · [Configuração e instalação da integração TEF (ERP Legado)](../erp/tef-erp1.md)
+**Relacionados:** [Como configurar o totem de autoatendimento](../../dispositivos/totem.md) · [Como cadastrar um terminal ou dispositivo](../../dispositivos/cadastrar-terminal.md) · [Como configurar os dados do negócio](../../configuracoes/dados-do-negocio.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md) · [Como configurar o TEF e instalar no PDV no ERP Legado](../erp/tef-erp1.md)
 
 <span class="palavras-chave">totem autoatendimento reset resetar totem totem travado totem não sincroniza totem não atualiza preço preço antigo imagens produtos sincronizar aplicativo limpar dados android armazenamento fechar aplicativo senha de administrador dos aplicativos senha dos aplicativos definições de uso revogar licença vpn tef sitef maquininha do totem código da empresa</span>

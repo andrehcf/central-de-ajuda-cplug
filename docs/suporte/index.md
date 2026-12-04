@@ -33,7 +33,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 [<span class="cplug-codigo">ERP-007</span> Como escolher o que o PDV imprime automaticamente](erp/restringir-impressoes.md)
 [<span class="cplug-codigo">ERP-008</span> Como escolher as formas de pagamento de cada aparelho](erp/metodos-de-pagamento-na-pos.md)
 [<span class="cplug-codigo">ERP-009</span> Como cadastrar o chopp com baixa em litros do barril](erp/cadastro-de-chopp.md)
-[<span class="cplug-codigo">ERP-010</span> Configuração e instalação da integração TEF (ERP Legado)](erp/tef-erp1.md)
+[<span class="cplug-codigo">ERP-010</span> Como configurar o TEF e instalar no PDV no ERP Legado](erp/tef-erp1.md)
 [<span class="cplug-codigo">ERP-011</span> Como configurar o TEF no ERP 2.0 e instalar no PDV](erp/tef-erp2.md)
 [<span class="cplug-codigo">ERP-012</span> Guia geral de suporte do ERP Legado](erp/suporte-geral-erp1.md)
 </div>
