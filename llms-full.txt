@@ -11257,7 +11257,7 @@ No computador onde o PDV roda:
 - O PDV se comunica com o Pinpad, que emite o sinal sonoro ou a mensagem de pronto.
 - Numa venda com forma de pagamento de cartão integrado, a tela do TEF abre pedindo a inserção ou aproximação do cartão.
 
-**Relacionados:** [Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md) · [Falha na aproximação de cartão no PINPAD](../pdv/falha-aproximacao-pinpad.md)
+**Relacionados:** [Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md)
 
 Palavras-chave: tef sitef gsurf vpn cadastrar terminal id da empresa 8 dígitos inspecionar devtools pinpad operações tef instalação erp 1 legado erp legado
 
@@ -11342,12 +11342,12 @@ Clique no botão azul **INSTALAR**, no rodapé, e aguarde. Se aparecer uma mensa
     O aviso da janela diz que reinstalar ou cancelar a OTP faz o TEF do terminal parar. Fale com o suporte e informe o nome do terminal.
 
 ??? question "O PDV não pede o cartão no Pinpad"
-    Confira se o Pinpad está ligado ao computador. Se a aproximação falhar, veja [Falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md). Se continuar, fale com o suporte e informe o nome do terminal.
+    Confira se o Pinpad está ligado ao computador. Se a aproximação falhar, veja [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md). Se continuar, fale com o suporte e informe o nome do terminal.
 
 ??? question "Não encontro Operações TEF no PDV"
     Confira se entrou na **Área administrativa** com um usuário de gerente ou administrador. Se a opção não aparecer, fale com o suporte.
 
-**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Configuração e instalação da integração TEF (ERP Legado)](tef-erp1.md) · [Falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md)
+**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Configuração e instalação da integração TEF (ERP Legado)](tef-erp1.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md)
 
 Palavras-chave: tef erp 2 erp 2.0 sitef smarttef pinpad cartão integrado vpn nome da vpn configurações de vpn configurações tef otp gerenciar métodos de pagamento terminais e dispositivos contrato de cartões operações tef instalação instalar área administrativa f11 sincronizar ctrl s cpserver credenciamento caixa não pede cartão
 
@@ -14718,72 +14718,211 @@ Palavras-chave: firewall windows defender desativar firewall.cpl porta 12000 blo
 Código: PDV-001 | Módulo: Suporte técnico | Tela no sistema: 
 Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/falha-aproximacao-pinpad/
 
-# Falha na aproximação de cartão no PINPAD (SiTef)
+# Como resolver a falha na aproximação de cartão no PINPAD (SiTef)
 
-Erro · PDV · TEF · Periféricos · PDV desktop · Atualizado em 12/11/2026
+15 minutos · 6 passos · PDV desktop · TEF · Windows · Atualizado em 04/12/2026
 
-**Sintoma:** ao pagar por aproximação no PDV, o PINPAD não lê o cartão ou mostra erro de comunicação.
+Às vezes o cliente aproxima o cartão e o PINPAD não lê, ou mostra erro de comunicação. Uma causa possível é um arquivo estragado na pasta que o TEF guarda no computador do caixa. Nesse caso, o suporte orienta a deixar essa pasta de lado, reiniciar o servidor da CPlug e fazer um novo pagamento no cartão. Exemplo: no caixa 1, nenhum cartão passa por aproximação, mesmo com o PINPAD ligado.
 
-**Causa:** arquivos de carga de tabelas ou temporários corrompidos na pasta local do SiTef. É preciso resetar a pasta e reiniciar o CPServer para forçar uma nova carga.
+## Entenda o conceito
 
-## Passo a passo
+| Termo | O que é |
+| --- | --- |
+| **PINPAD** | O aparelho do cartão, ligado ao computador do caixa. |
+| **TEF** | O pagamento com cartão integrado ao PDV: o valor da venda vai direto para o PINPAD. |
+| **SiTef** | Um dos sistemas de TEF usados com o PDV. |
+| **CliSiTef** | A pasta do SiTef no computador do caixa, no disco `C:`. |
+| **CPServer** | O aplicativo **Servidor** da CPlug, que conversa com os caixas da loja. Ele roda no Windows como o serviço **CPServerService** e usa o Java (`javaw.exe`). |
+| **Carga de tabelas** | A atualização que o PINPAD recebe do TEF antes de aceitar os cartões. |
 
-1. No computador do caixa, pressione **Windows + E** para abrir o Explorador de Arquivos.
-2. Vá em **Este Computador** e abra o **Disco Local (C:)**.
-3. Localize a pasta **CliSiTef** e renomeie para `CliSiTef.old`.
-4. Abra o Gerenciador de Tarefas (**Ctrl + Shift + Esc**).
-5. Na aba **Detalhes**, localize o processo do Java (`java.exe` ou `javaw.exe`), clique com o botão direito e selecione **Finalizar árvore de processos**.
-6. Volte para a tela do PDV. O ícone **Status do servidor** (o CPServer), na barra superior, ao lado do sino, fica vermelho, porque o Java foi finalizado.
-7. Clique no ícone **Status do servidor**: o PDV abre a tela de conexão e procura o servidor de novo. Aguarde até o ícone ficar verde e a tela mostrar **Você está conectado ao servidor**; depois clique em **VOLTAR AO INÍCIO**.
-8. Abra uma venda, inicie um pagamento em **Cartão de Débito** ou **Cartão de Crédito** e aguarde o PINPAD terminar a carga de registros.
+Um arquivo estragado na pasta **CliSiTef** pode atrapalhar a leitura dos cartões. Por isso o procedimento troca o nome da pasta, em vez de apagar: os arquivos antigos ficam guardados e o suporte pode voltar atrás, se precisar.
 
-## Resultado esperado
+**Quando usar:** o PINPAD está ligado, mas não lê nenhum cartão por aproximação ou mostra erro de comunicação. **Quando não usar:** se só um cartão falha, peça ao cliente para inserir o cartão ou usar outro. Se a loja usa uma maquininha separada do PDV, fale com o suporte.
 
-- A pasta **CliSiTef** é recriada automaticamente em `C:\`, limpa.
-- Ao iniciar a transação, o PINPAD mostra a mensagem de atualização/carga de tabelas e volta a aceitar pagamentos por aproximação.
+!!! warning "Antes de começar"
+    - Faça este procedimento com o suporte acompanhando: ele mexe na pasta do TEF e para o servidor da loja.
+    - Enquanto a pasta estiver com o nome trocado, o cartão pode parar de passar nesse caixa. Combine outra forma de receber até terminar.
+    - Escolha um horário sem movimento. O servidor atende todos os caixas ligados a ele: avise os outros caixas e não deixe venda nem pagamento em andamento. Salve e feche o que estiver aberto no computador do servidor.
+    - Tenha um usuário de administrador no Windows.
+    - Confira se o cabo do PINPAD está bem encaixado no computador.
+    - Se a loja tem vários caixas, a pasta **CliSiTef** é a do computador ligado ao PINPAD com defeito. O servidor pode estar em outro computador: confirme com o suporte antes do passo 3.
 
-**Relacionados:** [Vinculação do Smart TEF ao PDV](vincular-smart-tef.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md)
 
-Palavras-chave: pinpad sitef clisitef aproximação nfc cartão não lê erro de comunicação cpserver java carga de tabelas tef
+
+## Abra o disco C no computador do caixa
+
+Pressione **Windows + E** para abrir o Explorador de Arquivos. Clique em **Este Computador** e abra o **Disco Local (C:)**.
+
+## Renomeie a pasta CliSiTef
+
+Encontre a pasta **CliSiTef**, clique nela com o botão direito e escolha **Renomear**. Digite `CliSiTef.old` e pressione **Enter**.
+
+**Não apague a pasta.** Com o nome trocado, ela fica guardada, caso o suporte precise dela. Se já existir uma `CliSiTef.old` de outra vez, use outro nome, como `CliSiTef.old2`.
+
+## Finalize o Java do servidor
+
+Este passo é no computador onde está o servidor da CPlug. Em loja com um caixa só, costuma ser o mesmo computador.
+
+Pressione **Ctrl + Shift + Esc** para abrir o Gerenciador de Tarefas e vá na aba **Detalhes**. Procure `javaw.exe` ou `java.exe`.
+
+Outros programas também podem usar o Java. Para ter certeza, clique no processo com o botão direito e em **Abrir local do arquivo**. O do servidor fica em `C:\Program Files (x86)\CPServer\jre\bin`: veja o caminho no alto da janela, onde o Windows pode mostrar **Arquivos de Programas (x86)**. Se o caminho não tiver `CPServer`, não finalize esse processo.
+
+Volte ao Gerenciador de Tarefas, clique no processo do servidor com o botão direito e em **Finalizar árvore de processos**. Confirme, se o Windows pedir.
+
+Faça isso **uma vez só**. Se não der certo, não repita: finalizar o servidor várias vezes pode fazer o Windows reiniciar o computador. Fale com o suporte.
+
+## Inicie o servidor de novo
+
+No mesmo computador, pressione **Windows + R**, digite `services.msc` e pressione **Enter**. Na lista de serviços, encontre o **CPServerService** e clique nele com o botão direito:
+
+- se a opção **Iniciar** estiver disponível, clique nela;
+- se o serviço ainda aparecer **Em execução**, clique em **Reiniciar**.
+
+Se o **CPServerService** não estiver na lista, peça ao suporte para abrir o servidor com você.
+
+## Confira a conexão no PDV
+
+No PDV, clique no ícone **Status do servidor**, na barra de cima, ao lado do sino. Abre a tela de conexão. Quando ela mostrar **Você está conectado ao servidor**, clique em **VOLTAR AO INÍCIO**.
+
+Esse ícone só mostra a conexão: clicar nele não reinicia o servidor. Se a mensagem não aparecer, aguarde um pouco e confira de novo o passo 4.
+
+## Faça um pagamento no cartão
+
+Este pagamento é de verdade: o valor pode ser cobrado no cartão. Combine com o suporte o valor, qual cartão usar e, se for só para conferir, como cancelar depois.
+
+Abra uma venda e inicie um pagamento em **Cartão de Débito** ou **Cartão de Crédito**. Se o PINPAD mostrar uma mensagem de atualização ou de carga de tabelas, aguarde terminar, sem desligar o aparelho nem fechar o PDV. Depois, aproxime o cartão.
+
+Por fim, veja se há uma pasta **CliSiTef** nova no disco `C:`. Se não houver, avise o suporte.
+
+
+
+!!! tip "Boas práticas"
+    - **Anote a mensagem de erro** do PINPAD antes de começar: ela ajuda o suporte a achar a causa.
+    - **Guarde a pasta `CliSiTef.old`** por alguns dias, até confirmar que os cartões estão passando.
+    - **Se a falha voltar com frequência**, não repita o procedimento toda vez: peça ao suporte para procurar a causa.
+
+## Deu algum problema?
+
+??? question "Não encontro a pasta CliSiTef"
+    Confira se você está no computador ligado ao PINPAD e no **Disco Local (C:)**. Se a pasta não estiver lá, fale com o suporte: o TEF desse caixa pode estar em outra pasta ou ser de outro tipo.
+
+??? question "O Windows não deixa renomear a pasta"
+    Algum programa pode estar usando a pasta. Feche o PDV e tente de novo. Se continuar, faça o passo 3, renomeie a pasta e siga do passo 4.
+
+??? question "Não encontro o Java no Gerenciador de Tarefas"
+    O servidor pode estar em outro computador da loja ou já estar parado. Veja com o suporte em qual computador ele fica e siga do passo 4 nesse computador.
+
+??? question "O Windows diz que o acesso foi negado"
+    Entre no Windows com um usuário de administrador e tente de novo.
+
+??? question "O PDV não conecta no servidor"
+    Confira no `services.msc` se o **CPServerService** está **Em execução**. Se o servidor fica em outro computador, veja também se ele está ligado e na mesma rede. Se continuar, fale com o suporte.
+
+??? question "O PINPAD continua sem aceitar a aproximação"
+    Para não perder a venda, peça ao cliente para inserir o cartão ou pagar de outra forma. Depois, fale com o suporte e informe o nome do caixa e a mensagem do PINPAD.
+
+??? question "Depois de renomear a pasta, o TEF parou de vez"
+    Não apague nada e não reinstale o TEF por conta própria. Fale com o suporte e conte que os arquivos antigos estão em `CliSiTef.old`: ele avalia se é o caso de voltar o nome da pasta. Até lá, receba de outra forma nesse caixa.
+
+**Relacionados:** [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md) · [Como vincular a maquininha Smart TEF ao PDV](vincular-smart-tef.md) · [Como trocar o computador servidor da loja no ERP 2.0](../erp/trocar-servidor-erp2.md)
+
+Palavras-chave: pinpad pin pad sitef clisitef pasta clisitef aproximação por aproximação contactless nfc cartão não lê cartão não passa não aproxima erro de comunicação maquininha do caixa cpserver cpserverservice services.msc reiniciar servidor java javaw.exe gerenciador de tarefas finalizar árvore de processos status do servidor carga de tabelas tef
 
 ---
 Código: PDV-002 | Módulo: Suporte técnico | Tela no sistema: 
 Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/vincular-smart-tef/
 
-# Vinculação do Smart TEF ao PDV
+# Como vincular a maquininha Smart TEF ao PDV
 
-Configuração · PDV · TEF · PDV desktop · Atualizado em 12/11/2026
+10 minutos · 6 passos · PDV desktop · TEF · Smart TEF · Atualizado em 04/12/2026
 
-**Objetivo:** vincular a maquininha Smart TEF (POS) ao frente de caixa (PDV) pelo aplicativo Smart TEF e associar o contrato de cartões.
+Para a maquininha Smart TEF trabalhar junto com o caixa, ela precisa ser ligada ao PDV. Isso é feito com um QR Code: o PDV mostra o código na tela e a maquininha lê com a câmera. Depois, você vincula o contrato de cartões da loja. Exemplo: chegou uma maquininha Smart TEF para o caixa 1 e ela precisa ser ligada ao PDV desse caixa.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **TEF** | O pagamento com cartão integrado ao PDV. |
+| **Smart TEF** | O TEF feito com uma maquininha inteligente (também chamada de POS), que tem tela, câmera e aplicativos. |
+| **CPlug Pay** | O aplicativo que lê o QR Code do PDV. É também o nome da tela do PDV que mostra o código. |
+| **Contrato de cartões** | O cadastro do ERP com a operadora, as taxas e os prazos dos cartões. |
+| **Área administrativa** | A parte do PDV com as configurações do caixa, que pede usuário de gerente ou administrador. |
+
+São duas ligações diferentes: o **QR Code** liga a maquininha ao caixa, e o **contrato de cartões** liga o TEF às condições da operadora. Faça as duas.
+
+**Quando usar:** ao colocar uma maquininha Smart TEF nova num caixa, ou quando o suporte pedir para vincular de novo. **Quando não usar:** se o caixa usa um PINPAD, o aparelho do cartão ligado por cabo ao computador, veja [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md).
 
 !!! info "Antes de começar"
-    - Contrato de cartões configurado e ativo no ERP (no ERP 2.0: **Finanças > Contrato de cartões e outros**).
-    - Maquininha Smart TEF (POS) de modelo homologado.
+    - Confirme com o suporte se o **Smart TEF** está contratado para a loja e se o TEF já está instalado nesse caixa, ou se a instalação precisa ser feita antes.
+    - Tenha o **contrato de cartões** cadastrado e **Ativo** no ERP 2.0, em **Finanças > Contrato de cartões e Outros** (no menu, o nome aparece cortado). Veja [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md).
+    - Confirme com o suporte se o modelo da maquininha é homologado, ou seja, aprovado para funcionar com o PDV.
+    - Tenha um usuário de gerente ou administrador do PDV.
+    - Deixe a maquininha carregada e com internet.
+    - Se for a primeira vez que a loja usa o Smart TEF, faça com o suporte acompanhando.
 
-## Etapa 1: ativação na maquininha
 
-1. Na maquininha Smart TEF, abra o aplicativo **CPlug Pay** (é o aplicativo que o PDV pede para ler o QR Code).
-2. Use a opção de ler QR Code do aplicativo. A câmera do aparelho abre.
 
-## Etapa 2: vinculação no frente de caixa
+## Abra o CPlug Pay na maquininha
 
-1. No computador do PDV, clique no menu (três barras), no canto superior esquerdo, e selecione **Área administrativa** (atalho **F11**). Entre com usuário e senha de gerente/administrador.
-2. No menu da esquerda, abra **Operações TEF > CPlug Pay**.
-3. O PDV mostra um QR Code com a mensagem "Realize a leitura do QRCode pelo aplicativo CPlug Pay". Aponte a câmera da maquininha para ele para sincronizar.
+Na maquininha, abra o aplicativo **CPlug Pay** e escolha a opção de ler QR Code. Se a maquininha pedir permissão para usar a câmera, autorize. Deixe o aparelho à mão.
 
-## Etapa 3: vínculo do contrato de cartões
+## Abra a Área administrativa do PDV
 
-1. Ainda na Área administrativa do PDV, abra **Operações TEF > Habilitar / Desabilitar**. Se a tela mostrar só a mensagem **TEF não instalado.**, a instalação do TEF ainda não foi feita no PDV: fale com o suporte.
-2. No campo de TEF correspondente, vincule o contrato de cartões configurado no ERP.
-3. Clique em **Salvar**.
+No computador do caixa, com o PDV aberto, clique no menu de três barras, no canto de cima, à esquerda, e em **Área administrativa** (atalho **F11**). Entre com o usuário e a senha de gerente ou administrador.
 
-## Resultado esperado
+## Abra a tela CPlug Pay no PDV
 
-- A maquininha mostra o status de conectada e sincronizada com o caixa e fica pronta para vender.
+No menu da esquerda, abra **Operações TEF** e depois **CPlug Pay**. A tela mostra um QR Code e pede a leitura pelo aplicativo **CPlug Pay**. Em algumas versões do PDV, essa opção pode se chamar **Smart TEF**.
 
-**Relacionados:** [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Falha na aproximação de cartão no PINPAD](falha-aproximacao-pinpad.md)
+## Leia o QR Code com a maquininha
 
-Palavras-chave: smart tef pos maquininha qr code cplug pay operações tef área administrativa habilitar desabilitar tef não instalado contrato de cartões vincular
+Aponte a câmera da maquininha para o QR Code, na tela do computador, e espere a leitura. Depois, veja na tela da maquininha se ela mostra que está conectada. Se não mostrar, ou se aparecer uma mensagem de erro, anote o texto e fale com o suporte.
+
+## Abra Habilitar / Desabilitar
+
+Ainda na **Área administrativa** do PDV, em **Operações TEF**, abra **Habilitar / Desabilitar**.
+
+Se a tela mostrar a mensagem **TEF não instalado.**, falta instalar o TEF nesse caixa. Pare aqui e fale com o suporte: a instalação fica em **Operações TEF > Instalação** e depende de dados que o suporte confere com você.
+
+## Vincule o contrato de cartões e salve
+
+Encontre na tela o contrato de cartões da loja (exemplo: "Maquininha Stone") e ligue-o ao TEF da maquininha, o **CPlug Pay**. Antes de trocar uma opção que já está preenchida, anote o que está lá. Se houver mais de um contrato ou mais de um TEF e você não souber qual usar, pergunte ao suporte antes de salvar. Depois, clique em **Salvar**.
+
+Por fim, sincronize o PDV: volte à tela inicial, clique no menu de três barras e em **Sincronizar** (atalho **Ctrl + S**).
+
+
+
+!!! note "No ERP Legado"
+    O que muda é o cadastro do contrato de cartões. Veja [Configuração de contrato de cartões (ERP Legado)](../erp/contrato-de-cartoes-legado.md).
+
+!!! tip "Boas práticas"
+    - **Identifique cada maquininha** com o nome do caixa (ex.: uma etiqueta "Caixa 1"), para não trocar os aparelhos.
+    - **Dê ao contrato um nome fácil de reconhecer** no ERP, como "Maquininha Stone".
+    - **Acompanhe a primeira venda no cartão** e confira se o valor chega certo na maquininha.
+
+## Deu algum problema?
+
+??? question "A tela mostra TEF não instalado."
+    O TEF ainda não foi instalado nesse caixa. Fale com o suporte para fazer a instalação. Veja como ela funciona em [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md).
+
+??? question "Não encontro o aplicativo CPlug Pay na maquininha"
+    Em algumas maquininhas, o aplicativo tem outro nome. Exemplo: nas da Vindi, pode ser o **Tray POS**, com o botão **VINCULAR PDV**. Se não encontrar, fale com o suporte e informe a marca e o modelo do aparelho.
+
+??? question "A maquininha não lê o QR Code"
+    Limpe a câmera, aumente o brilho da tela do computador e afaste um pouco a maquininha. Confira também se ela está com internet e se a leitura foi aberta pelo aplicativo **CPlug Pay**. Se continuar, fale com o suporte.
+
+??? question "Não encontro Operações TEF no PDV"
+    Confira se você entrou na **Área administrativa** com um usuário de gerente ou administrador. Se a opção não aparecer, fale com o suporte.
+
+??? question "O contrato de cartões não aparece na tela"
+    Confira no ERP se o contrato está **Ativo**. Depois, sincronize o PDV: no menu de três barras, clique em **Sincronizar** (atalho **Ctrl + S**). Se continuar, fale com o suporte.
+
+??? question "Vinculei, mas o valor da venda não chega na maquininha"
+    Confira se a maquininha está ligada e com internet e se você salvou o contrato (passo 6). Sincronize o PDV e tente de novo. Se continuar, receba de outra forma e fale com o suporte.
+
+**Relacionados:** [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md)
+
+Palavras-chave: smart tef smarttef pos maquininha maquininha inteligente vincular maquininha conectar maquininha no caixa parear sincronizar maquininha qr code qrcode cplug pay tray pos vindi vincular pdv operações tef área administrativa f11 habilitar desabilitar tef não instalado contrato de cartões frente de caixa
 
 ---
 Código: PDV-003 | Módulo: Suporte técnico | Tela no sistema: 
@@ -14834,27 +14973,82 @@ Palavras-chave: saldo do cliente crédito de cliente crédito dos clientes adiç
 Código: PDV-004 | Módulo: Suporte técnico | Tela no sistema: 
 Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/atalhos-numericos-pagamento/
 
-# Atalhos numéricos na tela de pagamento do PDV
+# Como usar os números do teclado na tela de pagamento do PDV
 
-Configuração · PDV · Tela de pagamento · PDV desktop · Atualizado em 12/11/2026
+3 minutos · 5 passos · PDV desktop · Tela de pagamento · Atualizado em 04/12/2026
 
-**Objetivo:** fazer a tela de pagamento do PDV mostrar um número ao lado de cada forma de pagamento, para o operador escolher pelo teclado (1 a 9).
+Em caixa com fila, cada ida ao mouse atrasa o atendimento. Com o campo do método de pagamento padrão vazio, o PDV pode mostrar números, de 1 a 9, ao lado das formas de pagamento, e o operador escolhe pelo teclado. Exemplo: se o Dinheiro estiver com o número 1 na tela, o operador aperta **1**.
 
-## Passo a passo
+## Entenda o conceito
 
-1. No **Balcão**, com um produto no carrinho, clique em **PAGAMENTO (F2)** para abrir a tela de pagamento. Não é preciso receber nem finalizar a venda.
-2. Clique na **engrenagem** (**Configurações de pagamento**), o último ícone da barra superior, no canto direito.
-3. Na janela **Configurações de pagamento**, localize o primeiro campo: **Método de pagamento padrão** (na tela aparece "Metodo de pagamento padrão"). Ele mostra a forma que já vem selecionada na tela de pagamento (ex.: Dinheiro).
-4. Clique no **X** dentro do campo para limpar. Nenhum método pode ficar selecionado.
-5. Clique no botão verde **SALVAR (ENTER)**, no rodapé da janela. Os campos de contrato padrão logo abaixo (**Cartão de Crédito**, **Cartão de Débito**, **PIX**) não precisam ser mexidos.
-6. Clique em **VOLTAR (SHIFT + ESC)** para voltar ao Balcão e clique de novo em **PAGAMENTO (F2)**, para o PDV montar o novo layout.
+- **Forma de pagamento** (ou **método de pagamento**): como o cliente paga, por exemplo Dinheiro, PIX, Cartão de Débito ou Cartão de Crédito.
+- **Método de pagamento padrão:** a forma que o PDV já deixa escolhida ao abrir a tela de pagamento.
+- **Contrato padrão:** o contrato de cartões usado em cada método. Ele fica na mesma janela, mas não faz parte deste ajuste.
 
-## Resultado esperado
+É uma troca: o método padrão serve para a forma mais usada já vir escolhida; sem ele, o operador escolhe a forma em cada venda.
 
-- A tela de pagamento mostra os números ao lado das formas (ex.: [1] Dinheiro, [2] Cartão).
-- O operador escolhe a forma pela tecla numérica, sem usar o mouse.
+**Quando usar:** quando os clientes pagam de várias formas e o operador prefere o teclado. **Quando não usar:** se quase todas as vendas são pagas do mesmo jeito, manter o método padrão pode ser mais rápido.
 
-Palavras-chave: atalho teclado números tela de pagamento método de pagamento padrão engrenagem configurações de pagamento pdv sem mouse
+!!! info "Antes de começar"
+    - Combine com quem usa o caixa: a tela de pagamento pode abrir sem uma forma já escolhida.
+    - Anote qual é o método padrão de hoje, para poder voltar atrás.
+    - Faça o ajuste sem cliente esperando.
+
+
+
+## Abra a tela de pagamento
+
+No **Balcão**, coloque um produto no carrinho e clique em **PAGAMENTO (F2)**. É só para abrir a tela: não é preciso receber nem finalizar a venda.
+
+## Abra as Configurações de pagamento
+
+Na barra de cima da tela de pagamento, clique na **engrenagem** (**Configurações de pagamento**). Ela é o último ícone da barra, no canto direito.
+
+## Limpe o método de pagamento padrão
+
+Na janela que abrir, encontre o primeiro campo, **Metodo de pagamento padrão** (na tela, "Metodo" aparece sem acento). Clique no **X** dentro do campo para limpar. O campo precisa ficar vazio.
+
+Na mesma janela ficam os contratos padrão de cada método, como **Cartão de Crédito**, **Cartão de Débito** e **PIX**. Não mexa neles.
+
+## Salve
+
+Clique em **SALVAR (ENTER)**, no rodapé da janela, para gravar a mudança.
+
+## Abra o pagamento de novo e confira
+
+Clique em **VOLTAR (SHIFT + ESC)** para voltar ao **Balcão**. Depois, clique de novo em **PAGAMENTO (F2)**, para o PDV montar a tela outra vez.
+
+Procure os números ao lado das formas de pagamento. Se eles aparecerem, aperte o número da forma que você quer e veja se ela ficou escolhida. Siga sempre o número que aparece na sua tela. Se não aparecerem, veja **Deu algum problema?**, mais abaixo.
+
+Se o produto do passo 1 foi só para abrir a tela, **não receba nem finalize a venda**: clique em **VOLTAR (SHIFT + ESC)** e retire o produto do carrinho.
+
+
+
+!!! tip "Boas práticas"
+    - **Confira a forma escolhida antes de finalizar a venda**, principalmente nos primeiros dias: é fácil apertar o número errado.
+    - **Deixe uma colinha no caixa** com o número de cada forma, copiado da tela.
+    - **Se a loja tem mais de um caixa, confira cada um.**
+
+## Deu algum problema?
+
+??? question "Os números não aparecem na tela de pagamento"
+    Abra de novo as **Configurações de pagamento** e veja se o campo **Metodo de pagamento padrão** está vazio. Se não estiver, limpe e clique em **SALVAR (ENTER)**. Depois, volte ao **Balcão** e abra o pagamento outra vez. Se continuar, fale com o suporte.
+
+??? question "Os números aparecem, mas a tecla não funciona"
+    Se você usa os números do lado direito do teclado, confira se a tecla **Num Lock** está ligada. Tente também os números da fileira de cima. Se continuar, fale com o suporte.
+
+??? question "Quero voltar a ter uma forma já escolhida"
+    Abra as **Configurações de pagamento**, escolha a forma no campo **Metodo de pagamento padrão** e clique em **SALVAR (ENTER)**.
+
+??? question "Mexi num contrato padrão sem querer"
+    Se ainda não salvou, saia em **VOLTAR (SHIFT + ESC)** sem clicar em **SALVAR (ENTER)**. Depois, abra as configurações de novo e confira se os contratos estão como antes. Se já salvou e não sabe qual era o contrato certo, fale com o suporte antes de receber no cartão ou no PIX.
+
+??? question "Falta uma forma de pagamento na tela"
+    As formas de cada caixa são ligadas no ERP. Veja [Como escolher as formas de pagamento de cada aparelho](../erp/metodos-de-pagamento-na-pos.md).
+
+**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](../erp/metodos-de-pagamento-na-pos.md) · [Como cadastrar formas de pagamento](../../financas/formas-de-pagamento.md) · [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md)
+
+Palavras-chave: atalho atalhos atalhos numéricos teclado números teclas de 1 a 9 tela de pagamento forma de pagamento método de pagamento metodo de pagamento padrão engrenagem configurações de pagamento pdv caixa rápido sem mouse agilizar fila f2 balcão contrato padrão
 
 ---
 Código: PDV-005 | Módulo: Suporte técnico | Tela no sistema: 
