@@ -37,6 +37,6 @@ atualizado: 2026-11-12
 
 - A maquininha mostra o status de conectada e sincronizada com o caixa e fica pronta para vender.
 
-**Relacionados:** [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Falha na aproximação de cartão no PINPAD](falha-aproximacao-pinpad.md)
+**Relacionados:** [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md)
 
 <span class="palavras-chave">smart tef pos maquininha qr code cplug pay operações tef área administrativa habilitar desabilitar tef não instalado contrato de cartões vincular</span>

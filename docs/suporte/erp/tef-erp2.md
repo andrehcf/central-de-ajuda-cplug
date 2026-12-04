@@ -84,11 +84,11 @@ Clique no botão azul **INSTALAR**, no rodapé, e aguarde. Se aparecer uma mensa
     O aviso da janela diz que reinstalar ou cancelar a OTP faz o TEF do terminal parar. Fale com o suporte e informe o nome do terminal.
 
 ??? question "O PDV não pede o cartão no Pinpad"
-    Confira se o Pinpad está ligado ao computador. Se a aproximação falhar, veja [Falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md). Se continuar, fale com o suporte e informe o nome do terminal.
+    Confira se o Pinpad está ligado ao computador. Se a aproximação falhar, veja [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md). Se continuar, fale com o suporte e informe o nome do terminal.
 
 ??? question "Não encontro Operações TEF no PDV"
     Confira se entrou na **Área administrativa** com um usuário de gerente ou administrador. Se a opção não aparecer, fale com o suporte.
 
-**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Configuração e instalação da integração TEF (ERP Legado)](tef-erp1.md) · [Falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md)
+**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como cadastrar as taxas do cartão](../../financas/taxas-do-cartao.md) · [Configuração e instalação da integração TEF (ERP Legado)](tef-erp1.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](../pdv/falha-aproximacao-pinpad.md)
 
 <span class="palavras-chave">tef erp 2 erp 2.0 sitef smarttef pinpad cartão integrado vpn nome da vpn configurações de vpn configurações tef otp gerenciar métodos de pagamento terminais e dispositivos contrato de cartões operações tef instalação instalar área administrativa f11 sincronizar ctrl s cpserver credenciamento caixa não pede cartão</span>

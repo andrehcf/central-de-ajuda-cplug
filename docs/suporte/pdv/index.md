@@ -9,7 +9,7 @@ hide:
 Frente de caixa: TEF, saldo de cliente, atalhos e operação com vários caixas.
 
 <div class="cplug-lista" markdown>
-[<span class="cplug-codigo">PDV-001</span> Falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md)
+[<span class="cplug-codigo">PDV-001</span> Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md)
 [<span class="cplug-codigo">PDV-002</span> Vinculação do Smart TEF ao PDV](vincular-smart-tef.md)
 [<span class="cplug-codigo">PDV-003</span> Correção de lançamento incorreto em saldo de cliente](corrigir-saldo-de-cliente.md)
 [<span class="cplug-codigo">PDV-004</span> Atalhos numéricos na tela de pagamento do PDV](atalhos-numericos-pagamento.md)
