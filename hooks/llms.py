@@ -1,6 +1,9 @@
 """Gera /llms.txt (índice) e /llms-full.txt (todos os manuais em texto) para agentes de IA."""
+import logging
 import os
 import re
+
+log = logging.getLogger("mkdocs.hooks.llms")
 
 _paginas = []
 
@@ -12,6 +15,9 @@ def on_pre_build(config, **kwargs):
 def on_page_markdown(markdown, page, config, files, **kwargs):
     meta = page.meta or {}
     if not meta.get("codigo"):
+        if not page.file.src_uri.endswith("index.md"):
+            # Cabeçalho sem código (ou com YAML quebrado, ex.: ": " sem aspas): a página some do llms-full.txt.
+            log.warning("llms: %s sem 'codigo' no cabeçalho (confira as aspas do YAML)", page.file.src_uri)
         return markdown
     texto = re.sub(r"!\[([^\]]*)\]\([^)]*\)(\{[^}]*\})?", r"[Imagem: \1]", markdown)
     texto = re.sub(r"<span class=\"palavras-chave\">(.*?)</span>", r"Palavras-chave: \1", texto)

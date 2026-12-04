@@ -1,6 +1,6 @@
 ---
 title: Guia geral de suporte do ERP Legado
-description: Coletânea de procedimentos do suporte no ERP Legado (ERP 1): produção, estoque, impressão, balança, integrações (Bling, iFood, Delivery VIP), fiscal, TEF, servidor local e PDV.
+description: "Coletânea de procedimentos do suporte no ERP Legado (ERP 1): produção, estoque, impressão, balança, integrações (Bling, iFood, Delivery VIP), fiscal, TEF, servidor local e PDV."
 codigo: "ERP-012"
 modulo: Suporte técnico
 atualizado: 2026-12-04

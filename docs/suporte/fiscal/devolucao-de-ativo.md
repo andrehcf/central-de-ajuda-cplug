@@ -1,5 +1,5 @@
 ---
-title: NF-e de devolução de ativo em comodato (ex.: freezer)
+title: "NF-e de devolução de ativo em comodato (ex.: freezer)"
 description: Preencher a NF-e manual de devolução de um ativo (freezer, expositor) ao fornecedor, referenciando a nota de entrada.
 codigo: "FISCAL-002"
 modulo: Suporte técnico

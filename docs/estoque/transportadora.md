@@ -1,6 +1,6 @@
 ---
 title: Como cadastrar uma transportadora ou um entregador
-description: Cadastre a transportadora que leva suas mercadorias ou o entregador do delivery (motoboy) e veja onde eles são escolhidos: na transferência, no pedido de venda e na NF-e.
+description: "Cadastre a transportadora que leva suas mercadorias ou o entregador do delivery (motoboy) e veja onde eles são escolhidos: na transferência, no pedido de venda e na NF-e."
 codigo: "04.09"
 modulo: Estoque
 tela: /dashboard/stock/carriers
