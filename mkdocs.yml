@@ -176,6 +176,7 @@ nav:
           - suporte/pdv/corrigir-saldo-de-cliente.md
           - suporte/pdv/atalhos-numericos-pagamento.md
           - suporte/pdv/fechamento-com-varios-pdvs.md
+          - suporte/pdv/reinstalar-otp.md
       - ERP:
           - suporte/erp/index.md
           - suporte/erp/impressora-impressao-parcial.md

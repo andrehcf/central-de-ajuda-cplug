@@ -6,7 +6,7 @@ hide:
 
 # Suporte técnico
 
-Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 36 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
+Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 37 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
 
 !!! info "Para quem é esta seção"
     Estes procedimentos são técnicos e mexem em pastas, processos e configurações do Windows e do servidor local. Se você é cliente e não tem certeza do que fazer, fale com o suporte antes.
@@ -19,6 +19,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 [<span class="cplug-codigo">PDV-003</span> Como corrigir um crédito de cliente pago em dinheiro e lançado em outra forma de pagamento](pdv/corrigir-saldo-de-cliente.md)
 [<span class="cplug-codigo">PDV-004</span> Como usar os números do teclado na tela de pagamento do PDV](pdv/atalhos-numericos-pagamento.md)
 [<span class="cplug-codigo">PDV-005</span> Como centralizar o fechamento de caixa com vários PDVs](pdv/fechamento-com-varios-pdvs.md)
+[<span class="cplug-codigo">PDV-006</span> Como reinstalar a OTP do TEF quando o PDV mostra "Sem comunicação com SiTef"](pdv/reinstalar-otp.md)
 </div>
 
 ## [ERP](erp/index.md)
