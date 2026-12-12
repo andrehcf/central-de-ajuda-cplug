@@ -15,4 +15,5 @@ Emissões manuais, devoluções, notas referenciadas, natureza de operação e i
 [<span class="cplug-codigo">FISCAL-004</span> Como usar a natureza de operação na NF-e gerada a partir da venda](natureza-de-operacao-de-para.md)
 [<span class="cplug-codigo">FISCAL-005</span> NF-e de devolução (emissão manual)](nfe-de-devolucao-manual.md)
 [<span class="cplug-codigo">FISCAL-006</span> Como transmitir ou inutilizar uma nota que ficou pendente](inutilizacao-e-transmissao.md)
+[<span class="cplug-codigo">FISCAL-007</span> Como deixar o PDV pronto para emitir NFC-e em contingência](contingencia-nfce.md)
 </div>

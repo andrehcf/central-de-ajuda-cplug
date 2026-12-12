@@ -21,4 +21,8 @@ Retaguarda: servidor local, contratos de cartão, impressão, chopp e TEF.
 [<span class="cplug-codigo">ERP-010</span> Como configurar o TEF e instalar no PDV no ERP Legado](tef-erp1.md)
 [<span class="cplug-codigo">ERP-011</span> Como configurar o TEF no ERP 2.0 e instalar no PDV](tef-erp2.md)
 [<span class="cplug-codigo">ERP-012</span> Guia geral de suporte do ERP Legado](suporte-geral-erp1.md)
+[<span class="cplug-codigo">ERP-013</span> Quais maquininhas POS são homologadas com o PDV PRO e o Atendimento PRO](pos-homologadas.md)
+[<span class="cplug-codigo">ERP-014</span> Como encontrar os dados das integrações de delivery](dados-das-integracoes.md)
+[<span class="cplug-codigo">ERP-015</span> Requisitos do Atendimento PRO e das mesas e comandas no celular](requisitos-atendimento-pro.md)
+[<span class="cplug-codigo">ERP-016</span> Delivery Direto: como funcionam o Robô do WhatsApp e o Gateway de pagamento](delivery-direto-robo-e-gateway.md)
 </div>

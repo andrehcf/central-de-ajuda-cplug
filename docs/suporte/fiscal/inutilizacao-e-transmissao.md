@@ -76,6 +76,9 @@ Depois de inutilizada, a nota passa para o status **Inutilizado** (veja também 
 
 </div>
 
+!!! note "Acre, Bahia e São Paulo"
+    Pelos Ajustes SINIEF 38 e 40/2026, desde 01/11/2026 as empresas do **AC**, da **BA** e de **SP** não precisam mais pedir a inutilização de números pulados de NF-e e NFC-e: fica só a exigência de controle interno dos números pulados. Em SP, o serviço de inutilização continua funcionando até março de 2027, então a inutilização ainda é possível nesse prazo. Se o cliente não quiser deixar o número vago, fale com o suporte. Na dúvida, confirme com o contador da loja.
+
 !!! tip "Boas práticas"
     - **Confira as notas Pendente e Falhou uma vez por semana**, pelo filtro de **Status**, e sempre alguns dias antes do fim do mês. Resolver dentro do mês da venda evita diferença com o contador.
     - **Mande ao contador os arquivos das notas inutilizadas** junto com os do mês (veja [Como enviar os documentos fiscais para a contabilidade](../../financas/contabilidade.md)).

@@ -177,6 +177,9 @@ nav:
           - suporte/pdv/atalhos-numericos-pagamento.md
           - suporte/pdv/fechamento-com-varios-pdvs.md
           - suporte/pdv/reinstalar-otp.md
+          - suporte/pdv/venda-presa-no-tef.md
+          - suporte/pdv/transacao-pendente-sitef.md
+          - suporte/pdv/excluir-pedidos-mongodb.md
       - ERP:
           - suporte/erp/index.md
           - suporte/erp/impressora-impressao-parcial.md
@@ -191,6 +194,10 @@ nav:
           - suporte/erp/tef-erp1.md
           - suporte/erp/tef-erp2.md
           - suporte/erp/suporte-geral-erp1.md
+          - suporte/erp/pos-homologadas.md
+          - suporte/erp/dados-das-integracoes.md
+          - suporte/erp/requisitos-atendimento-pro.md
+          - suporte/erp/delivery-direto-robo-e-gateway.md
       - Fiscal:
           - suporte/fiscal/index.md
           - suporte/fiscal/emitir-nfce-pelo-historico.md
@@ -199,6 +206,7 @@ nav:
           - suporte/fiscal/natureza-de-operacao-de-para.md
           - suporte/fiscal/nfe-de-devolucao-manual.md
           - suporte/fiscal/inutilizacao-e-transmissao.md
+          - suporte/fiscal/contingencia-nfce.md
       - Totem:
           - suporte/totem/index.md
           - suporte/totem/resetar-totem.md
@@ -212,9 +220,12 @@ nav:
           - suporte/perifericos/impressora-spooler-erp2.md
           - suporte/perifericos/impressora-rede-erp2.md
           - suporte/perifericos/etiquetas-elgin-argox.md
+          - suporte/perifericos/erro-3001-driver-em-uso.md
+          - suporte/perifericos/impressora-usb-para-tablets.md
       - Financeiro:
           - suporte/financeiro/index.md
           - suporte/financeiro/importar-planilha-de-lancamentos.md
+          - suporte/financeiro/ajuste-de-caixa-negativo.md
       - Infraestrutura:
           - suporte/infraestrutura/index.md
           - suporte/infraestrutura/pdv-offline-rede-local.md
