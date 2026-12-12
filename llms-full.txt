@@ -14622,6 +14622,185 @@ Ali você pode:
 - Realizar o recebimento e fechar a mesa
 
 ---
+Código: ERP-013 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/erp/pos-homologadas/
+
+# Quais maquininhas POS são homologadas com o PDV PRO e o Atendimento PRO
+
+Guia · Consulta · PDV PRO · Atendimento PRO · POS · Atualizado em 12/12/2026
+
+O **PDV PRO** e o **Atendimento PRO** rodam dentro de maquininhas **POS** (a maquininha de cartão com tela, que imprime e recebe o pagamento). Só funcionam nos modelos **homologados**, ou seja, testados e liberados para cada operadora de cartão (adquirente). Use esta lista antes de indicar ou configurar uma maquininha. Exemplo: um cliente da Cielo quer o PDV PRO; o modelo da lista é a L400.
+
+## Modelos homologados
+
+| Adquirente | Modelos | Aplicativo |
+| --- | --- | --- |
+| **Cielo** | Cielo Lio (v2 e v3) e DX8000 | Não especificado (confirme com o suporte) |
+| **Cielo** | L400 | PDV PRO |
+| **Cielo** | L300, DX8000 e L400 | Atendimento PRO |
+| **Safra** | A8 (Ingenico) | Não especificado |
+| **Vindi** | GPOS700 e L300 | Não especificado |
+| **PagSeguro** | P2 e A930 | Não especificado |
+| **Vero** | Positivo L300, Sunmi P2 e Gertec GPOS700 | Não especificado |
+| **Rede** | N960K | Não especificado |
+
+A L400 da Rede está em processo de homologação.
+
+!!! warning "Antes de indicar"
+    - Esta lista muda conforme novas homologações. Na dúvida sobre um modelo, confirme com o suporte.
+    - O PDV PRO e o Atendimento PRO precisam do **contrato de cartões ativo** com a adquirente usada na maquininha e dos métodos de pagamento vinculados ao aparelho no ERP (veja [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md)).
+
+**Troca de adquirente:** quando o cliente troca de operadora, o suporte abre um chamado. Ele pode ser agendado (para a loja cadastrar antes as taxas do novo contrato de cartões) ou aberto na hora, para a equipe terminar o mais rápido possível.
+
+**Relacionados:** [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Requisitos do Atendimento PRO e das mesas e comandas no celular](requisitos-atendimento-pro.md) · [Como cadastrar um terminal ou dispositivo](../../dispositivos/cadastrar-terminal.md)
+
+Palavras-chave: pos homologada maquininha homologada modelos homologados pdv pro atendimento pro cielo lio l400 l300 dx8000 safra a8 ingenico vindi gpos700 pagseguro p2 a930 vero positivo sunmi gertec rede n960k troca de adquirente adquirente
+
+---
+Código: ERP-014 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/erp/dados-das-integracoes/
+
+# Como encontrar os dados das integrações de delivery
+
+Guia · Consulta · ERP 2.0 · ERP Legado · Integrações · Atualizado em 12/12/2026
+
+Para ligar um aplicativo de delivery ao ERP, a integração precisa de um dado que só o lojista vê no portal do parceiro: o **ID da loja** ou o **token**. Esta página diz onde fica esse dado em cada aplicativo e como deixar o aceite e a impressão dos pedidos com o PDV da CPlug. Exemplo: para abrir o chamado da integração com o iFood, o suporte pede o ID da loja, que fica no Portal iFood.
+
+## Onde fica o dado de cada integração
+
+| Aplicativo | Onde encontrar |
+| --- | --- |
+| **iFood** | Portal iFood > **Configurações** > **Perfil da Loja** > **ID da Loja**. |
+| **Rappi** | Portal Rappi > **Minhas Lojas** (ou **Store Settings** / **Perfil**) > **ID da Loja**. |
+| **Anota Aí** | **Configurações** > **Integrações** > **Chave de Integração** (o token). |
+| **99Food** | **Lojas** > **Configurações** > **ID da Loja**. |
+| **Keeta** | O **ID da Loja** e o **Código de Autorização** só aparecem no momento em que a loja autoriza a integração com a CPlug. Anote na hora. |
+
+Com o dado em mãos, o suporte abre o chamado no formulário padrão de integrações. O token, a chave de integração e o código de autorização dão acesso aos pedidos da loja: trate como senha e não mande em grupo ou rede social.
+
+## Aceite automático: deixe o PDV no comando
+
+Para o aceite do pedido e a mudança de status ficarem no PDV da CPlug:
+
+- **No ERP:** ligue **Aceitar os pedidos automaticamente** na configuração da integração (veja [Como ativar integrações](../../configuracoes/integracoes.md)).
+- **No gestor de pedidos do parceiro:** **desligue** o aceite automático.
+
+## Impressão dos pedidos da integração
+
+Para o pedido da integração sair na impressora da CPlug, a impressora precisa estar cadastrada no ERP (veja [Como configurar uma impressora](../../dispositivos/impressora.md)) e informada aqui:
+
+- **ERP 2.0:** **Ponto de venda > Configurações > Modos de pedidos > Delivery** > **Impressão do pedido de integração delivery**. Só funciona com o aceite automático ligado.
+- **ERP Legado:** **Engrenagem > Configurações do PDV** > aba **Configurações do PDV** > grupo **IMPRESSÃO** > **Impressão do Pedido de Integração Delivery**.
+
+## Deu algum problema?
+
+??? question "O lojista não acha o ID da loja"
+    O nome do menu pode mudar no portal do parceiro. Peça ao lojista para procurar em **Configurações** ou **Perfil da loja**, ou falar com o suporte do próprio aplicativo.
+
+??? question "Os pedidos chegam, mas não imprimem"
+    Confira se o aceite automático está ligado no ERP e se a impressora está escolhida em **Impressão do pedido de integração delivery**.
+
+**Relacionados:** [Como ativar integrações](../../configuracoes/integracoes.md) · [Como configurar uma impressora](../../dispositivos/impressora.md) · [Como configurar o terminal de vendas](../../ponto-de-venda/configurar-terminal.md#ligue-o-delivery-em-modos-de-pedidos)
+
+Palavras-chave: id da loja token chave de integração ifood rappi anota aí anotaai 99food keeta código de autorização integração delivery abrir chamado integração aceite automático aceitar os pedidos automaticamente gestor de pedidos impressão do pedido de integração delivery modos de pedidos
+
+---
+Código: ERP-015 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/erp/requisitos-atendimento-pro/
+
+# Requisitos do Atendimento PRO e das mesas e comandas no celular
+
+Guia · Consulta · Atendimento PRO · PDV PRO · Rede · Atualizado em 12/12/2026
+
+O **Atendimento PRO** e as **mesas e comandas** no celular falam com o computador servidor da loja (o CPServer) pela rede local. Quando algo falha, quase sempre é um destes requisitos. Use esta lista para conferir antes de abrir chamado. Exemplo: o garçom lança o pedido no celular, mas ele não chega ao caixa; o celular estava na rede de visitantes.
+
+## Conferências de rede e servidor
+
+- **Mesma rede:** o celular precisa estar conectado à **mesma rede** do computador servidor (não na rede de visitantes nem nos dados móveis).
+- **Firewall:** o firewall do servidor precisa estar desativado ou configurado para deixar a comunicação passar (veja [Como desativar o firewall do Windows no servidor e nos caixas](../infraestrutura/desativar-firewall.md)).
+- **HTTPS:** a opção **HTTPS** precisa estar habilitada nas configurações do aplicativo servidor. Se não souber onde fica, peça ao suporte para conferir.
+- **CPrint:** o CPrint instalado no computador pode atrapalhar a conexão. Se ele estiver instalado e a conexão falhar, fale com o suporte.
+
+## Conferências de pagamento
+
+- O **PDV PRO** e o **Atendimento PRO** exigem o **contrato de cartões ativo** com a operadora (adquirente) da maquininha POS usada pela loja (veja [Quais maquininhas POS são homologadas com o PDV PRO e o Atendimento PRO](pos-homologadas.md)).
+- Os **métodos de pagamento** precisam estar vinculados ao aplicativo no ERP, do mesmo jeito que é feito para o totem de autoatendimento (veja [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md)).
+
+## Ponto de impressão para aplicativos no celular
+
+O celular não imprime direto na impressora: manda o pedido para o servidor, que imprime. Por isso, no cadastro da impressora (ponto de impressão), o **IP do servidor** precisa ser o IP do computador servidor (onde roda o CPServer), e não `127.0.0.1`.
+
+- **Impressora de rede:** com o suporte, troque o `127.0.0.1` do servidor pelo IP do computador servidor no ponto de impressão (veja [Como cadastrar uma impressora de rede direta no ERP 2.0](../perifericos/impressora-rede-erp2.md)).
+- **Impressora USB:** precisa de uma configuração própria, pelo nome do computador e pelo CPServer (veja [Como imprimir pedidos dos tablets e celulares numa impressora USB do computador servidor](../perifericos/impressora-usb-para-tablets.md)).
+
+**Como ver o IP do computador servidor:** no computador servidor, pressione **Windows + R**, digite `cmd` e pressione **Enter**. Digite `ipconfig` e pressione **Enter**. O IP é o que aparece em **Endereço IPv4**. Copie e cole no campo do IP do servidor.
+
+## Deu algum problema?
+
+??? question "O pedido do celular não chega ao caixa"
+    Confira se o celular está na mesma rede do servidor, se o firewall do servidor não bloqueia e se o HTTPS está habilitado no aplicativo servidor. Sincronize o aplicativo do celular e tente de novo.
+
+??? question "O pedido chega, mas não imprime"
+    Confira se o IP do servidor no ponto de impressão é o do computador servidor. Se o IP do computador mudou, atualize o cadastro (e fixe o IP: veja [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md)).
+
+**Relacionados:** [Quais maquininhas POS são homologadas com o PDV PRO e o Atendimento PRO](pos-homologadas.md) · [Como escolher as formas de pagamento de cada aparelho](metodos-de-pagamento-na-pos.md) · [Como imprimir pedidos dos tablets e celulares numa impressora USB do computador servidor](../perifericos/impressora-usb-para-tablets.md) · [Como cadastrar mesas e setores](../../dispositivos/mesas.md)
+
+Palavras-chave: atendimento pro mesa e comanda no celular garçom celular pedido não chega mesma rede firewall https aplicativo servidor cpserver cprint contrato de cartões ativo métodos de pagamento ponto de impressão ip do servidor ipconfig endereço ipv4 pdv pro
+
+---
+Código: ERP-016 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/erp/delivery-direto-robo-e-gateway/
+
+# Delivery Direto: como funcionam o Robô do WhatsApp e o Gateway de pagamento
+
+Guia · Consulta · Delivery Direto · Módulos · Atualizado em 12/12/2026
+
+O **Delivery Direto** tem dois módulos que o suporte costuma explicar: o **Robô do WhatsApp**, que atende e vende pelo WhatsApp, e o **Gateway de pagamento**, que recebe pagamentos online pela loja. Esta página resume o que cada um faz e o que a loja precisa ter antes de ativar. Exemplo: a loja quer receber pedidos pelo WhatsApp sem alguém digitando; o caminho é o Robô do WhatsApp.
+
+## Robô do WhatsApp
+
+O robô guia o cliente durante a compra, envia as informações da loja e as atualizações do pedido. Com ele, a loja ganha um canal de vendas, recupera clientes que não fecharam o carrinho, conversa com o cliente pelo painel (sem precisar de um celular) e evita erro de anotação. O Delivery Direto usa a integração oficial do WhatsApp.
+
+**Como funciona:**
+
+1. A loja ativa o módulo do Robô do WhatsApp.
+2. A equipe de operações entra em contato para ajudar na configuração.
+3. Depois de configurado, a loja divulga o número e começa a receber pedidos por ele.
+
+**Requisitos:**
+
+- Um número de celular ou fixo **sem cadastro** no WhatsApp ou no WhatsApp Business.
+- Um **domínio próprio** ativo.
+- Uma conta **verificada** no Meta Business Suite.
+
+## Gateway de pagamento
+
+O Gateway liga a loja online à operadora do cartão (adquirente). Quando o cliente compra online, a loja envia a cobrança, o Gateway se comunica com a adquirente, e ela analisa e processa o pagamento para a loja receber.
+
+**Como funciona:** a loja ativa o Gateway e conecta o meio de pagamento (a adquirente) no painel de pagamento online do Delivery Direto, em **Adicionar novo meio de pagamento**.
+
+**Requisitos:**
+
+- Módulo ativo na loja e a adesão paga.
+- Conta ativa em uma das adquirentes disponíveis.
+- Os dados de integração da adquirente:
+
+| Adquirente | Dados pedidos | Bandeiras no crédito |
+| --- | --- | --- |
+| **Cielo** | Número do estabelecimento, Merchant Key e Merchant ID | Visa, Mastercard, Diners e Elo |
+| **Rede** | PV e Token | Visa, Mastercard, Amex, Diners, Elo e Hipercard |
+| **Getnet** | Usuário, Senha, Número do estabelecimento e Número do terminal | Visa, Mastercard, Elo e Hipercard |
+| **Stone** | Chave SAK | Visa, Mastercard, Elo e Hipercard |
+| **Bin** | User, Password, PEM Password, Cert e Key | Visa, Mastercard e Elo |
+| **Adyen** | Confirme com o suporte | Visa, Mastercard, Diners, Elo e Hipercard |
+
+Esses dados dão acesso aos pagamentos da loja: trate como senha e não mande em grupo ou rede social.
+
+**Relacionados:** [Como encontrar os dados das integrações de delivery](dados-das-integracoes.md) · [Como ativar integrações](../../configuracoes/integracoes.md)
+
+Palavras-chave: delivery direto robô do whatsapp robo whatsapp whatsapp oficial meta business suite domínio próprio número sem whatsapp gateway de pagamento pagamento online adicionar novo meio de pagamento adquirente cielo merchant key merchant id rede pv getnet stone chave sak bin adyen
+
+---
 Código: FINAN-001 | Módulo: Suporte técnico | Tela no sistema: /dashboard/finance/financial-transaction
 Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/financeiro/importar-planilha-de-lancamentos/
 
@@ -14793,6 +14972,77 @@ Nas contas pagas, abra uma delas pelos **três pontos** (⋮) > **Editar** e con
 **Relacionados:** [Como lançar uma conta a pagar ou a receber](../../financas/contas-a-pagar-e-receber.md) · [Como organizar o plano de contas e os grupos financeiros](../../financas/plano-de-contas.md) · [Como cadastrar uma conta bancária](../../financas/conta-bancaria.md) · [Como cadastrar formas de pagamento](../../financas/formas-de-pagamento.md)
 
 Palavras-chave: importar planilha importar contas importação financeira contas a pagar contas a receber importar despesas importar recebimentos planilha modelo modelo de planilha excel xlsx lançamentos em massa em lote várias contas de uma vez boletos migrar de outro sistema pago sim conta já paga data de pagamento retroativa data antiga baixa conta método de pagamento categoria erro na importação conta em dobro importei errado desfazer importação excluir contas importadas
+
+---
+Código: FINAN-002 | Módulo: Suporte técnico | Tela no sistema: /dashboard/finance/financial-transaction
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/financeiro/ajuste-de-caixa-negativo/
+
+# Como ajustar um caixa com saldo negativo no ERP
+
+10 minutos · 4 passos · ERP 2.0 · Finanças · Atualizado em 12/12/2026
+
+Às vezes a conta de um caixa fica com **saldo negativo** no ERP. Para regularizar, faça uma **transferência** de outra conta da empresa para a conta desse caixa, no valor que falta. Exemplo: a conta do Caixa 1 está com -R$ 150,00; uma transferência de R$ 150,00 da conta padrão deixa o caixa zerado.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **Conta do caixa** | A conta bancária do ERP que recebe o movimento de um PDV. |
+| **Transferência** | O lançamento que leva dinheiro de uma conta para outra da própria empresa. Gera uma saída e uma entrada, já pagas, na categoria **Transferência**. |
+| **Aplicativo Offline** | O campo do cadastro do PDV que liga o caixa ao computador servidor. |
+
+A transferência não cria receita nem despesa: só move o valor entre contas. Por isso ela é o jeito certo de acertar o saldo, em vez de lançar uma conta a receber.
+
+**Quando usar:** a conta de um caixa está com saldo negativo e o suporte confirmou que é preciso ajustar. **Quando não usar:** se o saldo está errado porque um lançamento foi feito errado, corrija o lançamento (veja [Como lançar uma conta a pagar ou a receber](../../financas/contas-a-pagar-e-receber.md)).
+
+!!! warning "Antes de começar"
+    - O caixa a ser ajustado precisa estar **fechado**.
+    - Tenha o valor exato que falta para zerar (ou ajustar) o saldo.
+    - Faça com o suporte acompanhando: o passo 1 mexe no cadastro do PDV.
+
+
+
+## Feche o caixa e desvincule o servidor
+
+Confira se o caixa está fechado. No ERP, clique em **Ponto de venda** e em **Cadastros**. Edite o PDV do caixa e anote o que está no campo **Aplicativo Offline** (ex.: **Servidor Padrão**). Com o suporte, deixe o campo vazio e salve. O suporte orienta esse passo como pré-requisito antes de movimentar valores na conta do caixa: não pule.
+
+## Abra as transferências
+
+Clique em **Finanças** e em **Lançamentos**. Clique em **Mais ações** e em **Transferências**. Abre a janela **Cadastrar transferência entre contas bancárias**.
+
+## Preencha a transferência
+
+- **Conta de Saída:** a conta padrão da empresa.
+- **Conta de Entrada:** a conta do caixa a ser ajustado.
+- **Valor:** o valor que falta para zerar o saldo. Exemplo: **150,00**.
+- **Data:** a data do ajuste.
+- **Método de pagamento:** **Dinheiro**.
+- **Descrição:** "Ajuste de caixa negativo" e a data. Exemplo: "Ajuste de caixa negativo 12/12/2026".
+
+## Transfira e confira
+
+Clique em **Transferir**. Aparece **Transferência cadastrada com sucesso**. Confira o saldo da conta do caixa (veja [Como consultar o extrato](../../financas/extrato.md)). Depois, com o suporte, volte o campo **Aplicativo Offline** do PDV para o servidor anotado no passo 1 e salve.
+
+
+
+!!! note "No ERP Legado"
+    A transferência fica em **Financeiro > Extrato** > seta do botão **Registrar** > **Transferência**, na janela **Cadastrar Transferência** (Conta Saída, Conta Entrada, Valor, Data, Método e Descrição). O **Aplicativo Offline** fica em **Ponto de Venda > Cadastro**.
+
+!!! tip "Boas práticas"
+    - **Escreva sempre "Ajuste de caixa negativo" na descrição**, para o contador achar o lançamento.
+    - **Procure a causa com o suporte:** ajustar sem achar a causa pode fazer o problema voltar.
+
+## Deu algum problema?
+
+??? question "Não encontro a conta do caixa na lista"
+    Confira em **Finanças > Contas bancárias** o nome da conta ligada ao caixa. Se não souber qual é, fale com o suporte.
+
+??? question "O saldo continua negativo"
+    Confira o valor e se a **Conta de Entrada** é a do caixa certo. Se transferiu para a conta errada, fale com o suporte antes de fazer outra transferência.
+
+**Relacionados:** [Como lançar uma conta a pagar ou a receber](../../financas/contas-a-pagar-e-receber.md#transfira-dinheiro-entre-contas-bancarias) · [Como consultar o extrato](../../financas/extrato.md) · [Como cadastrar um ponto de venda](../../ponto-de-venda/cadastrar-ponto-de-venda.md)
+
+Palavras-chave: caixa negativo saldo negativo ajuste de caixa ajustar caixa zerar caixa transferência entre contas cadastrar transferência entre contas bancárias conta de saída conta de entrada conta padrão mais ações transferências aplicativo offline desvincular servidor
 
 ---
 Código: FISCAL-001 | Módulo: Suporte técnico | Tela no sistema: /dashboard/sale/sales
@@ -15229,6 +15479,9 @@ Depois de inutilizada, a nota passa para o status **Inutilizado** (veja também 
 
 
 
+!!! note "Acre, Bahia e São Paulo"
+    Pelos Ajustes SINIEF 38 e 40/2026, desde 01/11/2026 as empresas do **AC**, da **BA** e de **SP** não precisam mais pedir a inutilização de números pulados de NF-e e NFC-e: fica só a exigência de controle interno dos números pulados. Em SP, o serviço de inutilização continua funcionando até março de 2027, então a inutilização ainda é possível nesse prazo. Se o cliente não quiser deixar o número vago, fale com o suporte. Na dúvida, confirme com o contador da loja.
+
 !!! tip "Boas práticas"
     - **Confira as notas Pendente e Falhou uma vez por semana**, pelo filtro de **Status**, e sempre alguns dias antes do fim do mês. Resolver dentro do mês da venda evita diferença com o contador.
     - **Mande ao contador os arquivos das notas inutilizadas** junto com os do mês (veja [Como enviar os documentos fiscais para a contabilidade](../../financas/contabilidade.md)).
@@ -15250,6 +15503,66 @@ Depois de inutilizada, a nota passa para o status **Inutilizado** (veja também 
 **Relacionados:** [Como cancelar, inutilizar ou corrigir uma nota fiscal](../../vendas/cancelar-nota.md) · [Como resolver uma nota fiscal rejeitada](../../vendas/nota-rejeitada.md) · [Como emitir a NFC-e de uma venda que ficou sem nota](emitir-nfce-pelo-historico.md) · [Como enviar os documentos fiscais para a contabilidade](../../financas/contabilidade.md)
 
 Palavras-chave: inutilizar inutilização inutilizar nf-e inutilizar nota motivo da inutilização número pulado sequência de notas buraco nota pendente nota parada nota não transmitida nota com erro falhou transmitir nf-e transmitir nota antiga mês fechado contador total das vendas não bate nf-e de saída filtro status pendente sefaz uso denegado contingência
+
+---
+Código: FISCAL-007 | Módulo: Suporte técnico | Tela no sistema: /dashboard/fisical-operations/points-of-sale
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/fiscal/contingencia-nfce/
+
+# Como deixar o PDV pronto para emitir NFC-e em contingência
+
+10 minutos · 3 passos · ERP 2.0 · PDV desktop · NFC-e · Atualizado em 12/12/2026
+
+A **contingência** permite continuar vendendo e emitindo NFC-e quando a internet cai ou a SEFAZ fica fora do ar. A nota é gerada sem internet e enviada à SEFAZ sozinha quando a conexão volta. No ERP 2.0 não existe um botão para "ligar a contingência": ela funciona quando o PDV está ligado ao computador servidor e esse servidor está vinculado à série de NFC-e. Exemplo: a internet da loja cai no sábado à noite e o caixa continua emitindo as notas.
+
+## Entenda o conceito
+
+| Parte | Onde fica | O que faz |
+| --- | --- | --- |
+| **Aplicativo Offline** | **Ponto de venda > Cadastros** > editar o PDV | Liga o PDV ao computador servidor da loja (ex.: **Servidor Padrão**). |
+| **Série de NF** | **Configurações > Fiscal > Série de NF** > série de NFC-e | O campo **Aplicativo** diz qual servidor usa essa série. |
+
+Com as duas partes ligadas ao mesmo servidor, o PDV passa a emitir em contingência pelo servidor quando não consegue falar com a SEFAZ.
+
+**Quando usar:** ao implantar o PDV, ou quando a loja pede para continuar emitindo NFC-e sem internet. **Quando não usar:** para nota que ficou pendente ou com falha, veja [Como transmitir ou inutilizar uma nota que ficou pendente](inutilizacao-e-transmissao.md).
+
+!!! warning "Antes de começar"
+    - A loja precisa ter um computador servidor (CPServer) cadastrado em **Dispositivos > Terminais & Dispositivos**.
+    - A emissão de NFC-e precisa estar configurada (veja [Como configurar a emissão de notas fiscais](../../configuracoes/emissao-de-notas.md)).
+    - **Regras de alguns estados:** em **SC**, configure três séries diferentes: DAV, NFC-e online e NFC-e offline. No **RS** e no **MS**, a contingência é obrigatória para quem usa TEF ou POS móvel. Na dúvida, confirme com o contador da loja.
+
+
+
+## Ligue o PDV ao servidor
+
+No ERP, clique em **Ponto de venda** e em **Cadastros**. Edite o PDV e, no campo **Aplicativo Offline**, escolha o computador servidor (ex.: **Servidor Padrão**). Salve. Atenção: com o servidor escolhido, esse PDV só pode ser aberto pelo aplicativo do servidor (PDV 2.0 ou PDV Móvel). Repita em **cada** PDV e totem da loja (veja [Como cadastrar um ponto de venda](../../ponto-de-venda/cadastrar-ponto-de-venda.md)).
+
+## Vincule o servidor à série de NFC-e
+
+Clique em **Configurações**, em **Fiscal** e em **Série de NF**. Abra a série de NFC-e (a série em que **Série para venda de** é **Produto - NFCe**) e, no campo **Aplicativo**, escolha o mesmo servidor do passo 1. Salve.
+
+## Sincronize e confira
+
+Com o suporte, sincronize o CPServer (o aplicativo **Servidor**). Depois, em cada PDV, clique no menu de **três barras** e em **Sincronizar** (atalho **Ctrl + S**). Quando a internet voltar depois de uma queda, confira se as notas emitidas em contingência foram enviadas.
+
+
+
+!!! note "No ERP Legado"
+    O **Aplicativo Offline** fica em **Ponto de Venda > Cadastro**, e a série em **Engrenagem > Configurações Fiscais > Série de Nota Fiscal** (campos Série, Número atual, Série para venda de e Aplicativo). O servidor aparece em **Ponto de Venda > Aplicativos**, e o guia do ERP Legado mostra também a opção **Marcar para gerar nota fiscal em contingência** (veja [Guia geral de suporte do ERP Legado](../erp/suporte-geral-erp1.md#quando-nfc-e-em-contingencia)).
+
+!!! tip "Boas práticas"
+    - **Não acumule notas em contingência:** quando a internet voltar, confira se foram enviadas. A SEFAZ dá prazo para transmitir as notas emitidas em contingência; confirme com o contador.
+
+## Deu algum problema?
+
+??? question "O campo Aplicativo Offline não mostra o servidor"
+    Confira se o computador servidor está cadastrado e ativo em **Dispositivos > Terminais & Dispositivos**. Se não estiver, fale com o suporte.
+
+??? question "A internet caiu e o PDV não emitiu a nota"
+    Confira se o PDV e a série de NFC-e estão ligados ao **mesmo** servidor e se o PDV está conectado a ele (veja [Como ligar os PDVs ao servidor pela rede local](../infraestrutura/pdv-offline-rede-local.md)). Se continuar, fale com o suporte.
+
+**Relacionados:** [Como transmitir ou inutilizar uma nota que ficou pendente](inutilizacao-e-transmissao.md) · [Como ligar os PDVs ao servidor pela rede local](../infraestrutura/pdv-offline-rede-local.md) · [Como cadastrar um ponto de venda](../../ponto-de-venda/cadastrar-ponto-de-venda.md) · [Como configurar a emissão de notas fiscais](../../configuracoes/emissao-de-notas.md)
+
+Palavras-chave: contingência nfc-e em contingência emitir sem internet sefaz fora do ar offline aplicativo offline servidor padrão série de nf série de nota fiscal campo aplicativo produto - nfce sc três séries dav rs ms tef pos móvel cpserver
 
 ---
 Código: INFRA-001 | Módulo: Suporte técnico | Tela no sistema: 
@@ -16279,6 +16592,250 @@ Só depois disso faça um pagamento no cartão para conferir. Esse pagamento é 
 **Relacionados:** [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md) · [Como configurar o TEF e instalar no PDV no ERP Legado](../erp/tef-erp1.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md) · [Como vincular a maquininha Smart TEF ao PDV](vincular-smart-tef.md)
 
 Palavras-chave: otp reinstalar otp reinstalação de otp desinstalar otp instalar otp sem comunicação com sitef sitef não comunica tef parou tef não funciona cartão não passa gsurf serviço gsurf vpn configurações de vpn tipo de ação reinstalar cancelar terminal operações tef instalação desinstalar área administrativa f11 sincronizar cpserver carga de tabelas terminais e dispositivos gerenciar métodos de pagamento configurações tef
+
+---
+Código: PDV-007 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/venda-presa-no-tef/
+
+# Como destravar uma venda presa no TEF que impede a sincronização do PDV
+
+15 minutos · 5 passos · PDV desktop · TEF · Console · Atualizado em 12/12/2026
+
+Às vezes uma venda com cartão (TEF) fica presa no balcão: o caixa não consegue terminar nem cancelar, e o PDV não sincroniza, avisando que **existe uma venda em andamento no balcão**. Nesse caso, o suporte apaga essa venda presa da memória do PDV, pelo **console**, e sincroniza de novo. Exemplo: depois de uma queda de internet no meio do pagamento, o caixa 1 não sincroniza mais e repete o aviso de venda em andamento.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **Venda presa** | A venda que ficou registrada como "em andamento" no PDV, sem ter sido finalizada nem cancelada. |
+| **Console** | A ferramenta técnica do PDV, que mostra o que o programa guarda na memória. Abre com uma **senha técnica**. |
+| **Local Storage** | A área da memória do PDV onde fica a venda em andamento, na chave **SALE**. |
+
+Apagar a chave **SALE** tira a venda presa do caixa.
+
+**Quando usar:** o PDV não sincroniza e mostra que existe uma venda em andamento no balcão. **Quando não usar:** se a venda ainda pode ser finalizada ou cancelada pela tela do PDV, faça pela tela. Se o problema é uma transação que passou no cartão mas não foi confirmada no SiTef, veja [Como confirmar uma transação pendente no Portal do Cliente SiTef](transacao-pendente-sitef.md).
+
+!!! danger "Só o suporte da CPlug"
+    A **senha técnica** do console é só do suporte da CPlug e não é passada a clientes nem a parceiros. Os outros passos podem ser acompanhados pelo cliente. No console, apague **só** a chave indicada: mexer em outras chaves pode deixar o PDV sem funcionar.
+
+!!! warning "Antes de começar"
+    - Confira com o cliente qual venda está presa (valor, forma de pagamento, horário) e se o cartão chegou a ser cobrado. A venda apagada não volta. Se o cliente já pagou no cartão, **não cobre o cartão de novo**: acerte com o suporte como registrar essa venda (veja também [Como confirmar uma transação pendente no Portal do Cliente SiTef](transacao-pendente-sitef.md)).
+    - Faça num momento sem movimento nesse caixa.
+
+
+
+## Confirme o aviso de venda em andamento
+
+No PDV, clique no menu de **três barras**, no canto de cima, à esquerda, e em **Sincronizar** (atalho **Ctrl + S**). Se aparecer a mensagem de que **existe uma venda em andamento no balcão**, siga os próximos passos. Se a sincronização terminar normalmente, a venda não está presa: pare aqui.
+
+## Instale a versão do PDV indicada pelo suporte
+
+Nas versões mais novas, o console pode não abrir. Por isso, o suporte envia o instalador de uma versão anterior do PDV. Instale por cima da atual e abra o PDV.
+
+## Abra o console
+
+Com o PDV aberto, pressione **Ctrl + Shift + C**. Se a tela para digitar a senha técnica não aparecer, abra os atalhos do sistema e procure a opção **Abrir/Fechar Console**. O suporte digita a senha técnica.
+
+## Apague a venda presa
+
+No console:
+
+1. Clique na aba **Application**.
+2. No menu do lado esquerdo, expanda **Local Storage** (clique na seta ao lado) e clique em **File**.
+3. Na lista à direita, clique na chave **SALE**.
+4. Pressione **Delete** no teclado.
+5. Pressione **Ctrl + R** para recarregar o PDV.
+
+## Sincronize de novo
+
+Clique no menu de **três barras** e em **Sincronizar** (**Ctrl + S**). Se a sincronização terminar normalmente, a venda presa saiu e o caixa volta a vender. Depois, confirme com o suporte se o PDV deve voltar para a versão recomendada: não deixe o caixa na versão anterior sem orientação.
+
+
+
+!!! tip "Boas práticas"
+    - **Anote os dados da venda presa** antes de apagar, para refazer a venda ou acertar o pagamento depois.
+    - **Se acontece sempre**, peça ao suporte para procurar a causa.
+
+## Deu algum problema?
+
+??? question "Ctrl + Shift + C não abre nada"
+    Confira se o PDV está na versão indicada pelo suporte (passo 2) e procure a opção **Abrir/Fechar Console** nos atalhos do sistema.
+
+??? question "Não encontro a chave SALE"
+    Confira se abriu **Local Storage > File**. Se a chave não estiver na lista, não apague outra: fale com o suporte.
+
+??? question "Mesmo depois de apagar, o aviso de venda em andamento continua"
+    Recarregue o PDV com **Ctrl + R**, feche e abra o programa, e sincronize de novo. Se continuar, fale com o suporte.
+
+**Relacionados:** [Como confirmar uma transação pendente no Portal do Cliente SiTef](transacao-pendente-sitef.md) · [Como reinstalar a OTP do TEF quando o PDV mostra "Sem comunicação com SiTef"](reinstalar-otp.md) · [Como resolver a falha na aproximação de cartão no PINPAD (SiTef)](falha-aproximacao-pinpad.md)
+
+Palavras-chave: venda presa venda travada venda em andamento no balcão existe uma venda em andamento pdv não sincroniza tef travado console do pdv ctrl shift c abrir fechar console senha técnica application local storage file chave sale apagar venda downgrade versão anterior ctrl r
+
+---
+Código: PDV-008 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/transacao-pendente-sitef/
+
+# Como confirmar uma transação pendente no Portal do Cliente SiTef
+
+5 minutos · 4 passos · PDV desktop · TEF · SiTef · Atualizado em 12/12/2026
+
+Às vezes a venda é concluída normalmente no PDV, até com o cupom fiscal emitido, mas o pagamento com cartão fica **pendente** no SiTef: por segurança ou por um motivo técnico, ele não é confirmado sozinho. Nesse caso, a loja precisa confirmar a transação à mão, no **Portal do Cliente SiTef**. Exemplo: a venda das 14h saiu com cupom, mas não aparece como confirmada no relatório do TEF.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **SiTef** | Um dos sistemas de TEF usados com o PDV. Leva o pagamento do caixa até a operadora do cartão. |
+| **Transação pendente** | O pagamento que passou no cartão, mas não recebeu a confirmação final no SiTef. |
+| **Portal do Cliente SiTef** | O site do SiTef onde a loja consulta e confirma as transações. |
+
+Confirmar a transação faz o TEF reconhecer a venda. Assim o valor registrado no PDV e o valor processado pela operadora do cartão ficam iguais.
+
+**Quando usar:** a venda foi concluída no PDV e a transação aparece como pendente no SiTef. **Quando não usar:** se a venda ficou presa no PDV e impede a sincronização, veja [Como destravar uma venda presa no TEF que impede a sincronização do PDV](venda-presa-no-tef.md).
+
+!!! warning "Antes de começar"
+    - **Só a loja consegue confirmar:** o acesso ao Portal do Cliente SiTef é da loja. O acesso do suporte da CPlug não tem essa permissão. O suporte orienta, e a loja faz.
+    - Tenha o login da loja no Portal do Cliente SiTef.
+    - Anote os dados da venda (data, hora, valor e forma de pagamento) para achar a transação certa.
+
+
+
+## Entre no Portal do Cliente SiTef
+
+Acesse o Portal do Cliente SiTef com o login da loja.
+
+## Abra o relatório de transações pendentes
+
+No portal, abra o relatório de **transações pendentes**.
+
+## Encontre a venda
+
+Localize a transação pela data, hora e valor da venda.
+
+## Confirme a transação
+
+Confirme manualmente a transação. Depois, confira se ela saiu da lista de pendentes. Os nomes dos menus e as imagens de cada tela estão no artigo do SiTef indicado abaixo.
+
+
+
+O passo a passo com imagens está no artigo do SiTef: [Como confirmar uma transação pendente no Portal SiTef?](https://atendimento.swfast.com.br/hc/pt-br/articles/25625493295771-Como-confirmar-uma-transa%C3%A7%C3%A3o-pendente-no-Portal-SiTef)
+
+!!! tip "Boas práticas"
+    - **Confira as transações pendentes no fim do dia**, para não acumular diferença entre o PDV e a operadora.
+    - **Confirme só a transação da venda certa:** confira valor e horário antes.
+
+## Deu algum problema?
+
+??? question "A loja não tem o login do Portal do Cliente SiTef"
+    Fale com quem contratou o TEF da loja. O suporte da CPlug não tem esse login.
+
+??? question "Não encontro a venda no relatório"
+    Confira a data e o valor. Se a transação não estiver pendente, ela já pode ter sido confirmada ou desfeita. Na dúvida, fale com o suporte com os dados da venda.
+
+**Relacionados:** [Como destravar uma venda presa no TEF que impede a sincronização do PDV](venda-presa-no-tef.md) · [Como reinstalar a OTP do TEF quando o PDV mostra "Sem comunicação com SiTef"](reinstalar-otp.md) · [Como configurar o TEF no ERP 2.0 e instalar no PDV](../erp/tef-erp2.md)
+
+Palavras-chave: transação pendente sitef portal do cliente sitef confirmar transação venda não confirmada tef pendente divergência valor adquirente cupom emitido cartão relatório de transações pendentes swfast
+
+---
+Código: PDV-009 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/pdv/excluir-pedidos-mongodb/
+
+# Como excluir pedidos de delivery e limpar o KDS no banco do servidor (MongoDB)
+
+10 minutos · 3 passos · PDV desktop · MongoDB · Windows · Atualizado em 12/12/2026
+
+Às vezes um pedido de delivery fica preso na lista do PDV, ou a tela da cozinha (KDS) continua mostrando pedidos que já saíram, e eles não somem pela tela. Esses pedidos ficam guardados no banco de dados do **computador servidor** da loja. Nesse caso, o suporte remove os pedidos direto no banco, pelo **MongoDB**. Exemplo: o pedido de delivery 3350 foi entregue, mas continua aberto em todos os caixas.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **MongoDB** | O banco de dados local do servidor da CPlug. Roda no computador servidor, junto com o CPServer. |
+| **cplug_offline** | O banco onde o servidor guarda os pedidos e vendas locais. |
+| **sales** | A lista (coleção) dos pedidos, entre eles os de delivery. Cada pedido tem um **number**, o número do pedido. |
+| **kds** | A lista dos pedidos que aparecem na tela da cozinha. |
+
+Os comandos abaixo apagam pedidos do banco local. **O que é apagado não volta.**
+
+**Quando usar:** um pedido de delivery ou do KDS ficou preso e não sai pela tela do PDV. **Quando não usar:** para apagar **todos** os pedidos do PDV, o caminho é a troca de servidor (veja [Como trocar o computador servidor da loja no ERP 2.0](../erp/trocar-servidor-erp2.md) ou, no ERP Legado, [a troca de servidor no ERP Legado](../erp/trocar-servidor-erp1.md)).
+
+!!! danger "Só com o suporte"
+    Faça só com o suporte acompanhando. Um comando digitado errado pode apagar o pedido errado, ou todos os pedidos. Confira cada comando antes de pressionar **Enter**.
+
+!!! warning "Antes de começar"
+    - Os comandos são no **computador servidor** da loja (onde está o CPServer), não em qualquer caixa.
+    - Anote o **número** de cada pedido de delivery que vai ser removido.
+    - Tenha um usuário de administrador no Windows.
+
+
+
+## Abra o MongoDB
+
+No computador servidor:
+
+1. Pressione **Windows + R**, digite `cmd` e pressione **Enter**.
+2. Digite o comando abaixo e pressione **Enter**. Ele abre a pasta do MongoDB. Se a pasta da versão for outra, troque `3.2` pelo número que aparece em `C:\Program Files\MongoDB\Server`:
+
+    ```
+    cd "C:\Program Files\MongoDB\Server\3.2\bin"
+    ```
+
+3. Digite `mongo` e pressione **Enter**.
+4. Digite `use cplug_offline` e pressione **Enter**.
+
+## Remova os pedidos de delivery
+
+A lista **sales** guarda todos os pedidos, não só os de delivery, e o mesmo número pode aparecer mais de uma vez. Antes de remover, o suporte pode conferir o que tem esse número (troque `3350` pelo número do pedido):
+
+```
+db.sales.find({number:3350})
+```
+
+Para remover **um** pedido, troque `3350` pelo número do pedido e pressione **Enter**:
+
+```
+db.sales.remove({number:3350})
+```
+
+Para remover **vários** pedidos de uma vez, coloque os números entre os colchetes, separados por vírgula:
+
+```
+db.sales.deleteMany({ number: { $in: [10, 15, 20] } })
+```
+
+## Limpe os pedidos do KDS
+
+Para limpar **todos** os pedidos da tela da cozinha, digite e pressione **Enter**:
+
+```
+db.kds.remove({})
+```
+
+Esse comando apaga todos os pedidos do KDS, não só um.
+
+
+
+Para sair do MongoDB, digite `exit` e pressione **Enter**. Depois, confira no PDV e no KDS se os pedidos saíram. Se ainda aparecerem, sincronize o PDV: no menu de **três barras**, clique em **Sincronizar** (atalho **Ctrl + S**).
+
+!!! tip "Boas práticas"
+    - **Confira o número do pedido duas vezes** antes de remover.
+    - **Limpe o KDS só com a cozinha avisada:** todos os pedidos da tela somem.
+    - **Se acontece sempre**, peça ao suporte para procurar a causa.
+
+## Deu algum problema?
+
+??? question "O cmd diz que o caminho não existe"
+    A versão do MongoDB pode ser outra. Abra `C:\Program Files\MongoDB\Server` no Explorador de Arquivos, veja o nome da pasta da versão e use esse nome no comando.
+
+??? question "O comando mongo não é reconhecido"
+    Confira se você está no computador servidor e dentro da pasta `bin` do MongoDB (passo 1). Se o MongoDB não estiver instalado nesse computador, o servidor está em outra máquina.
+
+??? question "O pedido continua aparecendo"
+    Confira o número digitado e sincronize o PDV. Se continuar, fale com o suporte.
+
+**Relacionados:** [Como trocar o computador servidor da loja no ERP 2.0](../erp/trocar-servidor-erp2.md) · [Como configurar a tela da cozinha (KDS)](../../dispositivos/kds.md) · [Como encontrar os dados das integrações de delivery](../erp/dados-das-integracoes.md)
+
+Palavras-chave: mongodb mongo cplug_offline excluir pedido delivery pedido preso pedido travado apagar pedido limpar kds pedidos presos na cozinha db.sales.remove deletemany db.kds.remove cmd servidor cpserver banco local
 
 ---
 Código: PER-001 | Módulo: Suporte técnico | Tela no sistema: 
@@ -17525,6 +18082,173 @@ O botão **Download do PDF** é para os modelos do tipo PDF, usados com folhas d
 **Relacionados:** [Como imprimir etiquetas](../../dispositivos/etiquetas.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Como cadastrar uma impressora USB no ERP Legado](impressora-usb-erp1.md) · [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como cadastrar um produto com variações](../../produtos/cadastrar-produto-com-variacoes.md)
 
 Palavras-chave: etiqueta etiquetas etiquetadora impressora de etiquetas modelo de etiqueta modelos de etiqueta novo modelo elgin novo modelo argox elgin l42 dt l42 pro full bplb argox os214 plus ppla ribbon papel térmico calibração calibrar sensor gap pulando etiqueta pula etiqueta etiqueta torta etiqueta em branco colunas largura da folha liner código de barras código cortado ean13 ean8 c128 c39 qr-code imprimir etiquetas etiqueta de preço ponto de impressão barra grossa barra fina recuo orientação firmware
+
+---
+Código: PER-009 | Módulo: Suporte técnico | Tela no sistema: 
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/perifericos/erro-3001-driver-em-uso/
+
+# Como resolver o erro 3001 (driver em uso) ao instalar a impressora
+
+15 minutos · 4 passos · Windows · Impressora · Atualizado em 12/12/2026
+
+Às vezes, ao instalar ou reinstalar o driver de uma impressora, o Windows para no **erro 3001**: o driver antigo ainda está em uso e não deixa o novo entrar. A solução é limpar a fila de impressão, tirar a impressora e o driver preso do Windows, reiniciar e instalar de novo. Exemplo: ao reinstalar o driver da impressora do caixa, o instalador mostra o erro 3001 e não termina.
+
+## Entenda o conceito
+
+| Termo | O que é |
+| --- | --- |
+| **Spooler de Impressão** | O serviço do Windows que guarda a fila de impressão e entrega os trabalhos à impressora. |
+| **Driver** | O programa do fabricante que ensina o Windows a falar com a impressora. |
+| **Pacote de drivers** | Os arquivos do driver que o Windows guarda. Se ficam presos, o instalador novo não consegue substituir. |
+
+**Quando usar:** a instalação do driver da impressora mostra o erro 3001 (driver em uso). **Quando não usar:** se a impressora instala, mas não imprime a página de teste, veja [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+
+!!! warning "Antes de começar"
+    - Tenha um usuário de administrador no Windows.
+    - Tenha o instalador do driver da impressora (site do fabricante).
+    - O passo 4 reinicia o computador: salve o que estiver aberto e não deixe venda em andamento.
+
+
+
+## Limpe a fila e reinicie o Spooler
+
+1. Pressione **Windows + R**, digite `services.msc` e pressione **Enter**.
+2. Clique com o botão direito em **Spooler de Impressão** e em **Parar**.
+3. Abra a pasta `C:\Windows\System32\spool\PRINTERS` e apague os arquivos que estiverem nela (só os arquivos de dentro, não a pasta).
+4. Volte em **Serviços**, clique com o botão direito em **Spooler de Impressão** e em **Iniciar**.
+
+## Remova a impressora
+
+Abra as **Configurações** do Windows, em **Impressoras e scanners** (no Windows 11, em **Bluetooth e dispositivos**; no Windows 10, em **Dispositivos**). Clique na impressora e em **Remover** (no Windows 10, **Remover dispositivo**). Também dá para remover pelo **Painel de Controle**, em **Dispositivos e Impressoras**.
+
+## Remova o driver preso
+
+1. Pressione **Windows + R**, digite `printui /s /t2` e pressione **Enter**. Abre a janela **Propriedades do Servidor de Impressão**, na aba **Drivers**.
+2. Clique no driver da impressora e em **Remover**.
+3. Escolha **Remover driver e pacote de drivers** e clique em **OK**. Confirme as próximas janelas do Windows (**Sim** e, na janela do pacote, **Excluir**).
+
+## Reinicie e instale o driver de novo
+
+Reinicie o Windows, para liberar o que ainda estava preso. Depois, clique com o botão direito no instalador do driver e em **Executar como administrador**. Ao terminar, imprima a página de teste do Windows.
+
+
+
+!!! tip "Boas práticas"
+    - **Use sempre o driver do site do fabricante**, na versão do seu Windows.
+    - **Instale como administrador**, para evitar travas de permissão.
+
+## Deu algum problema?
+
+??? question "O Windows não deixa apagar os arquivos da pasta PRINTERS"
+    Confira se o **Spooler de Impressão** está parado (passo 1). Se continuar, reinicie o computador, pare o Spooler de novo e tente apagar.
+
+??? question "O driver não sai da lista em printui"
+    Remova antes a impressora (passo 2) e reinicie o Spooler. Depois, tente remover o driver de novo.
+
+??? question "Depois de instalar, a página de teste não sai"
+    Veja [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md).
+
+**Relacionados:** [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md) · [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Como cadastrar uma impressora de rede com driver do Windows no ERP 2.0](impressora-spooler-erp2.md)
+
+Palavras-chave: erro 3001 driver em uso driver preso não instala driver impressora spooler de impressão services.msc spool printers fila de impressão printui /s /t2 propriedades do servidor de impressão remover driver e pacote de drivers remover dispositivo executar como administrador
+
+---
+Código: PER-010 | Módulo: Suporte técnico | Tela no sistema: /dashboard/app/peripherals
+Endereço: https://andrehcf.github.io/central-de-ajuda-cplug/suporte/perifericos/impressora-usb-para-tablets/
+
+# Como imprimir pedidos dos tablets e celulares numa impressora USB do computador servidor
+
+20 minutos · 6 passos · ERP 2.0 · Windows · Cardápio Digital · Atendimento PRO · Atualizado em 12/12/2026
+
+Tablets e celulares (Android ou iOS) não conseguem mandar a impressão direto para uma impressora ligada na USB de um computador Windows. Para o **Cardápio Digital** ou o **Atendimento PRO** imprimirem nessa impressora, a impressão passa pelo **CPServer**, o servidor da CPlug: o aparelho manda o pedido para o servidor, e o servidor imprime na USB. Exemplo: três tablets de Cardápio Digital imprimem os pedidos na impressora USB da cozinha, ligada no computador servidor.
+
+## Entenda o conceito
+
+| Parte | Onde fica | O que faz |
+| --- | --- | --- |
+| **Compartilhamento** | No Windows do computador servidor | Dá um nome de rede à impressora, no formato `\\nome-do-computador\nome-do-compartilhamento`. |
+| **Ponto de impressão** | No ERP: **Configurações > Periféricos** | O cadastro da impressora, com o caminho do compartilhamento e o IP do servidor. |
+| **CPServer** | No computador servidor | Recebe os pedidos dos aparelhos e imprime na USB. |
+
+A diferença para o caixa com impressora USB comum (veja [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md)) está em dois campos:
+
+- **Porta ou IP do periférico:** use o **nome do computador** no caminho (ex.: `\\pcservidor\cozinha`), não `127.0.0.1`. Em muitos casos, a impressão pelo caminho com `127.0.0.1` falha quando o pedido vem dos aparelhos.
+- **IP do servidor:** o endereço IPv4 do computador servidor na rede (ex.: `192.168.0.10`), não `127.0.0.1`. É por esse endereço que os aparelhos chegam ao servidor.
+
+**Quando usar:** Cardápio Digital, Atendimento PRO ou outro aplicativo em tablet ou celular precisa imprimir numa impressora USB. **Quando não usar:** se a impressora é de rede (cabo de rede, com IP próprio), veja [Como cadastrar uma impressora de rede direta no ERP 2.0](impressora-rede-erp2.md).
+
+!!! warning "Antes de começar"
+    - Só funciona para aparelhos ligados ao CPServer pela rede local da loja. Aparelhos que se conectam direto à nuvem, sem ligação com o servidor, não imprimem por esse caminho.
+    - A impressora precisa estar instalada no Windows do computador servidor, com a página de teste saindo normalmente (veja [Como resolver a impressora que não imprime a página de teste do Windows](impressora-sem-pagina-de-teste.md)).
+    - Tenha um usuário de administrador no Windows.
+    - Saiba o IP do computador servidor (veja [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md)). Com IP fixo, a impressão não para quando o roteador troca o endereço.
+
+
+
+## Compartilhe a impressora no Windows
+
+No computador servidor:
+
+1. Pressione **Windows + R**, digite `control printers` e pressione **Enter**.
+2. Clique com o botão direito na impressora e em **Propriedades da impressora**.
+3. Na aba **Compartilhamento**, marque **Compartilhar esta impressora** e dê um nome curto, sem espaços nem acentos. Exemplo: `cozinha`.
+4. Anote o **nome do computador** na rede. Exemplo: `pcservidor`. O caminho fica `\\pcservidor\cozinha`.
+
+## Cadastre a impressora no ERP
+
+No ERP, clique em **Configurações** e em **Periféricos**. Clique em **Novo periférico**, escolha **Impressora** e clique em **Avançar**. Em **Informações gerais**:
+
+- **Nome** e **Descrição:** exemplo: **Cozinha USB** e "Impressora USB da cozinha".
+- **Fabricante** e **Modelo:** os da impressora.
+- **Tipo de comunicação:** **Acesso direto**.
+- **Porta ou IP do periférico:** o caminho com o nome do computador. Exemplo: `\\pcservidor\cozinha`.
+- **Porta do periférico na rede:** `9.100`.
+
+## Informe o IP do servidor e salve
+
+Em **Informações do Servidor**, no campo **IP**, digite o endereço IPv4 do computador servidor (onde a impressora está ligada). Exemplo: `192.168.0.10`. Clique em **Salvar**.
+
+## Vincule os produtos
+
+Na lista de **Periféricos**, clique nos **três pontinhos** (⋮) da impressora e em **Vincular produtos**. Adicione os produtos que devem sair nessa impressora (veja [Como configurar uma impressora](../../dispositivos/impressora.md)).
+
+## Faça o CPServer e o PDV abrirem como administrador
+
+Se o CPServer é aberto pelo atalho da Área de Trabalho sem permissão de administrador, o Java dele pode não iniciar direito e a impressão não sai. Em muitas lojas o servidor roda pelo serviço **CPServerService** do Windows; se não houver atalho do CPServer na Área de Trabalho, confirme com o suporte se este passo é preciso. No computador servidor:
+
+1. Na Área de Trabalho, clique com o botão direito no atalho do **CPServer** e em **Propriedades**.
+2. Na aba **Compatibilidade**, marque **Executar este programa como administrador**.
+3. Clique em **Aplicar** e em **OK**.
+4. Faça o mesmo no atalho do **PDV**.
+
+## Faça a sincronização completa
+
+1. Abra o CPServer e o PDV. O Windows pede permissão de administrador para os dois: clique em **Sim**.
+2. No PDV do servidor, clique no menu de **três barras** e em **Sincronizar** (atalho **Ctrl + S**).
+3. Assim que a sincronização começar, pressione **Ctrl + R**. O PDV interrompe e avisa que é preciso uma **sincronização completa**. Clique em **SIM**.
+4. Quando terminar, sincronize o aplicativo em **cada** tablet ou celular, para eles receberem a impressora nova.
+5. Faça um pedido em um dos aparelhos e confira se ele sai na impressora.
+
+
+
+!!! tip "Boas práticas"
+    - **Fixe o IP do computador servidor:** se o IP mudar, os aparelhos param de imprimir.
+    - **Dê nome pelo lugar** ("Cozinha USB", "Bar"), para a equipe saber qual é qual.
+
+## Deu algum problema?
+
+??? question "Os tablets não imprimem, mas o caixa imprime"
+    Confira se o **IP** em **Informações do Servidor** é o do computador servidor (não `127.0.0.1`) e se os aparelhos estão na mesma rede. Veja também se o firewall do Windows não bloqueia (veja [Como desativar o firewall do Windows no servidor e nos caixas](../infraestrutura/desativar-firewall.md)).
+
+??? question "Nada imprime depois de abrir o CPServer"
+    Confira se o CPServer abriu como administrador (passo 5). Feche e abra de novo, clicando em **Sim** na permissão.
+
+??? question "Onde vejo o nome do computador?"
+    Pressione **Windows + R**, digite `cmd` e pressione **Enter**. Digite `hostname` e pressione **Enter**: aparece o nome do computador.
+
+**Relacionados:** [Como cadastrar uma impressora USB no ERP 2.0](impressora-usb-erp2.md) · [Requisitos do Atendimento PRO e das mesas e comandas no celular](../erp/requisitos-atendimento-pro.md) · [Como fixar o IP do computador no Windows](../infraestrutura/ip-fixo-no-windows.md) · [Como configurar uma impressora](../../dispositivos/impressora.md)
+
+Palavras-chave: impressora usb tablet celular cardápio digital atendimento pro android ios imprimir pedido do tablet impressora do servidor cpserver compartilhamento nome do computador hostname ip do servidor informações do servidor acesso direto 9100 vincular produtos executar como administrador sincronização completa ctrl r
 
 ---
 Código: TOTEM-001 | Módulo: Suporte técnico | Tela no sistema: /dashboard/apps
