@@ -6,7 +6,7 @@ hide:
 
 # Suporte técnico
 
-Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 48 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
+Procedimentos do time de suporte e implantação: instalação, rede, periféricos, TEF e correções. São 49 procedimentos, cada um com um código (PDV-001, PER-005...). Para achar um, digite o código na busca.
 
 !!! info "Para quem é esta seção"
     Estes procedimentos são técnicos e mexem em pastas, processos e configurações do Windows e do servidor local. Se você é cliente e não tem certeza do que fazer, fale com o suporte antes.
@@ -23,6 +23,7 @@ Procedimentos do time de suporte e implantação: instalação, rede, periféric
 [<span class="cplug-codigo">PDV-007</span> Como destravar uma venda presa no TEF que impede a sincronização do PDV](pdv/venda-presa-no-tef.md)
 [<span class="cplug-codigo">PDV-008</span> Como confirmar uma transação pendente no Portal do Cliente SiTef](pdv/transacao-pendente-sitef.md)
 [<span class="cplug-codigo">PDV-009</span> Como excluir pedidos de delivery e limpar o KDS no banco do servidor (MongoDB)](pdv/excluir-pedidos-mongodb.md)
+[<span class="cplug-codigo">PDV-010</span> Como fazer as vendas do PDV PRO aparecerem no KDS](pdv/kds-com-pdv-pro.md)
 </div>
 
 ## [ERP](erp/index.md)

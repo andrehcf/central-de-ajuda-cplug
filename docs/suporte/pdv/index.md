@@ -18,4 +18,5 @@ Frente de caixa: TEF, saldo de cliente, atalhos e operação com vários caixas.
 [<span class="cplug-codigo">PDV-007</span> Como destravar uma venda presa no TEF que impede a sincronização do PDV](venda-presa-no-tef.md)
 [<span class="cplug-codigo">PDV-008</span> Como confirmar uma transação pendente no Portal do Cliente SiTef](transacao-pendente-sitef.md)
 [<span class="cplug-codigo">PDV-009</span> Como excluir pedidos de delivery e limpar o KDS no banco do servidor (MongoDB)](excluir-pedidos-mongodb.md)
+[<span class="cplug-codigo">PDV-010</span> Como fazer as vendas do PDV PRO aparecerem no KDS](kds-com-pdv-pro.md)
 </div>

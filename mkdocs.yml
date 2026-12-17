@@ -180,6 +180,7 @@ nav:
           - suporte/pdv/venda-presa-no-tef.md
           - suporte/pdv/transacao-pendente-sitef.md
           - suporte/pdv/excluir-pedidos-mongodb.md
+          - suporte/pdv/kds-com-pdv-pro.md
       - ERP:
           - suporte/erp/index.md
           - suporte/erp/impressora-impressao-parcial.md
